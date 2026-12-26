@@ -28,8 +28,8 @@ You turn, move and zoom the model with the mouse. The buttons at the bottom do t
 .steps
     1. **Search for the room** In **Rooms List**, on the right, type part of its name in the search field.
     2. **Select it** Click its card. In the model the room becomes darker than the others.
-    3. **Press Focus on Room** The view moves to the room, which is drawn as an outline only.
-    4. **Go back** Press .press {Focus on Room} again to return to the starting view.
+    3. **Press Focus on Room** The view moves to the room and the other rooms disappear.
+    4. **Go back** Press .press {Focus on Room} again: the other rooms come back and the view returns to the start.
 
 ## Let the building turn by itself
 
@@ -49,10 +49,6 @@ Your choice is kept in this browser. The data does not change.
 ### I can no longer see the building
 
 You moved the view too far. Press .press {Reset View}.
-
-### The scene is empty after Focus on Room
-
-Press .press {Focus on Room} again and the model comes back. To see the room well, select it and move closer with the wheel.
 
 ### The view buttons are grey
 

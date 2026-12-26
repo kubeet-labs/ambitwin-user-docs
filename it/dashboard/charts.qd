@@ -24,7 +24,7 @@ I grafici mostrano come sono cambiati occupazione, temperatura e qualità dell'a
 
 Vuoi sapere se di pomeriggio fa troppo caldo. Scegli **MAX** e **1W**: se il punto più alto di ogni giorno supera 27 °C, il problema si ripete e non è un caso isolato.
 
-> Warning: Se la linea scende a zero, spesso non è un valore vero. Dove manca una lettura il grafico disegna zero: controlla che i sensori funzionassero in quel momento.
+> Note: Dove manca una lettura la linea si interrompe e lascia un buco: controlla che i sensori funzionassero in quel momento. Una linea a zero è un valore vero, per esempio nessuno nell'edificio.
 
 ## Il pulsante Avvia Simulatore
 
@@ -36,7 +36,7 @@ Manda **valori inventati** dai sensori dell'edificio, per provare l'app senza di
 
 È attivo **SUM**. Scegli **AVG** e tornano tutti e tre.
 
-### Il grafico è piatto a zero
+### Il grafico è vuoto
 
 In quel periodo non ci sono letture. Prova un periodo più lungo.
 

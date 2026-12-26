@@ -24,7 +24,7 @@ The charts show how occupancy, temperature and air quality changed in the chosen
 
 You want to know if it gets too hot in the afternoon. Choose **MAX** and **1W**: if the highest point of every day is over 27 °C, the problem repeats and is not a one-off.
 
-> Warning: If the line drops to zero, it is often not a real value. Where a reading is missing the chart draws zero: check that the sensors were working at that time.
+> Note: Where a reading is missing the line breaks and leaves a gap: check that the sensors were working at that time. A line at zero is a real value, such as nobody in the building.
 
 ## The Start Simulator button
 
@@ -36,7 +36,7 @@ It sends **invented values** from the building's sensors, to try the app without
 
 **SUM** is on. Choose **AVG** and all three come back.
 
-### The chart is flat at zero
+### The chart is empty
 
 There are no readings in that range. Try a longer one.
 

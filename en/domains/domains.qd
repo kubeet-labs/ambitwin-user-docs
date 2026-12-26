@@ -25,15 +25,15 @@ The list shows every public domain and, of the private ones, only yours.
 
 **Result:** your role becomes **Member** and its buildings appear in the Dashboard and in the Digital Twin.
 
-## Leave a public domain
+## Leave a domain
 
-Press .press {Leave} on the domain's row. You leave at once, with no confirmation question, and you no longer see its buildings.
+.steps
+    1. **Start** Press .press {Leave} on the domain's row.
+    2. **Confirm** Read what you lose and press .press {Leave} again. .press {Cancel} changes nothing.
 
-> Warning: If your role was higher than Member, you lose it. When you join again you are a Member.
+**Result:** you no longer see its buildings.
 
-## Leave a private domain
-
-The page does not allow it yet: instead of the button it says **Member**. Ask the person who runs the domain.
+> Warning: You lose your role. When you join a public domain again you are a Member; to come back to a private one you need a new code.
 
 ## If it does not work
 

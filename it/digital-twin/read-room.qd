@@ -1,0 +1,54 @@
+.docname {Leggere i valori di una stanza}
+.include {docs}
+
+Ogni stanza ha una scheda in **Lista Stanze**, a destra. I valori si aggiornano da soli: non serve ricaricare la pagina.
+
+![La scheda della stanza Lab 2: 28.3 gradi in rosso, AQI 88 in arancione, 26 persone su 30](@/images/room-card.png)
+
+## Cosa dicono i numeri
+
+| Valore | Significato | Come leggerlo |
+|---|---|---|
+| **Temperatura** | Gradi nella stanza | Il colore confronta i gradi con il limite di quella stanza |
+| **AQI** | Indice di qualità dell'aria interna | Più è basso, meglio è. Da 50 in su merita attenzione |
+| **Occupazione** | Persone presenti e capienza | La barra piena vuol dire stanza al completo |
+
+Un trattino **—** vuol dire che per quella stanza non è ancora arrivata nessuna lettura. Non vuol dire zero.
+
+## Esempio: la scheda di Lab 2
+
+Nell'immagine qui sopra:
+
+- **28.3°C in rosso**: il limite di Lab 2 è 26 °C, quindi la stanza è più calda del massimo accettato.
+- **88 in arancione**: l'aria è scadente. La fascia rossa comincia a 100.
+- **26 / 30**: quattro posti ancora liberi.
+
+Il quadro è chiaro: tante persone in un locale piccolo, aria viziata e caldo. Conviene arieggiare o spostare una parte del gruppo.
+
+## Trovare una stanza
+
+.steps
+    1. **Scrivi nella ricerca** Bastano poche lettere del nome.
+    2. **Fai clic sulla scheda** La stanza si evidenzia nel modello. Sotto la scheda compare l'elenco dei suoi sensori.
+
+Vale anche al contrario: fai clic su una stanza nel modello e l'elenco scorre fino alla sua scheda.
+
+## Se non funziona
+
+### Vedo un trattino al posto di un valore
+
+In quella stanza manca il sensore giusto, oppure il sensore non sta inviando dati. Seleziona la stanza e guarda l'elenco dei sensori sotto la scheda. Se il sensore c'è e il trattino resta, segnalalo a chi si occupa dell'impianto.
+
+### Leggo "Nessuna stanza trovata"
+
+Cancella il testo della ricerca. Controlla anche il piano: con un solo piano selezionato vedi soltanto le sue stanze.
+
+### La capienza è sbagliata
+
+Nome, capienza, colore e forma della stanza arrivano dal modello caricato quando l'edificio è stato registrato. Da questa pagina non si cambiano.
+
+## Pagine collegate
+
+- [Capire i colori](room-colors.qd)
+- [Cambiare la soglia di una stanza](room-threshold.qd)
+- [Vedere i sensori](sensors-view.qd)

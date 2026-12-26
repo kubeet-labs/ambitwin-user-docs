@@ -1,0 +1,47 @@
+.docname {Pannello Amministrazione: panoramica}
+.include {docs}
+
+Da qui gestisci i tuoi domini: aggiungi edifici, inviti persone e scegli quali avvisi ricevere.
+
+.who
+    **Chi può usarlo:** Staff Org., Responsabile Org. e Amministratore. Un Membro apre la pagina ma non trova domini.
+
+![Il pannello con i domini a sinistra e il QR code di invito a destra](@/images/administration.png)
+
+## A sinistra: Domini Organizzazione
+
+Ci sono solo i domini che gestisci. Per ognuno vedi:
+
+- **Nome e sottodomini**: Fai clic per aprire l'elenco dei sottodomini.
+- **Ruolo**: Il tuo in quel dominio.
+- **Campana**: Quali avvisi ricevi.
+- **Freccia verso l'alto**: Registra un nuovo edificio in quel dominio.
+
+Ogni sottodominio ha la sua campana e il suo pulsante per gli edifici.
+
+## A destra: gli inviti
+
+Quando selezioni un dominio compare il QR code per invitare qualcuno, uno per ruolo.
+
+## Cosa puoi fare da qui
+
+- [Registrare un edificio](register-building.qd)
+- [Preparare le piante](floor-plans.qd)
+- [Invitare persone](invite-people.qd)
+- [Attivare gli avvisi](alert-subscriptions.qd)
+- [Creare un sottodominio](../domains/create-domain.qd)
+
+## Dove si cambiano le altre cose
+
+| Vuoi cambiare | Vai a |
+|---|---|
+| Nome e soglia di un edificio | [Nome e soglia dell'edificio](../digital-twin/building-settings.qd) |
+| La soglia di una stanza | [Soglia di una stanza](../digital-twin/room-threshold.qd) |
+| I sensori | [Aggiungere un sensore](../digital-twin/sensors-add.qd) |
+| Schede e colonne del Cruscotto | [Scegliere le schede](../dashboard/dashboard-cards.qd) |
+
+## Se non funziona
+
+### Leggo "Nessun dominio da gestire"
+
+Sei Membro in tutti i tuoi domini, oppure non fai parte di nessuno. Chiedi un ruolo più alto o crea un dominio tuo.

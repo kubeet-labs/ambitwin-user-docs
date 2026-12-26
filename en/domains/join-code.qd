@@ -1,0 +1,51 @@
+.docname {Join with a code}
+.include {docs}
+
+You can only join a private domain with an **invite code**. An Org. Administrator of the domain gives it to you, usually as a QR code.
+
+## Before you start
+
+- The code is valid for **7 days** and works **only once**.
+- The code already contains the role you will have.
+- You must be signed in.
+
+## Use the code
+
+.steps
+    1. **Read the QR** Point your phone's camera at it and copy the text that appears: 32 numbers and letters. If you already have the code in writing, skip this step.
+    2. **Open the window** In **Domains** press .press {Enter in a private domain}.
+
+       ![The Join with a code window with the Invite code field](@/images/join-code.png)
+    3. **Paste the code** Put it in **Invite code**.
+    4. **Confirm** Press .press {Continue}.
+
+**Result:** the window closes and the domain appears in the list with your role.
+
+> Note: Under the QR the app says "Scan with Google Authenticator or Authy". That text is wrong: those apps cannot read it. Use the camera or a QR code reader.
+
+## The QR only shows a text and opens nothing
+
+That is right. The QR is not a link: it contains the code to paste in the app.
+
+## If I already belong to the domain
+
+The code changes your role to the one in the invitation. It is also the way to go from Member to Org. Staff.
+
+## If it does not work
+
+### I read "That code is invalid, already used, or expired."
+
+Check that you copied all of it, with no spaces inside. If it is right, ask for a new code.
+
+### The Continue button stays off
+
+The field is empty.
+
+### I joined but I see no buildings
+
+The domain has none yet. The **Buildings** column tells you how many there are.
+
+## Related pages
+
+- [Domains: see, join, leave](domains.qd)
+- [Roles and permissions](../getting-started/roles.qd)

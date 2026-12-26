@@ -1,0 +1,49 @@
+.docname {Choose the cards}
+.include {docs}
+
+You can remove, add and reorder the cards at the top of the Dashboard. The choice counts for that building and **everyone sees it**, not only you.
+
+.who
+    **Who can do it:** Org. Staff, Org. Administrator and Admin of the building's domain.
+
+## Change the cards
+
+.steps
+    1. **Start editing** Press .press {Edit cards}, above the cards on the right.
+
+       ![The cards while editing, with arrows, X and the Add card box](@/images/cards-edit.png)
+    2. **Reorder** Drag a card, or use the arrows under it.
+    3. **Remove** Press the X under the card.
+    4. **Add** Press .press {Add card} and choose from the list.
+    5. **Save** Press .press {Save}. With .press {Cancel} everything goes back as before.
+
+**Result:** whoever opens that building finds the cards in the new order.
+
+## Which cards to keep
+
+| If you care about | Keep |
+|---|---|
+| Comfort | Avg. temperature, Humidity, Indoor air quality |
+| Crowding | Occupancy, Rooms in alert |
+| The network | Connected devices |
+
+Removing a card does not delete data: you can put it back whenever you want.
+
+## If it does not work
+
+### I cannot see Edit cards
+
+In that building's domain you are a Member, which can only look.
+
+### I read "The cards could not be saved. Try again."
+
+Your changes are still on the screen. Check your connection and press **Save** again.
+
+### I read "Every available card is already shown"
+
+There is nothing else to add.
+
+## Related pages
+
+- [Dashboard: overview](dashboard.qd)
+- [Choose the columns](table-columns.qd)

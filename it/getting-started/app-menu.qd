@@ -1,0 +1,48 @@
+.docname {Orientarsi nel menu}
+.include {docs}
+
+La barra in alto è sempre uguale. A sinistra ci sono le quattro pagine, a destra le tue preferenze.
+
+## Le quattro pagine
+
+| Voce | Cosa ci trovi |
+|---|---|
+| **Cruscotto** | I numeri di un edificio: schede, tabella delle stanze, grafici |
+| **Gemello Digitale** | Il modello 3D con i valori sopra le stanze |
+| **Domini** | Le organizzazioni di cui fai parte e quelle a cui puoi iscriverti |
+| **Pannello Amministrazione** | Edifici, inviti e avvisi dei domini che gestisci |
+
+Un lucchetto accanto alla voce vuol dire che devi prima accedere.
+
+## I comandi a destra
+
+![I comandi in alto a destra: lingua, tema, notifiche e menu del profilo aperto](@/images/profile-menu.png)
+
+- **Mappamondo**: Cambia la lingua: inglese o italiano.
+- **Luna o sole**: Passa dal tema chiaro a quello scuro e viceversa.
+- **Campana**: Apre le notifiche. Il numero rosso conta quelle nuove.
+- **Il tuo nome**: Apre **Impostazioni** ed **Esci**.
+
+In basso a sinistra c'è anche il pulsante verde dell'assistente, a cui puoi fare domande.
+
+## Cambiare lingua
+
+.steps
+    1. **Apri il menu** Premi il mappamondo.
+    2. **Scegli** Seleziona **Inglese** o **Italiano**. La pagina cambia subito.
+
+La scelta resta salvata nel browser. Su un altro computer la devi rifare. I messaggi degli avvisi arrivano sempre in inglese.
+
+## Dal telefono
+
+Le quattro pagine e il profilo sono dentro il pulsante con tre righe, in alto a destra.
+
+## Uscire
+
+Premi il tuo nome, poi .press {Esci}. Fallo sempre su un computer condiviso.
+
+## Pagine collegate
+
+- [Notifiche e avvisi](../notifications/notifications.qd)
+- [Parlare con l'assistente](../notifications/assistant.qd)
+- [Profilo](../account/profile.qd)

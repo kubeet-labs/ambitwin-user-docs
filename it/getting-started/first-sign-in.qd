@@ -1,0 +1,72 @@
+.docname {Primo accesso}
+.include {docs}
+
+Per usare Ambitwin serve un account. Lo crei in un minuto con la tua email, oppure entri con Google.
+
+.who
+    **Chi può farlo:** chiunque. Dopo l'accesso vedi solo gli edifici dei domini di cui fai parte.
+
+## Creare un account
+
+.steps
+    1. **Apri la registrazione** Nella pagina iniziale premi .press {Inizia}, in alto a destra.
+
+       ![La pagina iniziale con i pulsanti Accedi e Inizia cerchiati in alto a destra](@/images/home.png)
+    2. **Compila il modulo** Scrivi nome, email e password. Il nome è facoltativo, ma aiuta gli altri a riconoscerti.
+
+       ![Il modulo Crea un Account con nome, email e password](@/images/register.png)
+    3. **Conferma** Premi .press {Crea un Account}. Entri subito, senza dover accedere di nuovo.
+
+**Risultato:** in alto a destra compare il tuo nome e i lucchetti nel menu spariscono.
+
+> Tip: Nella versione italiana il campo della password si chiama "PasswordInput". È solo un'etichetta sbagliata: scrivi lì la password.
+
+## Accedere
+
+.steps
+    1. **Apri l'accesso** Premi .press {Accedi}, in alto a destra.
+    2. **Scrivi i tuoi dati** In **Nome utente** metti la tua email, poi la password.
+
+       ![La finestra Bentornato con nome utente, password e il pulsante Continua con Google](@/images/sign-in.png)
+    3. **Entra** Premi .press {Accedi}.
+
+## Entrare con Google
+
+Premi .press {Continua con Google} in una delle due finestre e scegli il tuo account Google. Se è la prima volta, l'account Ambitwin viene creato da solo.
+
+## Appena entrato non vedo nessun edificio
+
+È normale: un account nuovo non fa ancora parte di nessun dominio. Il **dominio** è l'organizzazione che possiede gli edifici, per esempio un'università. Hai tre strade:
+
+| La tua situazione | Cosa fare |
+|---|---|
+| Hai ricevuto un codice | [Entrare con un codice](../domains/join-code.qd) |
+| Il tuo ente è pubblico su Ambitwin | [Iscriverti dalla pagina Domini](../domains/domains.qd) |
+| Il tuo ente non c'è ancora | [Creare un dominio](../domains/create-domain.qd) |
+
+## Se non funziona
+
+### Leggo "Nome utente o password errati"
+
+Controlla di aver scritto l'email intera e che il blocco maiuscole sia spento. Se ti sei registrato con Google, usa **Continua con Google**.
+
+### Leggo "Questa email è già registrata"
+
+Hai già un account. Premi **Accedi** in fondo alla finestra.
+
+### Ho dimenticato la password
+
+L'app non ha ancora una pagina per recuperarla. Chiedi aiuto a chi gestisce Ambitwin nella tua organizzazione.
+
+### Leggo "Accesso non riuscito. Riprova."
+
+Il passaggio da Google non è finito. Premi **Torna alla home** e riprova.
+
+### Leggo "La sessione è scaduta. Accedi di nuovo."
+
+Per sicurezza l'accesso dura un tempo limitato. Premi **Accedi** nell'avviso.
+
+## Pagine collegate
+
+- [Orientarsi nel menu](app-menu.qd)
+- [Ruoli e permessi](roles.qd)

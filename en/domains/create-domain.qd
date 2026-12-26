@@ -1,0 +1,56 @@
+.docname {Create a domain}
+.include {docs}
+
+Create a domain when your organisation is not on Ambitwin yet. A **subdomain** splits a large organisation instead: "ingegneria.ateneo.example" sits inside "ateneo.example".
+
+.who
+    **Who can do it:** anyone can create a new domain. For a subdomain you must be Org. Administrator of the domain that contains it.
+
+## Create a new domain
+
+.steps
+    1. **Open the window** In **Domains** press .press {Create new domain}.
+
+       ![The Create new domain window with the name and the Visible from outside choice](@/images/create-domain.png)
+    2. **Type the name** Use the form of a web address, for example "biblioteca.example". Below it you read how it will be created.
+    3. **Choose who sees it** See the table below.
+    4. **Create** Press .press {Create}.
+
+**Result:** the domain appears in the list and you are its **Org. Administrator**.
+
+| Visible from outside | Effect |
+|---|---|
+| Off | Private domain: people can only join with a code |
+| On | Public domain: everyone sees it and can join as a Member |
+
+> Warning: In a public domain anyone who joins sees buildings and values. When in doubt, keep it private.
+
+## Create a subdomain
+
+.steps
+    1. **Go to the panel** Open **Administrator Panel** and press .press {Add New Domain}.
+
+       ![The same window with the choice of the parent domain next to the name](@/images/create-subdomain.png)
+    2. **Type only the first part** For example "lettere". Next to it choose the domain that contains it.
+    3. **Check and create** Read the full name under the field, then press .press {Create}.
+
+With **-- None --** instead of the parent domain you create a new, separate domain.
+
+## If it does not work
+
+### I read "Please check the domain name."
+
+The name must have a dot and end with at least two letters. "biblioteca" is not valid, "biblioteca.example" is. Spaces and accents are not allowed.
+
+### I press Create and the window stays open
+
+It was not created, but the app does not say why. Usually the name is taken: try another. For a subdomain, check that you are Org. Administrator of the parent domain.
+
+### Can I rename or delete a domain?
+
+Not from the app. Take your time to choose the name.
+
+## Related pages
+
+- [Invite people](../administration/invite-people.qd)
+- [Register a building](../administration/register-building.qd)

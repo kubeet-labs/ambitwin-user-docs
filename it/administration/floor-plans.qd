@@ -1,0 +1,70 @@
+.docname {Preparare le piante}
+.include {docs}
+
+Ambitwin legge le stanze da un disegno. Più il disegno è pulito, meno dovrai correggere. Questa pagina serve a te o a chi ti prepara i file.
+
+## Le quattro regole
+
+1. **Un file per piano.** Un PDF con più pagine non basta: viene letta solo la prima.
+2. **Un rettangolo per stanza.** Il bordo deve essere chiuso e dritto.
+3. **Il nome dentro la stanza.** Deve essere testo vero, non un'immagine. Una forma senza nome viene ignorata.
+4. **Un disegno vettoriale.** Vuol dire fatto di linee, non di punti come una foto. Una scansione non funziona.
+
+## Quale formato scegliere
+
+| Formato | Quando | Attenzione |
+|---|---|---|
+| **DXF** | Hai un programma CAD, quello degli architetti | Esporta in **DXF ASCII**, non binario |
+| **SVG** | Disegni a mano, per esempio con Inkscape | Non ruotare o inclinare le forme |
+| **PDF** | Ti hanno dato solo quello | Deve venire da un programma, non da uno scanner |
+
+Se puoi scegliere, prendi il DXF: spesso contiene già la scala.
+
+## Trovare la scala
+
+La scala dice quante unità del disegno fanno un metro.
+
+.steps
+    1. **Scegli una stanza che conosci** Per esempio un'aula larga 10 metri.
+    2. **Misurala nel disegno** Il tuo programma dice, per esempio, 200 unità.
+    3. **Dividi** 200 diviso 10 fa **20**: è il numero da scrivere.
+
+| Il disegno è in | Scrivi |
+|---|---|
+| Metri | 1 |
+| Centimetri | 100 |
+| Millimetri | 1000 |
+
+Con un DXF il campo si riempie da solo. Controllalo lo stesso: molti disegni dichiarano l'unità sbagliata.
+
+## Cosa non viene letto
+
+- In un DXF, le stanze disegnate dentro un **blocco** (un gruppo riutilizzabile del CAD). Prima di esportare, esplodi i blocchi.
+- In un SVG, le forme ruotate o inclinate e i tracciati con curve.
+- L'altezza: ogni piano è alto 3 metri.
+- Porte, finestre e arredi.
+- Il bordo dell'edificio, anche se ha un nome: conta solo ciò che non contiene altre stanze.
+
+Ogni stanza diventa un rettangolo. Una stanza a forma di L, o in diagonale, diventa il rettangolo che la contiene. Se ti serve precisa, dividila in due stanze con due nomi.
+
+## Se non funziona
+
+### Leggo "This is a binary DXF"
+
+Esporta di nuovo il file scegliendo **ASCII DXF**.
+
+### Leggo "Only page 1 was read"
+
+Il PDF ha più pagine. Salva ogni pagina in un file.
+
+### Leggo "Not a DXF drawing", "Not an SVG drawing" o "Not a PDF drawing"
+
+Il file non è del formato che dice il nome. Esportalo di nuovo, non cambiare solo l'estensione.
+
+### Due piani non sono allineati
+
+Nei due disegni l'edificio sta in posizioni diverse sul foglio. Usa lo stesso punto di partenza per tutti i piani.
+
+## Pagine collegate
+
+- [Registrare un edificio](register-building.qd)

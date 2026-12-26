@@ -1,0 +1,60 @@
+.docname {Com'è fatto il Gemello Digitale}
+.include {docs}
+
+Il Gemello Digitale è il modello 3D del tuo edificio, con i valori dei sensori aggiornati in tempo reale. Serve a rispondere in pochi secondi a domande come "quale stanza è troppo calda?", "dove c'è gente adesso?", "quali sensori ci sono in questo laboratorio?".
+
+Si apre dalla voce **Gemello Digitale** del menu in alto.
+
+## Le quattro zone
+
+![Il Gemello Digitale: elenco degli edifici a sinistra, modello 3D al centro, elenco delle stanze a destra, controlli in basso](@/images/overview.png)
+
+.legend
+    1. **Strutture** Scegli l'edificio e il piano da vedere.
+    2. **Modello 3D** Ogni scatola è una stanza. Fai clic su una stanza per selezionarla.
+    3. **Lista Stanze** Temperatura, qualità dell'aria (AQI) e persone di ogni stanza.
+    4. **Controlli scena** Vista, zoom, colori e sensori.
+
+I due pannelli laterali si chiudono con la freccia accanto al titolo, per dare più spazio al modello. Al loro posto resta un pulsante con lo stesso nome: premilo per riaprirli.
+
+Modello ed elenco sono collegati. Se fai clic su una stanza nel modello, l'elenco scorre fino alla sua scheda. Se fai clic sulla scheda, la stanza si evidenzia nel modello. Un secondo clic toglie la selezione.
+
+## I controlli in basso
+
+![La barra dei controlli con undici pulsanti numerati](@/images/toolbar.png)
+
+.legend
+    1. **Reimposta Vista** Torna alla vista iniziale.
+    2. **Focus su Stanza** Porta la vista sulla stanza selezionata. È grigio se non hai selezionato nulla.
+    3. **Zoom Avanti** Avvicina.
+    4. **Zoom Indietro** Allontana.
+    5. **Vista dall'alto** Guarda l'edificio come una pianta.
+    6. **Modalità Panorama** Fa girare la vista da sola intorno all'edificio.
+    7. **Modalità Temperatura** Colora le stanze in base alla temperatura.
+    8. **Modalità Qualità Aria** Colora le stanze in base alla qualità dell'aria.
+    9. **Mostra sensori** Fa vedere dove sono i sensori.
+    10. **Modifica sensori** Aggiunge, sposta e toglie sensori. Lo vede solo chi può modificare.
+    11. **Stile di resa** Cambia l'aspetto del modello.
+
+> Tip: Tieni il mouse fermo su un pulsante per leggere il suo nome.
+
+## Chi può fare cosa
+
+| Cosa | Membro | Staff Org. | Responsabile Org. | Amministratore |
+|---|---|---|---|---|
+| Guardare modello, valori e sensori | Sì | Sì | Sì | Sì |
+| Cambiare la soglia di una stanza | No | Sì | Sì | Sì |
+| Cambiare nome e soglia dell'edificio | No | Sì | Sì | Sì |
+| Aggiungere, spostare e togliere sensori | No | Sì | Sì | Sì |
+
+Il ruolo vale dominio per dominio: puoi essere Staff Org. in uno e Membro in un altro. Conta il ruolo che hai nel dominio dell'edificio che stai guardando. Se non puoi modificare, matite e **Modifica sensori** non compaiono.
+
+## Da dove partire
+
+- [Muoversi nel modello 3D](move-view.qd)
+- [Scegliere edificio e piano](buildings-floors.qd)
+- [Leggere i valori di una stanza](read-room.qd)
+- [Capire i colori](room-colors.qd)
+- [Cambiare la soglia di una stanza](room-threshold.qd)
+- [Vedere i sensori](sensors-view.qd)
+- [Problemi e domande](digital-twin-help.qd)

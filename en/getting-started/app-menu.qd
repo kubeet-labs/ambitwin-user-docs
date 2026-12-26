@@ -1,0 +1,48 @@
+.docname {Find your way in the menu}
+.include {docs}
+
+The bar at the top is always the same. The four pages are on the left, your preferences on the right.
+
+## The four pages
+
+| Entry | What you find |
+|---|---|
+| **Dashboard** | A building's numbers: cards, table of rooms, charts |
+| **Digital Twin** | The 3D model with the values on the rooms |
+| **Domains** | The organisations you belong to and those you can join |
+| **Administrator Panel** | Buildings, invitations and alerts of the domains you manage |
+
+A padlock next to an entry means that you must sign in first.
+
+## The controls on the right
+
+![The controls at the top right: language, theme, notifications and the open profile menu](@/images/profile-menu.png)
+
+- **Globe**: Changes the language: English or Italian.
+- **Moon or sun**: Switches between the light and the dark theme.
+- **Bell**: Opens the notifications. The red number counts the new ones.
+- **Your name**: Opens **Settings** and **Logout**.
+
+At the bottom left there is also the green button of the assistant, which answers your questions.
+
+## Change the language
+
+.steps
+    1. **Open the menu** Press the globe.
+    2. **Choose** Select **English** or **Italian**. The page changes at once.
+
+The choice is saved in the browser. On another computer you have to make it again. Alert messages always arrive in English.
+
+## On a phone
+
+The four pages and your profile are inside the button with three lines, at the top right.
+
+## Sign out
+
+Press your name, then .press {Logout}. Always do it on a shared computer.
+
+## Related pages
+
+- [Notifications](../notifications/notifications.qd)
+- [Talk to the assistant](../notifications/assistant.qd)
+- [Profile](../account/profile.qd)

@@ -1,0 +1,58 @@
+.docname {Attivare gli avvisi}
+.include {docs}
+
+Ambitwin ti avvisa quando una stanza supera una soglia. All'inizio gli avvisi sono spenti: scegli tu di quali misure e di quali domini.
+
+.who
+    **Chi può farlo:** Staff Org., Responsabile Org. e Amministratore. La campana si trova solo sui domini che gestisci.
+
+## Scegliere gli avvisi
+
+.steps
+    1. **Apri la campana** In **Pannello Amministrazione** premi la campana accanto al dominio.
+
+       ![Il menu della campana con cinque misure e due interruttori accesi](@/images/alerts-menu.png)
+    2. **Accendi le misure** Sposta l'interruttore di quelle che ti interessano. Si salva da solo.
+
+**Risultato:** in alto nel menu leggi quante sono attive, per esempio 2/5.
+
+La scelta vale solo per te. Un sottodominio ha la sua campana: accendere quella del dominio principale non basta.
+
+## Quando arriva un avviso
+
+| Misura | Avviso quando |
+|---|---|
+| **Temperatura** | Sopra il massimo o sotto il minimo |
+| **Affollamento** | Più persone del limite della stanza |
+| **CO2** | Sopra il massimo |
+| **Qualità dell'aria interna** | Indice sopra il massimo |
+| **Umidità** | Sopra il massimo o sotto il minimo |
+
+- Il valore deve **superare** la soglia. Se è uguale, niente avviso.
+- Per la stessa stanza e la stessa misura passano almeno **5 minuti** fra un avviso e l'altro.
+- Quando il valore torna normale non arriva nessun messaggio.
+
+Esempio: il massimo è 27 °C. A 27,0 °C non succede niente. A 27,1 °C arriva l'avviso. Se dopo due minuti ci sono 27,4 °C, nessun nuovo avviso; se dopo sei minuti è ancora sopra, ne arriva un altro.
+
+## Dove arrivano
+
+Nella campana in alto a destra e, se hai dato il permesso, come notifica del browser. Vedi [Notifiche](../notifications/notifications.qd).
+
+## Se non funziona
+
+### Non arriva nessun avviso
+
+Controlla nell'ordine: l'interruttore è acceso per il dominio **giusto**, la stanza ha un sensore di quella misura, il valore supera davvero la soglia.
+
+### Ne arrivano troppi
+
+La soglia è troppo stretta. Vedi [Soglia di una stanza](../digital-twin/room-threshold.qd).
+
+### Sposto l'interruttore e torna indietro
+
+Il salvataggio non è riuscito. Controlla la connessione e riprova.
+
+## Pagine collegate
+
+- [Notifiche](../notifications/notifications.qd)
+- [Nome e soglia dell'edificio](../digital-twin/building-settings.qd)

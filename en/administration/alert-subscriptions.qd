@@ -1,0 +1,58 @@
+.docname {Turn on alerts}
+.include {docs}
+
+Ambitwin warns you when a room goes over a threshold. Alerts are off at first: you choose which measures and which domains.
+
+.who
+    **Who can do it:** Org. Staff, Org. Administrator and Admin. The bell is only on the domains you manage.
+
+## Choose the alerts
+
+.steps
+    1. **Open the bell** In **Administrator Panel** press the bell next to the domain.
+
+       ![The bell's menu with five measures and two switches on](@/images/alerts-menu.png)
+    2. **Turn on the measures** Move the switch of those you care about. It saves by itself.
+
+**Result:** at the top of the menu you read how many are on, for example 2/5.
+
+The choice only counts for you. A subdomain has its own bell: turning on the main domain's is not enough.
+
+## When an alert arrives
+
+| Measure | Alert when |
+|---|---|
+| **Temperature** | Above the maximum or below the minimum |
+| **People count** | More people than the room's limit |
+| **CO2** | Above the maximum |
+| **Indoor air quality** | Index above the maximum |
+| **Humidity** | Above the maximum or below the minimum |
+
+- The value must **go over** the threshold. If it is equal, no alert.
+- For the same room and the same measure at least **5 minutes** pass between one alert and the next.
+- When the value goes back to normal, no message arrives.
+
+Example: the maximum is 27 °C. At 27.0 °C nothing happens. At 27.1 °C the alert arrives. If two minutes later it is 27.4 °C, no new alert; if after six minutes it is still over, another one arrives.
+
+## Where they arrive
+
+In the bell at the top right and, if you gave permission, as a browser notification. See [Notifications](../notifications/notifications.qd).
+
+## If it does not work
+
+### No alert arrives
+
+Check in this order: the switch is on for the **right** domain, the room has a sensor for that measure, the value really goes over the threshold.
+
+### Too many arrive
+
+The threshold is too tight. See [A room's threshold](../digital-twin/room-threshold.qd).
+
+### I move the switch and it goes back
+
+The save failed. Check your connection and try again.
+
+## Related pages
+
+- [Notifications](../notifications/notifications.qd)
+- [A building's name and threshold](../digital-twin/building-settings.qd)

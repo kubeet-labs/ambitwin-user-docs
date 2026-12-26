@@ -1,0 +1,70 @@
+.docname {First sign-in}
+.include {docs}
+
+You need an account to use Ambitwin. You create it in a minute with your email, or you go in with Google.
+
+.who
+    **Who can do it:** anyone. After signing in you only see the buildings of the domains you belong to.
+
+## Create an account
+
+.steps
+    1. **Open the form** On the home page press .press {Get Started}, at the top right.
+
+       ![The home page with the Login and Get Started buttons circled at the top right](@/images/home.png)
+    2. **Fill it in** Type your name, email and password. The name is optional, but it helps others recognise you.
+
+       ![The Create an Account form with name, email and password](@/images/register.png)
+    3. **Confirm** Press .press {Create an Account}. You are in at once, with no second sign-in.
+
+**Result:** your name appears at the top right and the padlocks in the menu go away.
+
+## Sign in
+
+.steps
+    1. **Open the window** Press .press {Login}, at the top right.
+    2. **Type your details** Put your email in **Username**, then your password.
+
+       ![The Welcome Back window with username, password and the Continue with Google button](@/images/sign-in.png)
+    3. **Go in** Press .press {Login}.
+
+## Go in with Google
+
+Press .press {Continue with Google} in either window and choose your Google account. The first time, your Ambitwin account is created for you.
+
+## I am in but I see no buildings
+
+This is normal: a new account does not belong to any domain yet. A **domain** is the organisation that owns the buildings, for example a university. You have three ways forward:
+
+| Your situation | What to do |
+|---|---|
+| You received a code | [Join with a code](../domains/join-code.qd) |
+| Your organisation is public on Ambitwin | [Join it from the Domains page](../domains/domains.qd) |
+| Your organisation is not there yet | [Create a domain](../domains/create-domain.qd) |
+
+## If it does not work
+
+### I read "Incorrect username or password."
+
+Check that you typed the whole email and that caps lock is off. If you registered with Google, use **Continue with Google**.
+
+### I read "That email is already registered."
+
+You already have an account. Press **Login** at the bottom of the window.
+
+### I forgot my password
+
+The app has no page to recover it yet. Ask the person who runs Ambitwin in your organisation for help.
+
+### I read "Sign-in did not complete. Please try again."
+
+The step through Google did not finish. Press **Back to home** and try again.
+
+### I read "Your session has expired. Please sign in again."
+
+For safety a sign-in lasts a limited time. Press **Login** in the message.
+
+## Related pages
+
+- [Find your way in the menu](app-menu.qd)
+- [Roles and permissions](roles.qd)

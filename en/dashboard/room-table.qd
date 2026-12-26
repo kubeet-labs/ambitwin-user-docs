@@ -1,0 +1,57 @@
+.docname {Read and filter the table}
+.include {docs}
+
+The table has one row per room, with the values of right now. It is the fastest way to find the room with a problem.
+
+![The table of rooms with status, capacity, occupancy, temperature, air and CO2](@/images/table.png)
+
+## A room's status
+
+The status compares the people present with the capacity, that is the seats.
+
+| Status | People compared to seats | In alert |
+|---|---|---|
+| **Empty** | Nobody | no |
+| **Normal** | Up to 50% | no |
+| **Crowded** | More than 50%, up to 95% | no |
+| **Full** | More than 95%, up to 100% | yes |
+| **Overcrowded** | More than the seats | yes |
+
+Example: Lab 2 has 30 seats and 26 people, so it is at 87%: **Crowded**.
+
+A dash means that there is no reading yet.
+
+## Find the rooms you want
+
+.steps
+    1. **By name** Type in **Filter rooms…**. Part of the name is enough, in lower case too.
+    2. **Only those with people** Press .press {Occupied only}.
+    3. **Only the full ones** Press .press {Alerts only}.
+    4. **Back to all** Press the same filter again.
+
+The two filters exclude each other: turning one on turns the other off. The search by name adds to the filter.
+
+## Many rooms
+
+At the bottom of the table you choose the **Rows per page** (8, 15, 25 or 50) and change page.
+
+.press {Start auto} turns the pages by itself, one every two seconds, and starts over from the first. .press {Stop auto} stops it.
+
+## If it does not work
+
+### The table is empty
+
+A filter is still on, or there is text in the search. Turn the filter off and clear the field.
+
+### A measure I need is missing
+
+Its column is not shown. See [Choose the columns](table-columns.qd).
+
+### A room says Empty but there are people
+
+The room has no people counter, or the sensor is not sending data. Check in [See the sensors](../digital-twin/sensors-view.qd).
+
+## Related pages
+
+- [Choose the columns](table-columns.qd)
+- [Read the charts](charts.qd)

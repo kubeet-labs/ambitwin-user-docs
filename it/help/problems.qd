@@ -1,0 +1,67 @@
+.docname {Problemi e soluzioni}
+.include {docs}
+
+Cerca il messaggio che leggi, oppure la sezione che somiglia al tuo problema.
+
+## Prima prova questo
+
+1. **Ricarica la pagina.** Le modifiche salvate non si perdono.
+2. **Controlla la connessione.** Se vedi **Offline**, aspetta qualche secondo.
+3. **Controlla il dominio.** Quasi sempre, se manca qualcosa, manca il ruolo giusto.
+
+## Accesso e account
+
+| Messaggio | Cosa fare |
+|---|---|
+| Nome utente o password errati. | [Primo accesso](../getting-started/first-sign-in.qd) |
+| Questa email è già registrata. | Accedi invece di registrarti |
+| La sessione è scaduta. Accedi di nuovo. | Premi **Accedi** nell'avviso |
+| Accesso non riuscito. Riprova. | Torna alla home e riprova con Google |
+| Le nuove password non coincidono. | [Cambiare la password](../account/password.qd) |
+| Qualcosa è andato storto. Riprova. | Controlla la connessione e riprova |
+
+## Domini e inviti
+
+| Messaggio | Cosa fare |
+|---|---|
+| Codice non valido, già utilizzato o scaduto. | [Entrare con un codice](../domains/join-code.qd) |
+| Controlla il nome del dominio. | [Creare un dominio](../domains/create-domain.qd) |
+| Sei l'ultimo amministratore di questo dominio | [Domini](../domains/domains.qd) |
+| Nessun codice invito per questo dominio | [Invitare persone](../administration/invite-people.qd) |
+| Nessun dominio da gestire | [Pannello Amministrazione](../administration/administration.qd) |
+
+## Edifici, stanze e sensori
+
+| Messaggio | Cosa fare |
+|---|---|
+| Nessun edificio trovato | [Entrare in un dominio](../domains/domains.qd) |
+| Found no rooms | [Preparare le piante](../administration/floor-plans.qd) |
+| File JSON non valido | [Registrare un edificio](../administration/register-building.qd) |
+| Impossibile registrare l'edificio. Riprova. | [Registrare un edificio](../administration/register-building.qd) |
+| Salvataggio non riuscito, riprova | [Modificare i sensori](../digital-twin/sensors-edit.qd) |
+
+## Non vedo un pulsante
+
+Quasi sempre è il ruolo. Un Membro guarda e basta: vedi [Ruoli e permessi](../getting-started/roles.qd).
+
+## Un valore è sbagliato
+
+.steps
+    1. **Guarda se si aggiorna** Un trattino vuol dire che non sono arrivate letture.
+    2. **Controlla il sensore** Nel Gemello Digitale verifica che la stanza ne abbia uno di quel tipo.
+    3. **Confronta** Se il valore è strano ma si muove, controlla il dispositivo sul posto.
+
+## Il modello 3D è lento o vuoto
+
+- Chiudi le altre schede del browser.
+- Aggiorna il browser.
+- Premi **Reimposta Vista**.
+
+## Altre risposte
+
+- [Gemello Digitale: problemi e domande](../digital-twin/digital-twin-help.qd)
+- [Cruscotto: problemi e domande](../dashboard/dashboard-help.qd)
+
+## Non hai trovato la risposta?
+
+Scrivi a chi gestisce Ambitwin nella tua organizzazione. Aiuta molto indicare: la pagina, cosa hai premuto, il messaggio esatto e l'ora.

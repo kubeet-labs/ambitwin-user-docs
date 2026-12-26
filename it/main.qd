@@ -1,0 +1,62 @@
+.docname {Come possiamo aiutarti?}
+.include {docs}
+
+Ambitwin mostra in tempo reale temperatura, qualità dell'aria e persone presenti nelle stanze dei tuoi edifici. Qui trovi una pagina breve per ogni cosa che puoi fare.
+
+> Tip: È la prima volta? Parti da [Primo accesso](getting-started/first-sign-in.qd), poi leggi [Ruoli e permessi](getting-started/roles.qd).
+
+## Dove sei nell'app?
+
+Ogni scheda ha lo stesso nome del menu di Ambitwin.
+
+.container classname:{g-cards}
+    .container classname:{g-card}
+        **[Gemello Digitale](digital-twin/digital-twin.qd)**
+
+        Il modello 3D dell'edificio: stanze, piani, soglie e sensori.
+
+    .container classname:{g-card}
+        **[Cruscotto](dashboard/dashboard.qd)**
+
+        Numeri, tabella e grafici di tutte le stanze.
+
+    .container classname:{g-card}
+        **[Domini](domains/domains.qd)**
+
+        Le organizzazioni di cui fai parte e come entrare.
+
+    .container classname:{g-card}
+        **[Pannello Amministrazione](administration/administration.qd)**
+
+        Edifici, inviti e avvisi del tuo dominio.
+
+    .container classname:{g-card}
+        **[Account](account/profile.qd)**
+
+        Nome, email e password.
+
+    .container classname:{g-card}
+        **[Notifiche e assistente](notifications/notifications.qd)**
+
+        Avvisi in tempo reale e domande in chat.
+
+## Cosa vuoi fare?
+
+- [Capire com'è fatta la vista 3D](digital-twin/digital-twin.qd)
+- [Trovare la stanza più calda](digital-twin/room-colors.qd)
+- [Leggere temperatura, aria e persone di una stanza](digital-twin/read-room.qd)
+- [Cambiare la temperatura massima di una stanza](digital-twin/room-threshold.qd)
+- [Cambiare la temperatura massima di tutto l'edificio](digital-twin/building-settings.qd)
+- [Aggiungere un sensore](digital-twin/sensors-add.qd)
+- [Trovare le stanze piene](dashboard/room-table.qd)
+- [Vedere l'andamento degli ultimi giorni](dashboard/charts.qd)
+- [Ricevere un avviso quando fa troppo caldo](administration/alert-subscriptions.qd)
+- [Entrare in un dominio con un codice](domains/join-code.qd)
+- [Registrare un nuovo edificio](administration/register-building.qd)
+- [Invitare un collega](administration/invite-people.qd)
+
+## Hai visto un messaggio di errore?
+
+Cercalo in [Problemi e soluzioni](help/problems.qd), oppure scrivi le sue parole nella ricerca.
+
+> Tip: Premi .keybinding {Ctrl+K} in qualsiasi pagina per cercare.

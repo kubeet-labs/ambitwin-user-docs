@@ -1,0 +1,85 @@
+.docname {Aggiungere un sensore}
+.include {docs}
+
+Registrare un sensore dice ad Ambitwin che il dispositivo esiste e dove si trova. Puoi assegnarlo a una stanza, che è il modo più rapido, o metterlo in un punto preciso del modello.
+
+.who
+    **Chi può farlo:** Staff Org., Responsabile Org. e Amministratore del dominio dell'edificio.
+
+## Quale modo scegliere
+
+| Situazione | Modo |
+|---|---|
+| Ti basta sapere in che stanza è | In una stanza |
+| Vuoi vedere il punto esatto sul modello | In un punto |
+| Il sensore è all'aperto, per esempio in cortile | In un punto |
+| È un router al centro del soffitto | In una stanza: il punto viene messo da solo |
+
+## In una stanza
+
+.steps
+    1. **Entra in modifica** Premi .press {Modifica sensori} nei controlli in basso.
+    2. **Seleziona la stanza** Fai clic sul modello o sulla sua scheda. Sotto la scheda compare .press {Aggiungi sensore a questa stanza}: premilo.
+    3. **Compila il modulo** Scrivi un nome e scegli il dispositivo. All'inizio è selezionato **Router**. Poi premi .press {Aggiungi}.
+
+       ![Il modulo con il nome Termostato Lab 2 bis e il dispositivo Termostato selezionato](@/images/add-in-room.png)
+    4. **Salva** Il sensore ha l'etichetta **Nuovo** e non è ancora registrato. Premi .press {Salva} nella barra in alto.
+
+       ![La barra in alto con il testo 1 modifica non salvata e il pulsante Salva cerchiato](@/images/unsaved.png)
+
+**Risultato:** la barra torna a dire **Nessuna modifica non salvata** e l'etichetta **Nuovo** scompare.
+
+## In un punto preciso
+
+.steps
+    1. **Entra in modifica** Premi .press {Modifica sensori}, poi il pulsante .press {Aggiungi sensore} che compare lì accanto.
+    2. **Compila il modulo** Scrivi nome e dispositivo, scegli **In un punto**, poi premi .press {Posiziona}.
+
+       ![Il modulo con il nome Router cortile, area coperta Cortile e la scelta In un punto](@/images/add-at-point.png)
+    3. **Fai clic dove si trova** Puoi scegliere una parete, un soffitto o il terreno intorno all'edificio. Un punto arancione segna la posizione.
+
+       ![Il modello con la griglia del terreno, il punto arancione e il riquadro verde con le coordinate](@/images/placing.png)
+    4. **Regola e conferma** Fai di nuovo clic, usa le frecce o scrivi le coordinate. Poi premi .press {Posiziona qui}.
+    5. **Salva** Premi .press {Salva} nella barra in alto.
+
+| Tasto | Effetto |
+|---|---|
+| Frecce | Spostano il punto di mezzo metro |
+| Shift con freccia su o giù | Cambia l'altezza |
+| Invio | Conferma la posizione |
+| Esc | Annulla |
+
+**X** e **Z** sono le due direzioni sul piano, **Y** è l'altezza. I valori sono in metri. Il punto non può scendere sotto il piano più basso.
+
+> Tip: Con .press {Vista dall'alto} è più facile centrare un punto a terra.
+
+## Area coperta: solo per i router
+
+Un router conta i dispositivi collegati in una zona, quindi devi dire quale: "Atrio piano terra", "Laboratori", "Cortile". Il campo è obbligatorio, e due router dello stesso edificio non possono coprire la stessa area.
+
+## Scegliere un buon nome
+
+Il nome è quello che leggi negli elenchi e nel modello. Metti il tipo e il luogo: "Termostato Lab 2" si capisce al volo, "Sensore 14" no.
+
+## Se non funziona
+
+### Non vedo Modifica sensori
+
+Il tuo ruolo in quel dominio è Membro, che può solo guardare.
+
+### Il pulsante Aggiungi resta spento
+
+Manca il nome, oppure l'area coperta se hai scelto **Router**. Se il sensore non è un router, cambia **Dispositivo**.
+
+### Leggo "Un altro router copre già questa area"
+
+Scegli un nome di area più preciso, per esempio "Laboratori, lato nord".
+
+### Leggo "Salvataggio non riuscito, riprova"
+
+Le modifiche sono ancora sullo schermo. Controlla la connessione e premi di nuovo **Salva**.
+
+## Pagine collegate
+
+- [Spostare, rinominare e togliere sensori](sensors-edit.qd)
+- [Vedere i sensori](sensors-view.qd)

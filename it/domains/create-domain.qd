@@ -1,0 +1,56 @@
+.docname {Creare un dominio}
+.include {docs}
+
+Crea un dominio quando la tua organizzazione non è ancora su Ambitwin. Un **sottodominio** serve invece a dividere un'organizzazione grande: "ingegneria.ateneo.example" sta dentro "ateneo.example".
+
+.who
+    **Chi può farlo:** chiunque può creare un dominio nuovo. Per un sottodominio serve essere Responsabile Org. del dominio che lo contiene.
+
+## Creare un dominio nuovo
+
+.steps
+    1. **Apri la finestra** In **Domini** premi .press {Crea nuovo dominio}.
+
+       ![La finestra Crea nuovo dominio con nome e scelta Visibile dall'esterno](@/images/create-domain.png)
+    2. **Scrivi il nome** Usa la forma di un indirizzo web, per esempio "biblioteca.example". Sotto leggi come verrà creato.
+    3. **Scegli chi lo vede** Vedi la tabella qui sotto.
+    4. **Crea** Premi .press {Crea}.
+
+**Risultato:** il dominio compare nell'elenco e tu sei il suo **Responsabile Org.**
+
+| Visibile dall'esterno | Effetto |
+|---|---|
+| Spento | Dominio privato: si entra solo con un codice |
+| Acceso | Dominio pubblico: tutti lo vedono e possono iscriversi come Membro |
+
+> Warning: In un dominio pubblico chiunque si iscriva vede edifici e valori. Se hai un dubbio, lascialo privato.
+
+## Creare un sottodominio
+
+.steps
+    1. **Vai al pannello** Apri **Pannello Amministrazione** e premi .press {Aggiungi Nuovo Dominio}.
+
+       ![La stessa finestra con accanto al nome la scelta del dominio padre](@/images/create-subdomain.png)
+    2. **Scrivi solo la prima parte** Per esempio "lettere". Accanto scegli il dominio che lo contiene.
+    3. **Controlla e crea** Leggi il nome completo sotto il campo, poi premi .press {Crea}.
+
+Con **-- Nessuno --** al posto del dominio padre crei un dominio nuovo e separato.
+
+## Se non funziona
+
+### Leggo "Controlla il nome del dominio."
+
+Il nome deve avere un punto e finire con almeno due lettere. "biblioteca" non va bene, "biblioteca.example" sì. Spazi e accenti non sono ammessi.
+
+### Premo Crea e la finestra resta aperta
+
+La creazione non è riuscita, ma l'app non dice perché. Di solito il nome esiste già: provane un altro. Per un sottodominio, controlla di essere Responsabile Org. del dominio padre.
+
+### Posso rinominare o cancellare un dominio?
+
+Non dall'app. Scegli il nome con calma.
+
+## Pagine collegate
+
+- [Invitare persone](../administration/invite-people.qd)
+- [Registrare un edificio](../administration/register-building.qd)

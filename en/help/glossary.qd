@@ -1,0 +1,35 @@
+.docname {Glossary}
+.include {docs}
+
+The words you meet in Ambitwin, in alphabetical order.
+
+| Word | What it means |
+|---|---|
+| **Alert** | The message that arrives when a value goes over a threshold |
+| **AQI** | Air quality index. The lower it is, the better the air |
+| **Area covered** | The zone whose devices a router counts |
+| **Capacity** | A room's seats |
+| **Card** | A box with a number at the top of the Dashboard |
+| **CO2** | Carbon dioxide. It rises when there are many people and little fresh air |
+| **Column** | A measure shown in the Dashboard's table |
+| **Digital twin** | A 3D copy of the building with the real values of right now |
+| **Domain** | An organisation in Ambitwin, with its buildings and its members |
+| **DXF** | The format of technical drawings made with CAD programs |
+| **Invite code** | The code that lets you join a domain. Valid for 7 days and only once |
+| **JSON** | A text file that describes the building in a way a program can read |
+| **Measure** | What is measured: temperature, humidity, people |
+| **Occupancy** | How many seats are taken, as a number or a percentage |
+| **People counter** | The sensor that counts the people in a room |
+| **ppm** | Parts per million, the unit of CO2 |
+| **Reading** | A single value sent by a sensor |
+| **Role** | What you can do in a domain |
+| **Router** | The device that provides the network. Ambitwin uses its number of connected devices |
+| **Subdomain** | A domain inside another, for example a faculty inside a university |
+| **SVG** | A format for drawings made of lines |
+| **Threshold** | The limit beyond which a room is out of range |
+| **Vector** | A drawing made of lines, not of dots like a photo |
+
+## Related pages
+
+- [Roles and permissions](../getting-started/roles.qd)
+- [Problems and solutions](problems.qd)

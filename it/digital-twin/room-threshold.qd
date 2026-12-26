@@ -1,0 +1,72 @@
+.docname {Cambiare la soglia di una stanza}
+.include {docs}
+
+La soglia è la **temperatura massima accettabile** in una stanza. Decide due cose: il colore della stanza nel Gemello Digitale e il momento in cui parte un avviso.
+
+.who
+    **Chi può farlo:** Staff Org., Responsabile Org. e Amministratore del dominio dell'edificio. Un Membro vede i valori ma non può cambiarli.
+
+## Quando serve
+
+- Una stanza ha esigenze diverse dalle altre, come una sala server o un archivio.
+- Ricevi troppi avvisi per una stanza che è calda per natura.
+- Non ricevi avvisi per una stanza che invece dovresti controllare meglio.
+
+Per dare lo stesso limite a tutto l'edificio, cambia invece [la soglia dell'edificio](building-settings.qd).
+
+## Passaggi
+
+.steps
+    1. **Apri il Gemello Digitale** Scegli .press {Gemello Digitale} nel menu in alto. Se hai più edifici, seleziona quello giusto in **Strutture**, a sinistra.
+    2. **Trova la stanza** Cercala per nome in **Lista Stanze**, a destra, poi premi la matita accanto al nome.
+
+       ![La scheda della stanza Lab 2 con la matita cerchiata in alto a destra](@/images/room-pencil.png)
+    3. **Scrivi la temperatura massima e salva** Inserisci i gradi in **Temp Max (°C)** e premi .press {Salva}.
+
+       ![La finestra Soglia di Allerta Stanza con 26 gradi e il pulsante Salva cerchiato](@/images/room-window.png)
+
+**Risultato:** la finestra si chiude da sola e la nuova soglia è attiva. Vale solo per quella stanza, le altre non cambiano.
+
+## Quale valore vale
+
+Una stanza usa il primo valore che trova, in questo ordine:
+
+1. la soglia della stanza, se qualcuno l'ha impostata;
+2. la soglia dell'edificio;
+3. 27 °C, se non c'è nessuna delle due.
+
+**Esempio.** Campus Nord ha 27 °C. A Lab 2 imposti 26 °C. Poi qualcuno porta Campus Nord a 28 °C: Lab 2 resta a 26 °C, perché ha una soglia sua, mentre le stanze senza soglia propria passano a 28 °C.
+
+## Cosa succede quando la temperatura supera la soglia
+
+- La stanza diventa rossa nel Gemello Digitale.
+- Parte un avviso per le persone del dominio che hanno attivato gli avvisi di temperatura.
+- Se la stanza resta troppo calda, per la stessa stanza passano almeno 5 minuti fra un avviso e il successivo.
+- Quando la temperatura torna normale non arriva nessun messaggio.
+
+L'avviso parte quando il valore è **sopra** la soglia. Con soglia 26 °C, a 26.0 la stanza è già rossa ma non c'è avviso: arriva a 26.1.
+
+> Note: Può arrivare anche un avviso di stanza troppo fredda. Dipende dalla temperatura minima dell'edificio, che questa finestra non cambia.
+
+## Se non funziona
+
+### Non vedo la matita
+
+Il tuo ruolo in quel dominio è Membro, che può solo guardare. Chiedi a chi gestisce il dominio di cambiare la soglia per te.
+
+### Leggo "Aggiornamento stanza non riuscito"
+
+La modifica non è stata salvata. Controlla la connessione e premi di nuovo **Salva**. Se succede ancora, esci, accedi di nuovo e riprova.
+
+### Ho cambiato la soglia ma non ricevo avvisi
+
+Gli avvisi arrivano solo a chi li ha attivati, e solo se la temperatura è sopra il limite. Controlla prima il valore sulla scheda della stanza, poi [i tuoi avvisi](../administration/alert-subscriptions.qd).
+
+### Voglio cambiare nome o capienza della stanza
+
+Non si può fare da qui: nome, capienza, colore e forma arrivano dal modello caricato quando l'edificio è stato registrato.
+
+## Pagine collegate
+
+- [Capire i colori](room-colors.qd)
+- [Cambiare nome e soglia dell'edificio](building-settings.qd)

@@ -1,0 +1,72 @@
+.docname {Change a room's threshold}
+.include {docs}
+
+The threshold is the **highest acceptable temperature** in a room. It decides two things: the room's colour in the Digital Twin, and the moment an alert is sent.
+
+.who
+    **Who can do it:** Org. Staff, Org. Administrator and Admin of the building's domain. A Member sees the values but cannot change them.
+
+## When you need it
+
+- A room has different needs from the others, such as a server room or an archive.
+- You get too many alerts for a room that is naturally warm.
+- You get no alerts for a room you should watch more closely.
+
+To give the whole building the same limit, change [the building's threshold](building-settings.qd) instead.
+
+## Steps
+
+.steps
+    1. **Open the Digital Twin** Choose .press {Digital Twin} in the top menu. If you have several buildings, select the right one in **Buildings**, on the left.
+    2. **Find the room** Search for its name in **Rooms List**, on the right, then press the pencil next to the name.
+
+       ![The card of the room Lab 2 with the pencil circled at the top right](@/images/room-pencil.png)
+    3. **Type the maximum temperature and save** Enter the degrees in **Max Temp (°C)** and press .press {Save}.
+
+       ![The Room Alert Threshold window with 26 degrees and the Save button circled](@/images/room-window.png)
+
+**Result:** the window closes by itself and the new threshold is active. It applies only to that room, the others do not change.
+
+## Which value applies
+
+A room uses the first value it finds, in this order:
+
+1. the room's threshold, if someone set it;
+2. the building's threshold;
+3. 27 °C, if neither exists.
+
+**Example.** Campus Nord has 27 °C. You set Lab 2 to 26 °C. Then someone raises Campus Nord to 28 °C: Lab 2 stays at 26 °C, because it has its own threshold, while the rooms without one move to 28 °C.
+
+## What happens when the temperature passes the threshold
+
+- The room turns red in the Digital Twin.
+- An alert goes to the people of the domain who turned temperature alerts on.
+- If the room stays too hot, at least 5 minutes pass between one alert and the next for the same room.
+- When the temperature goes back to normal, no message is sent.
+
+The alert is sent when the value is **above** the threshold. With a 26 °C threshold, at 26.0 the room is already red but there is no alert: it is sent at 26.1.
+
+> Note: You may also get an alert for a room that is too cold. It depends on the building's minimum temperature, which this window does not change.
+
+## If it does not work
+
+### I cannot see the pencil
+
+Your role in that domain is Member, which can only look. Ask whoever manages the domain to change the threshold for you.
+
+### I read "Failed to update room"
+
+The change was not saved. Check your connection and press **Save** again. If it still happens, sign out, sign in again and retry.
+
+### I changed the threshold but get no alerts
+
+Alerts go only to people who turned them on, and only when the temperature is above the limit. Check the value on the room's card first, then [your alerts](../administration/alert-subscriptions.qd).
+
+### I want to change the room's name or capacity
+
+You cannot do it here: name, capacity, colour and shape come from the model uploaded when the building was registered.
+
+## Related pages
+
+- [Understand the colours](room-colors.qd)
+- [Change a building's name and threshold](building-settings.qd)

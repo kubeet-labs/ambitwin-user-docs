@@ -1,0 +1,50 @@
+.docname {Read the charts}
+.include {docs}
+
+The charts show how occupancy, temperature and air quality changed in the chosen building. They answer questions like "at what time does it fill up?" or "does it stay warm at night?".
+
+![The charts of occupancy, temperature and air quality over the last day](@/images/charts.png)
+
+## Open the charts
+
+.steps
+    1. **Change view** Press .press {Graphs}, next to **Table**.
+    2. **Choose the range** **1D** is the last day, one point an hour. **1W** is the last week and **1M** the last 30 days, one point a day.
+    3. **Choose the data** See the table below.
+    4. **Read a point** Move the mouse over the line to see time and value.
+
+| Data | What it shows | When to use it |
+|---|---|---|
+| **AVG** | The average | For the general trend |
+| **SUM** | The sum | Only for occupancy: the other charts go away, because adding temperatures makes no sense |
+| **MIN** | The lowest value | For the cold at night |
+| **MAX** | The highest value | For the peaks |
+
+## An example
+
+You want to know if it gets too hot in the afternoon. Choose **MAX** and **1W**: if the highest point of every day is over 27 °C, the problem repeats and is not a one-off.
+
+> Warning: If the line drops to zero, it is often not a real value. Where a reading is missing the chart draws zero: check that the sensors were working at that time.
+
+## The Start Simulator button
+
+It sends **invented values** from the building's sensors, to try the app without real devices. Do not use it on a real building: the invented values end up together with the real ones. You need at least the Org. Staff role; if you are a Member the button has no effect.
+
+## If it does not work
+
+### I only see one chart
+
+**SUM** is on. Choose **AVG** and all three come back.
+
+### The chart is flat at zero
+
+There are no readings in that range. Try a longer one.
+
+### I want the chart of one room
+
+It is not there yet: charts count for the whole building. A room's values are in the [table](room-table.qd) or in the [3D model](../digital-twin/read-room.qd).
+
+## Related pages
+
+- [Read and filter the table](room-table.qd)
+- [Understand the colours](../digital-twin/room-colors.qd)

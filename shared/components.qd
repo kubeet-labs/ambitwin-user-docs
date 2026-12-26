@@ -1,0 +1,18 @@
+.function {press}
+    label:
+    .text {**.label**} classname:{g-press}
+
+.function {steps}
+    content:
+    .container classname:{g-steps}
+        .content
+
+.function {legend}
+    content:
+    .container classname:{g-legend}
+        .content
+
+.function {who}
+    content:
+    .container classname:{g-who}
+        .content

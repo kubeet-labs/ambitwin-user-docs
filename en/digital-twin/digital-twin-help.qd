@@ -1,0 +1,71 @@
+.docname {Digital Twin: problems and questions}
+.include {docs}
+
+Short answers, with a link to the full page.
+
+## Messages you may read
+
+| Message | What it means | What to do |
+|---|---|---|
+| No buildings found | The search finds nothing, or you have no buildings | [Choose a building and a floor](buildings-floors.qd) |
+| No rooms found | No room with that name on the chosen floor | [Read a room's values](read-room.qd) |
+| Failed to update room | The threshold was not saved | [Change a room's threshold](room-threshold.qd) |
+| Save failed, try again | The sensors were not saved | [Move, rename and remove sensors](sensors-edit.qd) |
+| Another router already covers this area | Two routers cannot have the same area | [Add a sensor](sensors-add.qd) |
+| 1 unplaced sensor | A sensor is registered without a place | [Move, rename and remove sensors](sensors-edit.qd) |
+
+## View and model
+
+### The building has disappeared
+
+Press .press {Reset View}. If it disappeared after **Focus on Room**, press that button again.
+
+### I cannot select a room
+
+If the view turns by itself, turn **Panorama Mode** off. If you are placing a sensor, press Esc.
+
+### Can I change the shape of the rooms?
+
+No. The shape comes from the model uploaded when the building was registered.
+
+## Values and colours
+
+### How often do the values update?
+
+By themselves, as soon as a new reading arrives. There is no need to reload the page.
+
+### Why is there a dash instead of a number?
+
+No reading has arrived for that room yet. See [Read a room's values](read-room.qd).
+
+### Why do two rooms with the same temperature have different colours?
+
+The colour depends on how far the room is from its limit, and each room can have its own. See [Understand the colours](room-colors.qd).
+
+### Everything stays grey in Temperature Mode
+
+Switch to .press {Air Quality Mode} and back.
+
+## Thresholds and alerts
+
+### What is the difference between a room's threshold and the building's?
+
+The building's applies to every room that does not have its own. The room's always wins. See [Change a room's threshold](room-threshold.qd).
+
+### Why do I get no alerts?
+
+Alerts go only to people who turned them on, and only when the value passes the threshold. See [Turn on alerts](../administration/alert-subscriptions.qd).
+
+### Why do I get the same alert more than once?
+
+The room is still past the threshold. For the same room, at least 5 minutes pass between one alert and the next.
+
+## Permissions
+
+### I cannot see the pencil or Edit sensors
+
+In that building's domain you are a Member, which can only look. Ask whoever manages the domain to make the change, or to change your role.
+
+### I see the pencil in one building and not in another
+
+This is normal: your role is set domain by domain.

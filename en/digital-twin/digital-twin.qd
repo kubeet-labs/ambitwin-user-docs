@@ -1,0 +1,60 @@
+.docname {How the Digital Twin works}
+.include {docs}
+
+The Digital Twin is the 3D model of your building, with sensor values updated in real time. It answers questions like "which room is too hot?", "where are people right now?" and "which sensors are in this lab?" in a few seconds.
+
+Open it from **Digital Twin** in the top menu.
+
+## The four areas
+
+![The Digital Twin: list of buildings on the left, 3D model in the centre, list of rooms on the right, controls at the bottom](@/images/overview.png)
+
+.legend
+    1. **Buildings** Choose the building and the floor to look at.
+    2. **3D model** Every box is a room. Click a room to select it.
+    3. **Rooms List** Temperature, air quality (AQI) and people in each room.
+    4. **Scene controls** View, zoom, colours and sensors.
+
+The arrow next to each panel's title closes it, to leave more space for the model. A button with the same name stays in its place: press it to open the panel again.
+
+The model and the list are linked. Click a room in the model and the list scrolls to its card. Click a card and the room stands out in the model. A second click clears the selection.
+
+## The controls at the bottom
+
+![The controls bar with eleven numbered buttons](@/images/toolbar.png)
+
+.legend
+    1. **Reset View** Goes back to the starting view.
+    2. **Focus on Room** Moves the view to the selected room. It is grey when nothing is selected.
+    3. **Zoom In** Moves closer.
+    4. **Zoom Out** Moves away.
+    5. **Top view** Shows the building like a floor plan.
+    6. **Panorama Mode** Turns the view around the building by itself.
+    7. **Temperature Mode** Colours the rooms by temperature.
+    8. **Air Quality Mode** Colours the rooms by air quality.
+    9. **Show sensors** Shows where the sensors are.
+    10. **Edit sensors** Adds, moves and removes sensors. Only people who can edit see it.
+    11. **Render style** Changes how the model looks.
+
+> Tip: Rest the mouse on a button to read its name.
+
+## Who can do what
+
+| What | Member | Org. Staff | Org. Administrator | Admin |
+|---|---|---|---|---|
+| Look at the model, values and sensors | Yes | Yes | Yes | Yes |
+| Change a room's threshold | No | Yes | Yes | Yes |
+| Change a building's name and threshold | No | Yes | Yes | Yes |
+| Add, move and remove sensors | No | Yes | Yes | Yes |
+
+Your role is set domain by domain: you can be Org. Staff in one and Member in another. What counts is your role in the domain of the building you are looking at. If you cannot edit, the pencils and **Edit sensors** do not appear.
+
+## Where to start
+
+- [Move around the 3D model](move-view.qd)
+- [Choose a building and a floor](buildings-floors.qd)
+- [Read a room's values](read-room.qd)
+- [Understand the colours](room-colors.qd)
+- [Change a room's threshold](room-threshold.qd)
+- [See the sensors](sensors-view.qd)
+- [Problems and questions](digital-twin-help.qd)

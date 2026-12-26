@@ -1,0 +1,50 @@
+.docname {Vedere i sensori}
+.include {docs}
+
+Premi .press {Mostra sensori} nei controlli in basso per vedere quali dispositivi ci sono e dove si trovano. Lo può fare chiunque, anche un Membro.
+
+![Il modello con i sensori: icone dentro le stanze, numeri sopra le stanze e filtri in basso](@/images/sensors-mode.png)
+
+## Cosa vedi
+
+- **Un'icona** è un sensore, nel punto in cui è montato. Passaci sopra con il mouse per leggere il nome.
+- **Un numero** sopra una stanza dice quanti sensori contiene. Conta anche quelli assegnati alla stanza senza un punto preciso, che non hanno un'icona.
+- **I filtri** in basso mostrano i tipi presenti e quanti sono. Fai clic su un tipo per nasconderlo, fai di nuovo clic per rivederlo.
+
+## I quattro dispositivi
+
+| Dispositivo | Cosa misura |
+|---|---|
+| **Router** | Quanti telefoni e computer sono collegati nella sua area |
+| **Termostato** | La temperatura |
+| **Stazione qualità aria** | CO₂, indice AQI e umidità |
+| **Contapersone** | Quante persone ci sono |
+
+> Note: Nell'app in italiano gli ultimi due compaiono per ora in inglese: **Air quality station** e **People counter**.
+
+## I sensori di una sola stanza
+
+.steps
+    1. **Seleziona la stanza** Fai clic sul modello o sulla scheda in **Lista Stanze**.
+    2. **Guarda sotto la scheda** Trovi l'elenco **Sensori** con nome e tipo di ognuno. Per i router leggi anche l'area coperta.
+
+**Esempio.** Il numero sopra Lab 2 è 3, ma le icone sono due. Il terzo è un termostato assegnato alla stanza senza un punto preciso: lo trovi nell'elenco sotto la scheda.
+
+## Se non funziona
+
+### Non vedo nessuna icona
+
+Controlla che .press {Mostra sensori} sia acceso e che il tipo non sia nascosto nei filtri. Se hai scelto un piano, i numeri compaiono solo sulle stanze di quel piano.
+
+### Non vedo i filtri
+
+Compaiono quando l'edificio ha almeno due tipi di dispositivo.
+
+### In alto a destra leggo "sensore senza posizione"
+
+Quel sensore è registrato, ma nessuno ha detto dove si trova. Chi può modificare lo sistema in [Spostare, rinominare e togliere sensori](sensors-edit.qd).
+
+## Pagine collegate
+
+- [Aggiungere un sensore](sensors-add.qd)
+- [Spostare, rinominare e togliere sensori](sensors-edit.qd)

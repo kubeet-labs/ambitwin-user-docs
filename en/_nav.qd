@@ -1,0 +1,49 @@
+###! .icon {flag} Getting started
+- [First sign-in](getting-started/first-sign-in.qd)
+- [Find your way in the menu](getting-started/app-menu.qd)
+- [Roles and permissions](getting-started/roles.qd)
+
+###! .icon {grid} Dashboard
+- [Dashboard overview](dashboard/dashboard.qd)
+- [Choose the cards](dashboard/dashboard-cards.qd)
+- [Read the table](dashboard/room-table.qd)
+- [Choose the columns](dashboard/table-columns.qd)
+- [Read the charts](dashboard/charts.qd)
+- [Problems and questions](dashboard/dashboard-help.qd)
+
+###! .icon {box} Digital Twin
+- [Overview](digital-twin/digital-twin.qd)
+- [Move around the 3D model](digital-twin/move-view.qd)
+- [Building and floor](digital-twin/buildings-floors.qd)
+- [A room's values](digital-twin/read-room.qd)
+- [Understand the colours](digital-twin/room-colors.qd)
+- [A room's threshold](digital-twin/room-threshold.qd)
+- [A building's name and threshold](digital-twin/building-settings.qd)
+- [See the sensors](digital-twin/sensors-view.qd)
+- [Add a sensor](digital-twin/sensors-add.qd)
+- [Edit sensors](digital-twin/sensors-edit.qd)
+- [Problems and questions](digital-twin/digital-twin-help.qd)
+
+###! .icon {globe} Domains
+- [See, join, leave](domains/domains.qd)
+- [Join with a code](domains/join-code.qd)
+- [Create a domain](domains/create-domain.qd)
+
+###! .icon {shield-check} Administration
+- [Panel overview](administration/administration.qd)
+- [Register a building](administration/register-building.qd)
+- [Prepare the floor plans](administration/floor-plans.qd)
+- [Invite people](administration/invite-people.qd)
+- [Turn on alerts](administration/alert-subscriptions.qd)
+
+###! .icon {bell} Notifications and assistant
+- [Notifications](notifications/notifications.qd)
+- [Talk to the assistant](notifications/assistant.qd)
+
+###! .icon {person} Account
+- [Profile](account/profile.qd)
+- [Password](account/password.qd)
+
+###! .icon {question-circle} Help
+- [Problems and solutions](help/problems.qd)
+- [Glossary](help/glossary.qd)

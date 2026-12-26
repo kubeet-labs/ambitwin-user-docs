@@ -1,0 +1,48 @@
+.docname {Profile: name and email}
+.include {docs}
+
+In your profile you change the name that others see and the email you sign in with.
+
+## Open the settings
+
+.steps
+    1. **Open the menu** Press your name, at the top right.
+
+       ![The profile menu with Settings and Logout](@/images/profile-menu.png)
+    2. **Choose Settings** The **Account Settings** window opens.
+
+       ![The Account Settings window with profile and password](@/images/account.png)
+
+## Change name or email
+
+.steps
+    1. **Start editing** Press the pencil next to your name.
+    2. **Type the new details** The name is optional, the email is not.
+    3. **Save** Press .press {Save}.
+
+**Result:** you read "Profile updated." and the name at the top changes.
+
+> Warning: Your email is also your username. After changing it, sign in with the new one.
+
+## If it does not work
+
+### I read "That email is already registered."
+
+Another account uses that email. Choose a different one, or sign in with that account.
+
+### I read "Something went wrong. Please try again."
+
+Check your connection and press **Save** again.
+
+### How do I change my picture?
+
+You cannot from the app. Without a picture you see your initials.
+
+### How do I delete my account?
+
+The app has no button for it. Ask the person who runs Ambitwin in your organisation.
+
+## Related pages
+
+- [Change your password](password.qd)
+- [Change the language](../getting-started/app-menu.qd)

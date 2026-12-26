@@ -1,0 +1,50 @@
+.docname {Leggere i grafici}
+.include {docs}
+
+I grafici mostrano come sono cambiati occupazione, temperatura e qualità dell'aria nell'edificio scelto. Servono a rispondere a domande come "a che ora si riempie?" o "di notte resta caldo?".
+
+![I grafici di occupazione, temperatura e qualità dell'aria nell'ultimo giorno](@/images/charts.png)
+
+## Aprire i grafici
+
+.steps
+    1. **Cambia vista** Premi .press {Grafici}, accanto a **Tabella**.
+    2. **Scegli il periodo** **1D** è l'ultimo giorno, un punto ogni ora. **1W** è l'ultima settimana e **1M** gli ultimi 30 giorni, un punto al giorno.
+    3. **Scegli il dato** Vedi la tabella qui sotto.
+    4. **Leggi un punto** Passa il mouse sulla linea per vedere ora e valore.
+
+| Dato | Cosa mostra | Quando usarlo |
+|---|---|---|
+| **AVG** | La media | Per l'andamento generale |
+| **SUM** | La somma | Solo per l'occupazione: gli altri grafici spariscono, perché sommare temperature non ha senso |
+| **MIN** | Il valore più basso | Per il freddo di notte |
+| **MAX** | Il valore più alto | Per i picchi |
+
+## Un esempio
+
+Vuoi sapere se di pomeriggio fa troppo caldo. Scegli **MAX** e **1W**: se il punto più alto di ogni giorno supera 27 °C, il problema si ripete e non è un caso isolato.
+
+> Warning: Se la linea scende a zero, spesso non è un valore vero. Dove manca una lettura il grafico disegna zero: controlla che i sensori funzionassero in quel momento.
+
+## Il pulsante Avvia Simulatore
+
+Manda **valori inventati** dai sensori dell'edificio, per provare l'app senza dispositivi veri. Non usarlo su un edificio reale: i valori finti finiscono insieme a quelli veri. Serve almeno il ruolo Staff Org.; se sei Membro il pulsante non ha effetto.
+
+## Se non funziona
+
+### Vedo solo un grafico
+
+È attivo **SUM**. Scegli **AVG** e tornano tutti e tre.
+
+### Il grafico è piatto a zero
+
+In quel periodo non ci sono letture. Prova un periodo più lungo.
+
+### Voglio il grafico di una sola stanza
+
+Non c'è ancora: i grafici valgono per tutto l'edificio. I valori di una stanza sono nella [tabella](room-table.qd) o nel [modello 3D](../digital-twin/read-room.qd).
+
+## Pagine collegate
+
+- [Leggere e filtrare la tabella](room-table.qd)
+- [Capire i colori](../digital-twin/room-colors.qd)

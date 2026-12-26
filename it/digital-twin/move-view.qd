@@ -1,0 +1,64 @@
+.docname {Muoversi nel modello 3D}
+.include {docs}
+
+Il modello si gira, si sposta e si ingrandisce con il mouse. I pulsanti in basso fanno le stesse cose, più alcune viste già pronte.
+
+## Con il mouse
+
+| Voglio | Come |
+|---|---|
+| Girare intorno all'edificio | Tieni premuto il tasto sinistro e trascina |
+| Spostare la vista di lato | Tieni premuto il tasto destro e trascina |
+| Avvicinare o allontanare | Gira la rotella |
+| Selezionare una stanza | Fai clic sulla stanza |
+| Togliere la selezione | Fai di nuovo clic sulla stessa stanza |
+
+## Con i pulsanti
+
+| Pulsante | Quando usarlo |
+|---|---|
+| .press {Reimposta Vista} | Ti sei perso e vuoi ricominciare dalla vista iniziale |
+| .press {Zoom Avanti} e .press {Zoom Indietro} | Non hai la rotella, per esempio su un portatile |
+| .press {Vista dall'alto} | Vuoi vedere l'edificio come una pianta, o mettere un sensore a terra |
+| .press {Focus su Stanza} | Vuoi portare al centro la stanza selezionata |
+| .press {Modalità Panorama} | Vuoi mostrare l'edificio su uno schermo, senza toccare nulla |
+
+## Trovare una stanza e portarla al centro
+
+.steps
+    1. **Cerca la stanza** In **Lista Stanze**, a destra, scrivi una parte del nome nel campo di ricerca.
+    2. **Selezionala** Fai clic sulla sua scheda. Nel modello la stanza diventa più scura delle altre.
+    3. **Premi Focus su Stanza** La vista si sposta sulla stanza, che viene disegnata solo con il contorno.
+    4. **Torna indietro** Premi di nuovo .press {Focus su Stanza}: torni alla vista iniziale.
+
+## Far girare l'edificio da solo
+
+Premi .press {Modalità Panorama}: la vista gira lentamente intorno all'edificio. Finché è attiva non puoi selezionare stanze né usare gli altri pulsanti di vista. Premila di nuovo per fermarla.
+
+## Cambiare l'aspetto
+
+.press {Stile di resa}, l'ultimo pulsante, passa da uno stile all'altro:
+
+- **Guscio fantasma**: le stanze sono trasparenti e i bordi risaltano. È lo stile migliore per vedere dentro.
+- **Dissolvenza in profondità**: la trasparenza cambia con la distanza. Aiuta a capire che cosa sta davanti e che cosa dietro.
+
+La scelta resta salvata in questo browser. I dati non cambiano.
+
+## Se non funziona
+
+### Non vedo più l'edificio
+
+Hai spostato la vista troppo lontano. Premi .press {Reimposta Vista}.
+
+### Dopo Focus su Stanza la scena è vuota
+
+Premi di nuovo .press {Focus su Stanza}: il modello ricompare. Per vedere bene la stanza, selezionala e avvicinati con la rotella.
+
+### I pulsanti di vista sono grigi
+
+La **Modalità Panorama** è attiva: spegnila. Se è grigio solo **Focus su Stanza**, seleziona prima una stanza.
+
+## Pagine collegate
+
+- [Scegliere edificio e piano](buildings-floors.qd)
+- [Com'è fatto il Gemello Digitale](digital-twin.qd)

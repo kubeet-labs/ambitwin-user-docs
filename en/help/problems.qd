@@ -1,0 +1,67 @@
+.docname {Problems and solutions}
+.include {docs}
+
+Look for the message you read, or for the section that looks like your problem.
+
+## Try this first
+
+1. **Reload the page.** Saved changes are not lost.
+2. **Check your connection.** If you see **Offline**, wait a few seconds.
+3. **Check the domain.** Almost always, if something is missing, the right role is missing.
+
+## Sign-in and account
+
+| Message | What to do |
+|---|---|
+| Incorrect username or password. | [First sign-in](../getting-started/first-sign-in.qd) |
+| That email is already registered. | Sign in instead of registering |
+| Your session has expired. Please sign in again. | Press **Login** in the message |
+| Sign-in did not complete. Please try again. | Go back to the home page and try again with Google |
+| New passwords do not match. | [Change your password](../account/password.qd) |
+| Something went wrong. Please try again. | Check your connection and try again |
+
+## Domains and invitations
+
+| Message | What to do |
+|---|---|
+| That code is invalid, already used, or expired. | [Join with a code](../domains/join-code.qd) |
+| Please check the domain name. | [Create a domain](../domains/create-domain.qd) |
+| You're the last admin of this domain | [Domains](../domains/domains.qd) |
+| No invite codes for this domain | [Invite people](../administration/invite-people.qd) |
+| No domains to manage | [Administrator Panel](../administration/administration.qd) |
+
+## Buildings, rooms and sensors
+
+| Message | What to do |
+|---|---|
+| No buildings found | [Join a domain](../domains/domains.qd) |
+| Found no rooms | [Prepare the floor plans](../administration/floor-plans.qd) |
+| Invalid JSON file | [Register a building](../administration/register-building.qd) |
+| The building could not be registered. Try again. | [Register a building](../administration/register-building.qd) |
+| Save failed, try again | [Edit sensors](../digital-twin/sensors-edit.qd) |
+
+## I cannot see a button
+
+It is almost always the role. A Member can only look: see [Roles and permissions](../getting-started/roles.qd).
+
+## A value is wrong
+
+.steps
+    1. **See if it updates** A dash means that no readings arrived.
+    2. **Check the sensor** In the Digital Twin check that the room has one of that kind.
+    3. **Compare** If the value is odd but it moves, check the device on site.
+
+## The 3D model is slow or empty
+
+- Close the browser's other tabs.
+- Update the browser.
+- Press **Reset View**.
+
+## Other answers
+
+- [Digital Twin: problems and questions](../digital-twin/digital-twin-help.qd)
+- [Dashboard: problems and questions](../dashboard/dashboard-help.qd)
+
+## Did you not find the answer?
+
+Write to the person who runs Ambitwin in your organisation. It helps a lot to say: the page, what you pressed, the exact message and the time.

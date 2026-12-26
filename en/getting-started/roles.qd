@@ -1,0 +1,44 @@
+.docname {Roles and permissions}
+.include {docs}
+
+What you can do depends on your **role**, and a role counts domain by domain. You can be an Administrator in one and a Member in another.
+
+## The roles
+
+| Role | In short |
+|---|---|
+| **Member** | Looks at everything, changes nothing |
+| **Org. Staff** | Looks at and changes buildings, thresholds and sensors |
+| **Org. Administrator** | Like Staff, and also invites people and creates subdomains |
+| **Admin** | Runs the platform. This role is assigned outside the app |
+
+## Who can do what
+
+| Action | Member | Org. Staff | Org. Administrator |
+|---|---|---|---|
+| See buildings, values and charts | yes | yes | yes |
+| Use the assistant | yes | yes | yes |
+| Turn on alerts | no | yes | yes |
+| Change thresholds and the building's name | no | yes | yes |
+| Add and edit sensors | no | yes | yes |
+| Choose the Dashboard's cards and columns | no | yes | yes |
+| Register a building | no | yes | yes |
+| Create invitations | no | no | yes |
+| Create a subdomain | no | no | yes |
+
+Anyone can create a new domain: whoever creates it becomes its Org. Administrator.
+
+## Find your role
+
+Open **Domains** and look at the **Your Role** column.
+
+![The Domains page, with the Your Role column](@/images/domains.png)
+
+## Change role
+
+You cannot do it yourself. Ask an Org. Administrator for an invite code with the right role and use it: if you already belong to the domain, the code only changes your role.
+
+## Related pages
+
+- [Join with a code](../domains/join-code.qd)
+- [Invite people](../administration/invite-people.qd)

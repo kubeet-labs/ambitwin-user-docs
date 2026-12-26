@@ -1,0 +1,53 @@
+.docname {Choose the columns}
+.include {docs}
+
+You decide which measures the table shows and in which order. As with the cards, the choice counts for that building and **everyone sees it**.
+
+.who
+    **Who can do it:** Org. Staff, Org. Administrator and Admin of the building's domain.
+
+## Change the columns
+
+.steps
+    1. **Start editing** In the **Table** view press .press {Edit columns}.
+
+       ![The table while editing, with the Add column box open](@/images/columns-edit.png)
+    2. **Add** Press .press {Add column} and choose a measure.
+    3. **Remove** Press the red X on the column.
+    4. **Replace** Click a column's name and choose another measure under **Replace with**.
+    5. **Reorder** Drag the column's name where you want it.
+    6. **Save** Press .press {Save}.
+
+## The available measures
+
+| Column | What it measures |
+|---|---|
+| **Capacity** | The room's seats |
+| **Occupancy** | People counted, as a number and a percentage |
+| **Temperature** | In degrees |
+| **Humidity** | As a percentage |
+| **CO2** | Carbon dioxide, in ppm (parts per million). It rises when the air is stale |
+| **Indoor Air Quality** | AQI index: the lower, the better |
+| **Connected devices** | Phones and computers connected to the router |
+| **Estimated people** and **Estimated occupancy** | A calculation from the devices, useful where there is no people counter |
+
+> Note: An estimate can be wrong: one person with a phone and a computer counts as two devices. If you have a people counter, trust that.
+
+## If it does not work
+
+### I read "Could not load the available columns"
+
+Press .press {Retry}. If it goes on, check your connection.
+
+### I press Save and I am still editing
+
+The save failed, but the app shows no message. Wait a moment and press **Save** again.
+
+### I read "Every available column is already shown"
+
+There is nothing else to add.
+
+## Related pages
+
+- [Read and filter the table](room-table.qd)
+- [Choose the cards](dashboard-cards.qd)

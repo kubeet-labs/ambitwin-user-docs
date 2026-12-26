@@ -1,0 +1,49 @@
+.docname {Dashboard: problems and questions}
+.include {docs}
+
+Short answers, with a link to the full page.
+
+## Messages you may read
+
+| Message | What it means | What to do |
+|---|---|---|
+| Select a building to view data | You have not chosen a building, or you have none | [Join a domain](../domains/domains.qd) |
+| No reading yet | No sensor has sent that measure yet | [See the sensors](../digital-twin/sensors-view.qd) |
+| No report for 5+ min | The routers stopped sending data | Check that the routers are on |
+| Offline | The live connection dropped | Wait: the app tries again by itself |
+| The cards could not be saved. Try again. | The cards were not saved | [Choose the cards](dashboard-cards.qd) |
+| Could not load the available columns | The list of measures did not arrive | [Choose the columns](table-columns.qd) |
+
+## Numbers
+
+### Why does the average not match the values I see?
+
+The average only uses the rooms that sent a reading. Those with a dash do not count.
+
+### Why does Rooms in alert say 0 if a room is too hot?
+
+That card only counts full or overcrowded rooms. For temperature see [Turn on alerts](../administration/alert-subscriptions.qd).
+
+### Occupancy is over 100%. Is it an error?
+
+No: there are more people than seats. If it happens often, the room's capacity may be wrong.
+
+## Cards and columns
+
+### I changed the columns and a colleague noticed
+
+That is how it works: cards and columns are shared by everyone who sees the building.
+
+### Can I have a view of my own?
+
+No. You can use the table's filters, which only count for you.
+
+## Buildings
+
+### A building is missing from the list
+
+You do not belong to its domain. See [Domains](../domains/domains.qd).
+
+### Can I download the data?
+
+The app has no export button yet.

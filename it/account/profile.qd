@@ -1,0 +1,48 @@
+.docname {Profilo: nome ed email}
+.include {docs}
+
+Nel profilo cambi il nome che gli altri vedono e l'email con cui entri.
+
+## Aprire le impostazioni
+
+.steps
+    1. **Apri il menu** Premi il tuo nome, in alto a destra.
+
+       ![Il menu del profilo con Impostazioni ed Esci](@/images/profile-menu.png)
+    2. **Scegli Impostazioni** Si apre la finestra **Impostazioni Account**.
+
+       ![La finestra Impostazioni Account con profilo e password](@/images/account.png)
+
+## Cambiare nome o email
+
+.steps
+    1. **Entra in modifica** Premi la matita accanto al tuo nome.
+    2. **Scrivi i nuovi dati** Il nome è facoltativo, l'email no.
+    3. **Salva** Premi .press {Salva}.
+
+**Risultato:** leggi "Profilo aggiornato." e il nome in alto cambia.
+
+> Warning: L'email è anche il tuo nome utente. Dopo averla cambiata, accedi con quella nuova.
+
+## Se non funziona
+
+### Leggo "Questa email è già registrata."
+
+Un altro account usa quell'email. Scegline un'altra, oppure entra con quell'account.
+
+### Leggo "Qualcosa è andato storto. Riprova."
+
+Controlla la connessione e premi di nuovo **Salva**.
+
+### Come cambio la foto?
+
+Dall'app non si può. Senza una foto vedi le tue iniziali.
+
+### Come cancello il mio account?
+
+L'app non ha un pulsante per farlo. Chiedi a chi gestisce Ambitwin nella tua organizzazione.
+
+## Pagine collegate
+
+- [Cambiare la password](password.qd)
+- [Cambiare lingua](../getting-started/app-menu.qd)

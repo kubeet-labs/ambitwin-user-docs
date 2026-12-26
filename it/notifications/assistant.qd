@@ -1,0 +1,59 @@
+.docname {Parlare con l'assistente}
+.include {docs}
+
+L'assistente risponde a domande scritte con parole tue su edifici, stanze, occupazione e sul funzionamento di Ambitwin.
+
+## Fare una domanda
+
+.steps
+    1. **Apri l'assistente** Premi il pulsante verde in basso a sinistra.
+
+       ![La finestra dell'assistente con una domanda e la risposta](@/images/assistant.png)
+    2. **Scrivi** Usa il campo in fondo. Invio manda la domanda, Shift con Invio va a capo.
+    3. **Leggi le fonti** Se la risposta viene da un documento, sotto trovi **Fonti** con il nome.
+
+## Domande che funzionano bene
+
+| Invece di | Scrivi |
+|---|---|
+| "Temperatura?" | "Che temperatura c'è adesso in Lab 2 di Campus Nord?" |
+| "È pieno?" | "Quali stanze di Campus Nord sono piene?" |
+| "Non va" | "Come aggiungo un termostato a una stanza?" |
+
+Scrivi sempre il nome dell'edificio e della stanza.
+
+> Warning: L'assistente può sbagliare. Prima di una decisione importante controlla il valore nel [Cruscotto](../dashboard/dashboard.qd).
+
+## Gestire le conversazioni
+
+| Comando | Effetto |
+|---|---|
+| Elenco in alto | Riapre una conversazione salvata |
+| **+** | Ne inizia una nuova |
+| Matita | La rinomina |
+| Cestino | La elimina per sempre, dopo una conferma |
+
+Inizia una conversazione nuova quando cambi argomento: l'assistente tiene conto di quello che hai scritto prima.
+
+## Cosa può vedere
+
+Usa i tuoi permessi: non ti mostra edifici di domini di cui non fai parte.
+
+## Se non funziona
+
+### Il campo è spento e leggo "Accedi per parlare con l'agente…"
+
+Devi prima accedere.
+
+### La domanda sparisce e compare un errore
+
+La risposta non è arrivata. Scrivi di nuovo la domanda.
+
+### Risponde che non trova dati
+
+Controlla il nome della stanza e di far parte del dominio dell'edificio.
+
+## Pagine collegate
+
+- [Glossario](../help/glossary.qd)
+- [Problemi e soluzioni](../help/problems.qd)

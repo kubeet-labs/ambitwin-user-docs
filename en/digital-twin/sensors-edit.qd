@@ -1,0 +1,81 @@
+.docname {Move, rename and remove sensors}
+.include {docs}
+
+Every change to sensors works the same way: you start editing, change what you want and save at the end. Until you press **Save**, nothing changes for anyone.
+
+.who
+    **Who can do it:** Org. Staff, Org. Administrator and Admin of the building's domain.
+
+## Before anything else
+
+Press .press {Edit sensors} in the controls at the bottom. The icons appear in the model and the changes bar opens at the top.
+
+## Rename
+
+.steps
+    1. **Select the room** The list of its sensors is under the card.
+    2. **Press the pencil next to the sensor** Type the new name.
+    3. **Confirm with Enter** With Esc the old name comes back.
+
+## Move
+
+.steps
+    1. **Click the sensor's icon** In the model, not in the list.
+    2. **Click the new point** You can adjust it with the arrow keys or the coordinates.
+    3. **Press Move here** The sensor's room is updated to match the new point.
+
+Keys and coordinates are explained in [Add a sensor](sensors-add.qd).
+
+A sensor assigned to a room without an exact point has no icon, so it cannot be moved this way. Remove it and add it again where you need it.
+
+## Change a router's area
+
+In the room's list of sensors, every router has a field with its area. Type the new one. If you leave it empty, or if another router already covers it, the old one stays.
+
+## Remove
+
+Press the bin next to the sensor: it leaves the list at once, without asking. If you made a mistake, press .press {Discard} in the bar at the top before saving. Be careful: **Discard** drops every unsaved change, not only the last one.
+
+> Warning: After **Save** a removed sensor cannot be recovered. To have it back you must register it again.
+
+## Fix unplaced sensors
+
+![The box 1 unplaced sensor with the Move to room menu](@/images/unplaced.png)
+
+The red box at the top of **Rooms List** shows the sensors registered without a room and without a point. The model cannot show them.
+
+.steps
+    1. **Start editing** The **Move to room…** menu appears under each sensor.
+    2. **Choose the room** The sensor leaves the box and moves to that room.
+    3. **Save** When none is left, the box disappears.
+
+## Save or discard
+
+![The bar with 1 unsaved change, Discard and Save](@/images/unsaved.png)
+
+| I want to | How |
+|---|---|
+| Register everything | .press {Save} |
+| Go back to how it was | .press {Discard} in the bar |
+| Stop editing | .press {Edit sensors} again |
+
+The sensors you touched have the **New** or **Edited** label. If you stop editing, change building or change page with unsaved changes, Ambitwin asks you to confirm. If you confirm, the changes are lost.
+
+## If it does not work
+
+### I click the icon but nothing happens
+
+Icons move only while editing: press .press {Edit sensors}. If the view turns instead, you are dragging: make a quick click.
+
+### The point ends up in the wrong room
+
+Walls are transparent and it is easy to hit the one behind. Turn the view, choose a single floor, or correct the coordinates by hand.
+
+### I read "Save failed, try again"
+
+Your changes are not lost. Check your connection and press **Save** again.
+
+## Related pages
+
+- [Add a sensor](sensors-add.qd)
+- [See the sensors](sensors-view.qd)

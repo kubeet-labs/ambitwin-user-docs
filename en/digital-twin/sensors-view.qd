@@ -1,0 +1,48 @@
+.docname {See the sensors}
+.include {docs}
+
+Press .press {Show sensors} in the controls at the bottom to see which devices there are and where. Anyone can do it, including a Member.
+
+![The model with its sensors: icons inside the rooms, numbers above the rooms and filters at the bottom](@/images/sensors-mode.png)
+
+## What you see
+
+- **An icon** is a sensor, at the point where it is mounted. Move the mouse over it to read its name.
+- **A number** above a room says how many sensors it holds. It also counts those assigned to the room without an exact point, which have no icon.
+- **The filters** at the bottom show the types present and how many there are. Click a type to hide it, click again to show it.
+
+## The four devices
+
+| Device | What it measures |
+|---|---|
+| **Router** | How many phones and computers are connected in its area |
+| **Thermostat** | Temperature |
+| **Air quality station** | CO₂, the AQI index and humidity |
+| **People counter** | How many people there are |
+
+## The sensors of one room
+
+.steps
+    1. **Select the room** Click it in the model, or click its card in **Rooms List**.
+    2. **Look under the card** You find the **Sensors** list, with the name and type of each one. For routers you also read the area covered.
+
+**Example.** The number above Lab 2 is 3, but there are two icons. The third is a thermostat assigned to the room without an exact point: you find it in the list under the card.
+
+## If it does not work
+
+### I see no icons
+
+Check that .press {Show sensors} is on and that the type is not hidden in the filters. If you chose a floor, the numbers appear only above the rooms of that floor.
+
+### I cannot see the filters
+
+They appear when the building has at least two types of device.
+
+### At the top right I read "unplaced sensor"
+
+That sensor is registered, but nobody said where it is. People who can edit fix it in [Move, rename and remove sensors](sensors-edit.qd).
+
+## Related pages
+
+- [Add a sensor](sensors-add.qd)
+- [Move, rename and remove sensors](sensors-edit.qd)

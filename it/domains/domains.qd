@@ -1,0 +1,56 @@
+.docname {Domini: vedere, entrare, uscire}
+.include {docs}
+
+Un **dominio** è un'organizzazione dentro Ambitwin, con il suo nome scritto come un indirizzo web: "ateneo.example". Possiede edifici e ha dei membri. Per vedere un edificio devi far parte del suo dominio.
+
+![La pagina Domini con l'elenco, la ricerca e i due pulsanti in alto](@/images/domains.png)
+
+## Cosa vedi
+
+| Colonna | Cosa dice |
+|---|---|
+| **Nome** | Il dominio. Un lucchetto con **Privato** vuol dire che si entra solo con un codice |
+| **Membri** | Quante persone ne fanno parte |
+| **Edifici** | Quanti edifici ha |
+| **Il tuo ruolo** | Cosa puoi fare, oppure **Non iscritto** |
+| **Azione** | Il pulsante per entrare o uscire |
+
+L'elenco mostra tutti i domini pubblici e, di quelli privati, solo i tuoi.
+
+## Entrare in un dominio pubblico
+
+.steps
+    1. **Trovalo** Scrivi il nome in **Cerca dominio...**.
+    2. **Iscriviti** Premi .press {Iscriviti} sulla sua riga.
+
+**Risultato:** il tuo ruolo diventa **Membro** e i suoi edifici compaiono nel Cruscotto e nel Gemello Digitale.
+
+## Uscire da un dominio pubblico
+
+Premi .press {Esci} sulla riga del dominio. Esci subito, senza una domanda di conferma, e non vedi più i suoi edifici.
+
+> Warning: Se avevi un ruolo più alto di Membro lo perdi. Iscrivendoti di nuovo torni Membro.
+
+## Uscire da un dominio privato
+
+La pagina non lo permette ancora: al posto del pulsante c'è scritto **Membro**. Chiedi a chi gestisce il dominio.
+
+## Se non funziona
+
+### Il dominio che cerco non c'è
+
+È privato, oppure non esiste. Chiedi un codice a chi lo gestisce: vedi [Entrare con un codice](join-code.qd).
+
+### Leggo "Sei l'ultimo amministratore di questo dominio"
+
+Un dominio non può restare senza nessuno che lo gestisca. Prima dai il ruolo di Responsabile Org. a un'altra persona con un invito, poi esci. Vedi [Invitare persone](../administration/invite-people.qd).
+
+### Membri o Edifici mostrano una lineetta
+
+Quel numero non è disponibile. Per il resto il dominio funziona.
+
+## Pagine collegate
+
+- [Entrare con un codice](join-code.qd)
+- [Creare un dominio](create-domain.qd)
+- [Ruoli e permessi](../getting-started/roles.qd)

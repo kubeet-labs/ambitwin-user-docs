@@ -1,0 +1,62 @@
+.docname {How can we help?}
+.include {docs}
+
+Ambitwin shows the temperature, air quality and people in the rooms of your buildings, in real time. Here you find one short page for each thing you can do.
+
+> Tip: Is it your first time? Start from [First sign-in](getting-started/first-sign-in.qd), then read [Roles and permissions](getting-started/roles.qd).
+
+## Where are you in the app?
+
+Each card has the same name as the Ambitwin menu.
+
+.container classname:{g-cards}
+    .container classname:{g-card}
+        **[Digital Twin](digital-twin/digital-twin.qd)**
+
+        The building's 3D model: rooms, floors, thresholds and sensors.
+
+    .container classname:{g-card}
+        **[Dashboard](dashboard/dashboard.qd)**
+
+        Numbers, table and charts for every room.
+
+    .container classname:{g-card}
+        **[Domains](domains/domains.qd)**
+
+        The organisations you belong to and how to join one.
+
+    .container classname:{g-card}
+        **[Administrator Panel](administration/administration.qd)**
+
+        Your domain's buildings, invitations and alerts.
+
+    .container classname:{g-card}
+        **[Account](account/profile.qd)**
+
+        Name, email and password.
+
+    .container classname:{g-card}
+        **[Notifications and assistant](notifications/notifications.qd)**
+
+        Live alerts and questions in chat.
+
+## What do you want to do?
+
+- [Learn how the 3D view works](digital-twin/digital-twin.qd)
+- [Find the hottest room](digital-twin/room-colors.qd)
+- [Read a room's temperature, air and people](digital-twin/read-room.qd)
+- [Change a room's maximum temperature](digital-twin/room-threshold.qd)
+- [Change the whole building's maximum temperature](digital-twin/building-settings.qd)
+- [Add a sensor](digital-twin/sensors-add.qd)
+- [Find the full rooms](dashboard/room-table.qd)
+- [See how the last days went](dashboard/charts.qd)
+- [Get an alert when it is too hot](administration/alert-subscriptions.qd)
+- [Join a domain with a code](domains/join-code.qd)
+- [Register a new building](administration/register-building.qd)
+- [Invite a colleague](administration/invite-people.qd)
+
+## Did you see an error message?
+
+Look for it in [Problems and solutions](help/problems.qd), or type its words in the search.
+
+> Tip: Press .keybinding {Ctrl+K} on any page to search.

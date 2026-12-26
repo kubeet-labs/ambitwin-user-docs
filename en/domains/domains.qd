@@ -1,0 +1,56 @@
+.docname {Domains: see, join, leave}
+.include {docs}
+
+A **domain** is an organisation inside Ambitwin, with a name written like a web address: "ateneo.example". It owns buildings and has members. To see a building you must belong to its domain.
+
+![The Domains page with the list, the search and the two buttons at the top](@/images/domains.png)
+
+## What you see
+
+| Column | What it says |
+|---|---|
+| **Name** | The domain. A padlock with **Private** means that you can only join with a code |
+| **Members** | How many people belong to it |
+| **Buildings** | How many buildings it has |
+| **Your Role** | What you can do, or **Not a member** |
+| **Action** | The button to join or leave |
+
+The list shows every public domain and, of the private ones, only yours.
+
+## Join a public domain
+
+.steps
+    1. **Find it** Type the name in **Search domain...**.
+    2. **Join** Press .press {Join} on its row.
+
+**Result:** your role becomes **Member** and its buildings appear in the Dashboard and in the Digital Twin.
+
+## Leave a public domain
+
+Press .press {Leave} on the domain's row. You leave at once, with no confirmation question, and you no longer see its buildings.
+
+> Warning: If your role was higher than Member, you lose it. When you join again you are a Member.
+
+## Leave a private domain
+
+The page does not allow it yet: instead of the button it says **Member**. Ask the person who runs the domain.
+
+## If it does not work
+
+### The domain I look for is not there
+
+It is private, or it does not exist. Ask the person who runs it for a code: see [Join with a code](join-code.qd).
+
+### I read "You're the last admin of this domain"
+
+A domain cannot stay without anyone to run it. First give the Org. Administrator role to someone else with an invitation, then leave. See [Invite people](../administration/invite-people.qd).
+
+### Members or Buildings show a dash
+
+That number is not available. Everything else about the domain works.
+
+## Related pages
+
+- [Join with a code](join-code.qd)
+- [Create a domain](create-domain.qd)
+- [Roles and permissions](../getting-started/roles.qd)

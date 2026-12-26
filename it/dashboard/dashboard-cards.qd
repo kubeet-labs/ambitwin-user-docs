@@ -1,0 +1,49 @@
+.docname {Scegliere le schede}
+.include {docs}
+
+Le schede in cima al Cruscotto si possono togliere, aggiungere e riordinare. La scelta vale per quell'edificio e **la vedono tutti**, non solo tu.
+
+.who
+    **Chi può farlo:** Staff Org., Responsabile Org. e Amministratore del dominio dell'edificio.
+
+## Cambiare le schede
+
+.steps
+    1. **Entra in modifica** Premi .press {Modifica schede}, sopra le schede a destra.
+
+       ![Le schede in modifica, con frecce, X e il riquadro Aggiungi scheda](@/images/cards-edit.png)
+    2. **Riordina** Trascina una scheda, oppure usa le frecce sotto di essa.
+    3. **Togli** Premi la X sotto la scheda.
+    4. **Aggiungi** Premi .press {Aggiungi scheda} e scegli dall'elenco.
+    5. **Salva** Premi .press {Salva}. Con .press {Annulla} tutto torna come prima.
+
+**Risultato:** chi apre quell'edificio trova le schede nel nuovo ordine.
+
+## Quali schede tenere
+
+| Se ti interessa | Tieni |
+|---|---|
+| Il comfort | Temperatura media, Umidità, Qualità dell'aria interna |
+| L'affollamento | Occupazione, Stanze in allerta |
+| La rete | Dispositivi connessi |
+
+Togliere una scheda non cancella i dati: puoi rimetterla quando vuoi.
+
+## Se non funziona
+
+### Non vedo Modifica schede
+
+Nel dominio di quell'edificio sei Membro, che può solo guardare.
+
+### Leggo "Impossibile salvare le schede. Riprova."
+
+Le modifiche sono ancora sullo schermo. Controlla la connessione e premi di nuovo **Salva**.
+
+### Leggo "Tutte le schede disponibili sono già mostrate"
+
+Non c'è altro da aggiungere.
+
+## Pagine collegate
+
+- [Cruscotto: panoramica](dashboard.qd)
+- [Scegliere le colonne](table-columns.qd)

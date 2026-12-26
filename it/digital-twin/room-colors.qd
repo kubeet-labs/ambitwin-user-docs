@@ -1,0 +1,67 @@
+.docname {Capire i colori}
+.include {docs}
+
+Due pulsanti in basso colorano le stanze del modello. Si usa una modalità alla volta: accenderne una spegne l'altra. Per tornare al modello neutro premi di nuovo lo stesso pulsante.
+
+## Modalità Temperatura
+
+![Il modello in Modalità Temperatura: Lab 2 è rosso, le altre stanze vanno dal verde acqua all'arancione](@/images/temperature.png)
+
+Il colore non dipende solo dai gradi, ma da **quanto manca al limite di quella stanza**. Per questo due stanze a 25 °C possono avere colori diversi.
+
+| Colore | Distanza dal limite | Se il limite è 26 °C |
+|---|---|---|
+| Blu | 12 gradi sotto, o più | 14 °C o meno |
+| Azzurro | 7 gradi sotto | 19 °C |
+| Verde acqua | 5 gradi sotto: comfort | 21 °C |
+| Grigio chiaro | 4 gradi sotto | 22 °C |
+| Giallo | 3 gradi sotto | 23 °C |
+| Arancione | 1 grado sotto | 25 °C |
+| Rosso | Limite raggiunto o superato | 26 °C o più |
+
+Fra un gradino e l'altro il colore sfuma. Più la stanza è lontana dal comfort, più il colore è intenso.
+
+**Esempio.** Una sala server con limite 22 °C e un'aula con limite 28 °C sono tutte e due a 23 °C. La sala server è rossa, perché ha superato il suo limite. L'aula è verde acqua, perché le mancano ancora 5 gradi.
+
+## Modalità Qualità Aria
+
+![Il modello in Modalità Qualità Aria: Lab 2 è la stanza più rossa](@/images/air-quality.png)
+
+Qui la scala è uguale per tutte le stanze. L'**AQI** è un indice: più è basso, più l'aria è pulita.
+
+| Colore | AQI | Cosa fare |
+|---|---|---|
+| Verde acqua | Da 0 a 30 | Niente, l'aria è buona |
+| Grigio chiaro | Intorno a 42 | Niente |
+| Giallo | 50 | Tieni d'occhio la stanza |
+| Arancione | 75 | Arieggia |
+| Rosso | 100 o più | Arieggia subito e riduci le persone |
+
+## Trovare la stanza più calda
+
+.steps
+    1. **Accendi la modalità** Premi .press {Modalità Temperatura}.
+    2. **Riduci la vista** Se l'edificio ha più piani, scegline uno in **Selezione Piano**.
+    3. **Cerca il rosso** Fai clic sulla stanza rossa o arancione.
+    4. **Leggi i gradi** La sua scheda, a destra, mostra il valore esatto.
+
+> Note: Un colore non è un avviso. Le notifiche partono solo quando una soglia viene superata, e arrivano solo a chi le ha attivate.
+
+## Se non funziona
+
+### Una stanza non prende colore
+
+Non è arrivata nessuna lettura: nella sua scheda vedi un trattino. Leggi [i valori di una stanza](read-room.qd).
+
+### Tutte le stanze restano grigie o scure
+
+Passa a .press {Modalità Qualità Aria} e poi torna a .press {Modalità Temperatura}: i colori si sistemano.
+
+### Il colore mi sembra sbagliato
+
+Controlla il limite di quella stanza: è probabile che sia più basso o più alto di quello che pensi. Se puoi modificare, lo vedi premendo la matita sulla scheda.
+
+## Pagine collegate
+
+- [Cambiare la soglia di una stanza](room-threshold.qd)
+- [Leggere i valori di una stanza](read-room.qd)

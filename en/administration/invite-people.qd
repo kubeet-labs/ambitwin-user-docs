@@ -1,0 +1,59 @@
+.docname {Invite people}
+.include {docs}
+
+You invite with a code, shown as a QR code. Whoever uses it joins the domain with the role you chose.
+
+.who
+    **Who can do it:** only the Org. Administrator or the Admin of the domain.
+
+## Create an invitation
+
+.steps
+    1. **Choose the domain** In **Administrator Panel** click the name of the domain or subdomain.
+
+       ![The panel with a domain selected and its QR code](@/images/administration.png)
+    2. **Choose the role** Above the QR code press **Org. Administrator**, **Org. Staff** or **Member**.
+    3. **Let them read it** Show the QR code to the person, or send them a picture of the screen.
+
+The person points the camera at the QR, copies the text and pastes it in **Domains**. Send them the link to [Join with a code](../domains/join-code.qd).
+
+## Which role to give
+
+| The person must | Role |
+|---|---|
+| Only look | **Member** |
+| Manage buildings, thresholds and sensors | **Org. Staff** |
+| Invite other people too | **Org. Administrator** |
+
+When in doubt start from Member. Another invitation is enough to raise the role.
+
+## Rules of the codes
+
+- Each code is for **one person** and expires after **7 days**.
+- To invite another person, select the domain again: the QR code is new every time.
+- The codes you already gave stay valid even if you create others.
+
+> Warning: The Org. Administrator's QR code is the first to appear. Always check the role under the picture before sending it: whoever has the code can use it, no matter who they are.
+
+## If it does not work
+
+### I read "No invite codes for this domain"
+
+Your role is Org. Staff, which cannot invite. Ask an Org. Administrator.
+
+### The person says that the code is not valid
+
+It was already used, it expired or it was copied only in part. Create a new one.
+
+### The authenticator app does not read the QR
+
+The text under the picture is wrong. Use the camera or a QR code reader.
+
+### How do I remove a person from the domain?
+
+The app has no button for it yet.
+
+## Related pages
+
+- [Roles and permissions](../getting-started/roles.qd)
+- [Join with a code](../domains/join-code.qd)

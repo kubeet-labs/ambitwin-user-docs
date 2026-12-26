@@ -1,0 +1,49 @@
+.docname {Cruscotto: problemi e domande}
+.include {docs}
+
+Le risposte brevi, con il rimando alla pagina completa.
+
+## Messaggi che puoi leggere
+
+| Messaggio | Cosa vuol dire | Cosa fare |
+|---|---|---|
+| Seleziona un edificio per visualizzare i dati | Non hai scelto un edificio, o non ne hai | [Entrare in un dominio](../domains/domains.qd) |
+| Nessuna lettura | Nessun sensore ha ancora mandato quel dato | [Vedere i sensori](../digital-twin/sensors-view.qd) |
+| Nessun dato da oltre 5 min | I router hanno smesso di mandare dati | Controlla che i router siano accesi |
+| Offline | Il collegamento in diretta si è interrotto | Aspetta: l'app riprova da sola |
+| Impossibile salvare le schede. Riprova. | Le schede non sono state salvate | [Scegliere le schede](dashboard-cards.qd) |
+| Impossibile caricare le colonne disponibili | L'elenco delle misure non è arrivato | [Scegliere le colonne](table-columns.qd) |
+
+## Numeri
+
+### Perché la media non torna con i valori che vedo?
+
+La media usa solo le stanze che hanno mandato una lettura. Quelle con il trattino non contano.
+
+### Perché Stanze in allerta dice 0 se una stanza è troppo calda?
+
+Quella scheda conta solo le stanze piene o sovraffollate. Per la temperatura vedi [Attivare gli avvisi](../administration/alert-subscriptions.qd).
+
+### L'occupazione supera il 100%. È un errore?
+
+No: ci sono più persone che posti. Se succede spesso, forse la capacità della stanza è sbagliata.
+
+## Schede e colonne
+
+### Ho cambiato le colonne e un collega se n'è accorto
+
+È previsto: schede e colonne sono condivise da tutti quelli che vedono l'edificio.
+
+### Posso avere una vista solo mia?
+
+No. Puoi usare i filtri della tabella, che valgono solo per te.
+
+## Edifici
+
+### Manca un edificio nell'elenco
+
+Non fai parte del suo dominio. Vedi [Domini](../domains/domains.qd).
+
+### Posso scaricare i dati?
+
+L'app non ha ancora un pulsante per esportarli.

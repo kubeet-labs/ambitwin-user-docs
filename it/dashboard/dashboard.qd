@@ -1,0 +1,50 @@
+.docname {Cruscotto: panoramica}
+.include {docs}
+
+Il Cruscotto riassume un edificio in una pagina: prima i numeri generali, poi ogni stanza, poi l'andamento nel tempo. Usalo quando vuoi confrontare; usa il Gemello Digitale quando vuoi sapere **dove**.
+
+![Il Cruscotto con cinque numeri sulle zone principali](@/images/dashboard.png)
+
+.legend
+    1. **Edificio** Scegli quale guardare. Accanto trovi quante stanze ha, se i dati arrivano in diretta e l'ora.
+    2. **Modalità Focus** Mostra il Cruscotto a schermo intero.
+    3. **Schede** I numeri di tutto l'edificio.
+    4. **Tabella o Grafici** Cambia quello che vedi sotto.
+    5. **Stanze** Una riga per stanza, con i valori di adesso.
+
+## Capire le schede
+
+| Scheda | Cosa dice |
+|---|---|
+| **Stanze monitorate** | Quante stanze ha l'edificio |
+| **Temperatura media** | La media delle stanze che hanno mandato una lettura |
+| **Occupazione** | Persone presenti sui posti totali |
+| **CO2** e **Umidità** | La media delle stanze con letture |
+| **Qualità dell'aria interna** | La media dell'indice AQI: Buona sotto 50, Moderata sotto 100, Scarsa da 100 in su |
+| **Dispositivi connessi** | I dispositivi collegati a tutti i router |
+| **Stanze in allerta** | Quante stanze sono piene o sovraffollate |
+
+L'**AQI** è un indice della qualità dell'aria: più è basso, più l'aria è buona.
+
+> Note: **Stanze in allerta** guarda solo le persone. Una stanza troppo calda non viene contata qui: per quella usa gli avvisi o i colori del Gemello Digitale.
+
+## I dati sono aggiornati?
+
+- **Sincronizzato**: i valori cambiano da soli appena arriva una lettura.
+- **Offline**: il collegamento si è interrotto. I numeri sono gli ultimi ricevuti, e l'app riprova da sola.
+
+## Schermo intero
+
+.steps
+    1. **Entra** Premi .press {Modalità Focus}. Il menu scompare e restano solo i dati.
+    2. **Esci** Premi .press {Esci dal focus} o il tasto Esc.
+
+È comodo per un monitor all'ingresso. Insieme a **Avvia auto** la tabella gira da sola fra le pagine.
+
+## Cosa puoi fare da qui
+
+- [Scegliere le schede](dashboard-cards.qd)
+- [Leggere e filtrare la tabella](room-table.qd)
+- [Scegliere le colonne](table-columns.qd)
+- [Leggere i grafici](charts.qd)
+- [Problemi e domande](dashboard-help.qd)

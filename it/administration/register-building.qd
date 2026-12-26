@@ -1,0 +1,87 @@
+.docname {Registrare un edificio}
+.include {docs}
+
+Registrare un edificio lo fa comparire nel Cruscotto e nel Gemello Digitale. Parti dalle piante dei piani: Ambitwin legge le stanze e costruisce il modello 3D.
+
+.who
+    **Chi può farlo:** Staff Org., Responsabile Org. e Amministratore del dominio.
+
+## Prima di iniziare
+
+Ti serve **un file per piano**, in formato SVG, DXF o PDF, con il nome scritto dentro ogni stanza. Se non sei sicuro che i tuoi file vadano bene, leggi [Preparare le piante](floor-plans.qd).
+
+## Caricare le piante
+
+.steps
+    1. **Apri la finestra** In **Pannello Amministrazione** premi la freccia verso l'alto accanto al dominio giusto.
+
+       ![La finestra Registra Edificio con i quattro formati](@/images/register-source.png)
+    2. **Scegli il formato** Premi **Piante SVG**, **Piante DXF** o **Piante PDF**.
+    3. **Aggiungi i piani** Parti dal piano terra, che è il **Piano 0**. A ogni file compare una riga nuova per il piano sopra.
+
+       ![La finestra Piante con due piani caricati e la scala a 20](@/images/floor-plans.png)
+    4. **Imposta la scala** In **Unità del disegno per metro** scrivi quante unità del disegno fanno un metro.
+    5. **Conferma i piani** Premi .press {Usa 2 piano/i}. Il numero è quello dei tuoi file.
+
+## Controllare e salvare
+
+.steps
+    1. **Guarda l'anteprima** Premi .press {Anteprima dell'edificio}. Controlla che ci siano tutte le stanze e che le misure siano credibili.
+
+       ![L'anteprima di un piano con tre stanze e le loro misure in metri](@/images/building-preview.png)
+    2. **Correggi la scala se serve** Se un'aula risulta larga 100 metri, la scala è sbagliata. Cambiala: le stanze si ricalcolano da sole.
+    3. **Dai il nome** In **Nome edificio**. All'inizio c'è il nome del primo file.
+
+       ![Il modulo con scala, anteprima, nome dell'edificio e soglie](@/images/register-form.png)
+    4. **Controlla le soglie** Valgono per tutto l'edificio. Trovi già valori ragionevoli.
+    5. **Completa le stanze** Per ognuna scrivi la **Capacità**, cioè i posti.
+    6. **Salva** Premi .press {Salva}.
+
+**Risultato:** la finestra si chiude e, dopo qualche secondo, l'edificio compare nel Cruscotto e nel Gemello Digitale. Se non lo vedi, ricarica la pagina.
+
+## Le soglie di partenza
+
+| Misura | Minimo | Massimo |
+|---|---|---|
+| Temperatura | 18 °C | 27 °C |
+| CO2 | | 1000 ppm |
+| Qualità dell'aria (AQI) | | 75 |
+| Umidità | 30% | 60% |
+
+Una stanza può avere le sue: se lasci un campo vuoto, usa il valore dell'edificio. Il limite di persone di una stanza è la sua capacità.
+
+> Warning: Dalle piante la capacità parte da 0. Se la lasci così, l'occupazione di quella stanza non ha senso.
+
+## Dopo la registrazione
+
+L'edificio è vuoto di dati finché non aggiungi i sensori. Vedi [Aggiungere un sensore](../digital-twin/sensors-add.qd).
+
+## Caricare un modello JSON
+
+Il JSON è un file di testo con le stanze già descritte, di solito preparato da un tecnico. Premi **Modello JSON**, scegli il file e continua da "Controllare e salvare". La scala non serve.
+
+## Se non funziona
+
+### Leggo "Found no rooms"
+
+Nel disegno non c'è nessuna stanza con un nome dentro. Vedi [Preparare le piante](floor-plans.qd).
+
+### Leggo "Parti del disegno sono state ignorate"
+
+Sotto trovi l'elenco delle parti saltate. Guarda l'anteprima: se le stanze ci sono tutte, puoi continuare.
+
+### Leggo "File JSON non valido"
+
+Il file è rovinato o non è un JSON. Chiedi a chi l'ha preparato.
+
+### Leggo "Impossibile registrare l'edificio. Riprova."
+
+Prima di riprovare apri il **Gemello Digitale** e controlla che l'edificio non ci sia già, per non crearlo due volte.
+
+### Il pulsante Salva resta spento
+
+Non hai ancora caricato un file valido.
+
+### Posso cambiare le stanze dopo?
+
+La forma no. Nome dell'edificio, soglie e sensori sì, dal Gemello Digitale.

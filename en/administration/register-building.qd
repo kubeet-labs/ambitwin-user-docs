@@ -1,0 +1,87 @@
+.docname {Register a building}
+.include {docs}
+
+Registering a building makes it appear in the Dashboard and in the Digital Twin. You start from the floor plans: Ambitwin reads the rooms and builds the 3D model.
+
+.who
+    **Who can do it:** Org. Staff, Org. Administrator and Admin of the domain.
+
+## Before you start
+
+You need **one file per floor**, in SVG, DXF or PDF format, with the name written inside every room. If you are not sure that your files are right, read [Prepare the floor plans](floor-plans.qd).
+
+## Upload the floor plans
+
+.steps
+    1. **Open the window** In **Administrator Panel** press the arrow pointing up next to the right domain.
+
+       ![The Register Building window with the four formats](@/images/register-source.png)
+    2. **Choose the format** Press **SVG floor plans**, **DXF floor plans** or **PDF floor plans**.
+    3. **Add the floors** Start from the ground floor, which is **Floor 0**. After each file a new row appears for the floor above.
+
+       ![The Floor plans window with two floors loaded and the scale at 20](@/images/floor-plans.png)
+    4. **Set the scale** In **Drawing units per metre** type how many units of the drawing make one metre.
+    5. **Confirm the floors** Press .press {Use 2 floor(s)}. The number is that of your files.
+
+## Check and save
+
+.steps
+    1. **Look at the preview** Press .press {Preview building}. Check that every room is there and that the sizes make sense.
+
+       ![The preview of a floor with three rooms and their sizes in metres](@/images/building-preview.png)
+    2. **Fix the scale if needed** If a classroom comes out 100 metres wide, the scale is wrong. Change it: the rooms are worked out again.
+    3. **Give it a name** In **Building name**. At first it is the name of the first file.
+
+       ![The form with scale, preview, building name and thresholds](@/images/register-form.png)
+    4. **Check the thresholds** They count for the whole building. Sensible values are already there.
+    5. **Complete the rooms** For each one type the **Capacity**, that is the seats.
+    6. **Save** Press .press {Save}.
+
+**Result:** the window closes and, after a few seconds, the building appears in the Dashboard and in the Digital Twin. If you do not see it, reload the page.
+
+## The starting thresholds
+
+| Measure | Minimum | Maximum |
+|---|---|---|
+| Temperature | 18 °C | 27 °C |
+| CO2 | | 1000 ppm |
+| Air quality (AQI) | | 75 |
+| Humidity | 30% | 60% |
+
+A room can have its own: if you leave a field empty, it uses the building's value. A room's people limit is its capacity.
+
+> Warning: From floor plans, capacity starts at 0. If you leave it like that, the room's occupancy makes no sense.
+
+## After registering
+
+The building has no data until you add the sensors. See [Add a sensor](../digital-twin/sensors-add.qd).
+
+## Upload a JSON model
+
+JSON is a text file with the rooms already described, usually prepared by a technician. Press **JSON model**, choose the file and go on from "Check and save". You do not need the scale.
+
+## If it does not work
+
+### I read "Found no rooms"
+
+No room in the drawing has a name inside. See [Prepare the floor plans](floor-plans.qd).
+
+### I read "Parts of the drawing were skipped"
+
+Below it you find the list of skipped parts. Look at the preview: if every room is there, you can go on.
+
+### I read "Invalid JSON file"
+
+The file is damaged or is not JSON. Ask whoever prepared it.
+
+### I read "The building could not be registered. Try again."
+
+Before trying again open the **Digital Twin** and check that the building is not already there, so you do not create it twice.
+
+### The Save button stays off
+
+You have not uploaded a valid file yet.
+
+### Can I change the rooms later?
+
+Not their shape. The building's name, the thresholds and the sensors yes, from the Digital Twin.

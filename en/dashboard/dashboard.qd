@@ -1,0 +1,50 @@
+.docname {Dashboard: overview}
+.include {docs}
+
+The Dashboard sums up a building on one page: first the general numbers, then every room, then how things changed over time. Use it when you want to compare; use the Digital Twin when you want to know **where**.
+
+![The Dashboard with five numbers on its main areas](@/images/dashboard.png)
+
+.legend
+    1. **Building** Choose which one to look at. Next to it you find how many rooms it has, whether data arrives live, and the time.
+    2. **Focus Mode** Shows the Dashboard in full screen.
+    3. **Cards** The numbers of the whole building.
+    4. **Table or Graphs** Changes what you see below.
+    5. **Rooms** One row per room, with the values of right now.
+
+## Understand the cards
+
+| Card | What it says |
+|---|---|
+| **Monitored rooms** | How many rooms the building has |
+| **Avg. temperature** | The average of the rooms that sent a reading |
+| **Occupancy** | People present out of all the seats |
+| **CO2** and **Humidity** | The average of the rooms with readings |
+| **Indoor air quality** | The average AQI: Good below 50, Moderate below 100, Poor from 100 up |
+| **Connected devices** | The devices connected to all the routers |
+| **Rooms in alert** | How many rooms are full or overcrowded |
+
+The **AQI** is an air quality index: the lower it is, the better the air.
+
+> Note: **Rooms in alert** only looks at people. A room that is too hot is not counted here: for that, use alerts or the colours of the Digital Twin.
+
+## Is the data up to date?
+
+- **Live sync**: values change by themselves as soon as a reading arrives.
+- **Offline**: the connection dropped. The numbers are the last ones received, and the app tries again by itself.
+
+## Full screen
+
+.steps
+    1. **Go in** Press .press {Focus Mode}. The menu goes away and only the data stays.
+    2. **Go out** Press .press {Exit focus} or the Esc key.
+
+It is handy for a screen in the lobby. Together with **Start auto**, the table turns its own pages.
+
+## What you can do from here
+
+- [Choose the cards](dashboard-cards.qd)
+- [Read and filter the table](room-table.qd)
+- [Choose the columns](table-columns.qd)
+- [Read the charts](charts.qd)
+- [Problems and questions](dashboard-help.qd)

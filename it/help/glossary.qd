@@ -1,0 +1,35 @@
+.docname {Glossario}
+.include {docs}
+
+Le parole che incontri in Ambitwin, in ordine alfabetico.
+
+| Parola | Cosa vuol dire |
+|---|---|
+| **AQI** | Indice della qualità dell'aria. Più è basso, più l'aria è buona |
+| **Area coperta** | La zona di cui un router conta i dispositivi |
+| **Avviso** | Il messaggio che arriva quando un valore supera una soglia |
+| **Capacità** | I posti di una stanza |
+| **CO2** | Anidride carbonica. Sale quando ci sono molte persone e poca aria nuova |
+| **Codice di invito** | Il codice che ti fa entrare in un dominio. Vale 7 giorni e una volta sola |
+| **Colonna** | Una misura mostrata nella tabella del Cruscotto |
+| **Contapersone** | Il sensore che conta le persone presenti in una stanza |
+| **Dominio** | Un'organizzazione in Ambitwin, con i suoi edifici e i suoi membri |
+| **DXF** | Il formato dei disegni tecnici fatti con programmi CAD |
+| **Gemello digitale** | Una copia 3D dell'edificio con i valori veri di adesso |
+| **JSON** | Un file di testo che descrive l'edificio in modo leggibile da un programma |
+| **Lettura** | Un singolo valore mandato da un sensore |
+| **Misura** | Quello che si misura: temperatura, umidità, persone |
+| **Occupazione** | Quanti posti sono presi, in numero o percentuale |
+| **ppm** | Parti per milione, l'unità della CO2 |
+| **Router** | L'apparecchio che dà la rete. Ambitwin ne usa il numero di dispositivi collegati |
+| **Ruolo** | Cosa puoi fare in un dominio |
+| **Scheda** | Un riquadro con un numero in cima al Cruscotto |
+| **Soglia** | Il limite oltre il quale una stanza è fuori norma |
+| **Sottodominio** | Un dominio dentro un altro, per esempio una facoltà dentro un ateneo |
+| **SVG** | Un formato per disegni fatti di linee |
+| **Vettoriale** | Un disegno fatto di linee, non di punti come una foto |
+
+## Pagine collegate
+
+- [Ruoli e permessi](../getting-started/roles.qd)
+- [Problemi e soluzioni](problems.qd)

@@ -1,0 +1,54 @@
+.docname {Notifiche}
+.include {docs}
+
+Gli avvisi arrivano in due modi: nella campana dell'app, e come notifica del browser anche quando non stai guardando Ambitwin.
+
+## La campana
+
+![La campana aperta con un avviso di temperatura per Lab 2](@/images/notifications.png)
+
+Il numero rosso conta gli avvisi nuovi. Aprendo la campana torna a zero.
+
+Ogni avviso dice edificio, stanza, misura, valore e se è sopra il massimo (**above maximum**) o sotto il minimo (**below minimum**). Il testo è sempre in inglese.
+
+| In alto a destra | Vuol dire |
+|---|---|
+| **Live** | Gli avvisi arrivano appena succedono |
+| **Offline** | Il collegamento si è interrotto. L'app riprova da sola |
+
+> Note: L'elenco parte da quando apri l'app e si svuota se ricarichi la pagina. Non è un archivio.
+
+## Attivare le notifiche del browser
+
+.steps
+    1. **Accetta la richiesta** Quando compare **Abilitare avvisi critici?** premi .press {Abilita}.
+    2. **Conferma nel browser** Il browser chiede il permesso: scegli **Consenti**.
+
+Con .press {Più tardi} la richiesta torna quando ricarichi la pagina.
+
+## Le due cose da fare per ricevere avvisi
+
+1. Scegliere le misure: [Attivare gli avvisi](../administration/alert-subscriptions.qd).
+2. Dare il permesso al browser, se vuoi le notifiche anche ad app chiusa.
+
+## Se non funziona
+
+### Non compare la richiesta
+
+Hai già risposto, oppure il browser non supporta queste notifiche. Se avevi scelto **Blocca**, apri le impostazioni del sito, di solito l'icona a sinistra dell'indirizzo, e permetti le notifiche.
+
+### Su iPhone non funziona
+
+I browser dell'iPhone limitano queste notifiche. Usa la campana, oppure attivale su un computer o su un telefono Android.
+
+### Le ricevo sul computer e non sul telefono
+
+Il permesso vale per un solo browser. Ripeti i passi su ogni dispositivo.
+
+### Leggo "Nessuna nuova notifica" ma una stanza è in allerta
+
+Controlla di aver acceso quella misura per quel dominio. Ricorda che l'elenco si svuota ricaricando la pagina.
+
+## Pagine collegate
+
+- [Attivare gli avvisi](../administration/alert-subscriptions.qd)

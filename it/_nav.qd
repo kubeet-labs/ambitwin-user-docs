@@ -1,0 +1,49 @@
+###! .icon {flag} Per iniziare
+- [Primo accesso](getting-started/first-sign-in.qd)
+- [Orientarsi nel menu](getting-started/app-menu.qd)
+- [Ruoli e permessi](getting-started/roles.qd)
+
+###! .icon {grid} Cruscotto
+- [Panoramica del Cruscotto](dashboard/dashboard.qd)
+- [Scegliere le schede](dashboard/dashboard-cards.qd)
+- [Leggere la tabella](dashboard/room-table.qd)
+- [Scegliere le colonne](dashboard/table-columns.qd)
+- [Leggere i grafici](dashboard/charts.qd)
+- [Problemi e domande](dashboard/dashboard-help.qd)
+
+###! .icon {box} Gemello Digitale
+- [Panoramica](digital-twin/digital-twin.qd)
+- [Muoversi nel modello 3D](digital-twin/move-view.qd)
+- [Edificio e piano](digital-twin/buildings-floors.qd)
+- [Valori di una stanza](digital-twin/read-room.qd)
+- [Capire i colori](digital-twin/room-colors.qd)
+- [Soglia di una stanza](digital-twin/room-threshold.qd)
+- [Nome e soglia dell'edificio](digital-twin/building-settings.qd)
+- [Vedere i sensori](digital-twin/sensors-view.qd)
+- [Aggiungere un sensore](digital-twin/sensors-add.qd)
+- [Modificare i sensori](digital-twin/sensors-edit.qd)
+- [Problemi e domande](digital-twin/digital-twin-help.qd)
+
+###! .icon {globe} Domini
+- [Vedere, entrare, uscire](domains/domains.qd)
+- [Entrare con un codice](domains/join-code.qd)
+- [Creare un dominio](domains/create-domain.qd)
+
+###! .icon {shield-check} Amministrazione
+- [Panoramica del pannello](administration/administration.qd)
+- [Registrare un edificio](administration/register-building.qd)
+- [Preparare le piante](administration/floor-plans.qd)
+- [Invitare persone](administration/invite-people.qd)
+- [Attivare gli avvisi](administration/alert-subscriptions.qd)
+
+###! .icon {bell} Notifiche e assistente
+- [Notifiche](notifications/notifications.qd)
+- [Parlare con l'assistente](notifications/assistant.qd)
+
+###! .icon {person} Account
+- [Profilo](account/profile.qd)
+- [Password](account/password.qd)
+
+###! .icon {question-circle} Aiuto
+- [Problemi e soluzioni](help/problems.qd)
+- [Glossario](help/glossary.qd)

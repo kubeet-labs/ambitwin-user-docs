@@ -1,0 +1,44 @@
+.docname {Ruoli e permessi}
+.include {docs}
+
+Quello che puoi fare dipende dal tuo **ruolo**, e il ruolo vale dominio per dominio. Puoi essere Responsabile in uno e Membro in un altro.
+
+## I ruoli
+
+| Ruolo | In breve |
+|---|---|
+| **Membro** | Guarda tutto, non cambia niente |
+| **Staff Org.** | Guarda e modifica edifici, soglie e sensori |
+| **Responsabile Org.** | Come lo Staff, e in più invita persone e crea sottodomini |
+| **Amministratore** | Gestisce la piattaforma. Un ruolo che si assegna fuori dall'app |
+
+## Chi può fare cosa
+
+| Azione | Membro | Staff Org. | Responsabile Org. |
+|---|---|---|---|
+| Vedere edifici, valori e grafici | sì | sì | sì |
+| Usare l'assistente | sì | sì | sì |
+| Attivare gli avvisi | no | sì | sì |
+| Cambiare soglie e nome dell'edificio | no | sì | sì |
+| Aggiungere e modificare sensori | no | sì | sì |
+| Scegliere schede e colonne del Cruscotto | no | sì | sì |
+| Registrare un edificio | no | sì | sì |
+| Creare inviti | no | no | sì |
+| Creare un sottodominio | no | no | sì |
+
+Chiunque può creare un dominio nuovo: chi lo crea ne diventa Responsabile Org.
+
+## Scoprire il proprio ruolo
+
+Apri **Domini** e guarda la colonna **Il tuo ruolo**.
+
+![La pagina Domini, con la colonna Il tuo ruolo](@/images/domains.png)
+
+## Cambiare ruolo
+
+Non puoi farlo da solo. Chiedi a un Responsabile Org. un codice di invito con il ruolo giusto e usalo: se fai già parte del dominio, il codice cambia solo il ruolo.
+
+## Pagine collegate
+
+- [Entrare con un codice](../domains/join-code.qd)
+- [Invitare persone](../administration/invite-people.qd)

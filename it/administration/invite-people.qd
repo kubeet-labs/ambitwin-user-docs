@@ -1,0 +1,59 @@
+.docname {Invitare persone}
+.include {docs}
+
+Si invita con un codice, mostrato come QR code. Chi lo usa entra nel dominio con il ruolo che hai scelto.
+
+.who
+    **Chi può farlo:** solo il Responsabile Org. o l'Amministratore del dominio.
+
+## Creare un invito
+
+.steps
+    1. **Scegli il dominio** In **Pannello Amministrazione** fai clic sul nome del dominio o del sottodominio.
+
+       ![Il pannello con un dominio selezionato e il suo QR code](@/images/administration.png)
+    2. **Scegli il ruolo** Sopra il QR code premi **Responsabile Org.**, **Staff Org.** o **Membro**.
+    3. **Fallo leggere** Mostra il QR code alla persona, oppure mandale una foto dello schermo.
+
+La persona inquadra il QR con la fotocamera, copia il testo e lo incolla in **Domini**. Mandale il link a [Entrare con un codice](../domains/join-code.qd).
+
+## Quale ruolo dare
+
+| La persona deve | Ruolo |
+|---|---|
+| Solo guardare | **Membro** |
+| Gestire edifici, soglie e sensori | **Staff Org.** |
+| Anche invitare altre persone | **Responsabile Org.** |
+
+Nel dubbio parti da Membro. Per alzare il ruolo basta un altro invito.
+
+## Regole dei codici
+
+- Ogni codice vale per **una persona** e scade dopo **7 giorni**.
+- Per invitarne un'altra, seleziona di nuovo il dominio: il QR code è nuovo ogni volta.
+- I codici già dati restano validi anche se ne crei altri.
+
+> Warning: Il QR code del Responsabile Org. è il primo che compare. Controlla sempre il ruolo sotto l'immagine prima di mandarlo: chi ha il codice può usarlo, chiunque sia.
+
+## Se non funziona
+
+### Leggo "Nessun codice invito per questo dominio"
+
+Il tuo ruolo è Staff Org., che non può invitare. Chiedi a un Responsabile Org.
+
+### La persona dice che il codice non è valido
+
+È già stato usato, è scaduto o è stato copiato a metà. Creane uno nuovo.
+
+### L'app di autenticazione non legge il QR
+
+Il testo sotto l'immagine è sbagliato. Va usata la fotocamera o un lettore di QR code.
+
+### Come tolgo una persona dal dominio?
+
+L'app non ha ancora un pulsante per farlo.
+
+## Pagine collegate
+
+- [Ruoli e permessi](../getting-started/roles.qd)
+- [Entrare con un codice](../domains/join-code.qd)

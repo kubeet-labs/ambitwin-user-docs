@@ -1,0 +1,70 @@
+.docname {Prepare the floor plans}
+.include {docs}
+
+Ambitwin reads the rooms from a drawing. The cleaner the drawing, the less you have to correct. This page is for you or for whoever prepares your files.
+
+## The four rules
+
+1. **One file per floor.** A PDF with several pages is not enough: only the first is read.
+2. **One rectangle per room.** The outline must be closed and straight.
+3. **The name inside the room.** It must be real text, not a picture. A shape without a name is ignored.
+4. **A vector drawing.** This means made of lines, not of dots like a photo. A scan does not work.
+
+## Which format to choose
+
+| Format | When | Watch out |
+|---|---|---|
+| **DXF** | You have a CAD program, the kind architects use | Export as **ASCII DXF**, not binary |
+| **SVG** | You draw by hand, for example with Inkscape | Do not rotate or skew the shapes |
+| **PDF** | It is all you were given | It must come from a program, not from a scanner |
+
+If you can choose, take DXF: it often contains the scale already.
+
+## Find the scale
+
+The scale says how many units of the drawing make one metre.
+
+.steps
+    1. **Choose a room you know** For example a classroom 10 metres wide.
+    2. **Measure it in the drawing** Your program says, for example, 200 units.
+    3. **Divide** 200 divided by 10 is **20**: that is the number to type.
+
+| The drawing is in | Type |
+|---|---|
+| Metres | 1 |
+| Centimetres | 100 |
+| Millimetres | 1000 |
+
+With a DXF the field fills itself. Check it anyway: many drawings declare the wrong unit.
+
+## What is not read
+
+- In a DXF, rooms drawn inside a **block** (a reusable group in CAD). Explode the blocks before exporting.
+- In an SVG, rotated or skewed shapes and paths with curves.
+- The height: every floor is 3 metres high.
+- Doors, windows and furniture.
+- The outline of the building, even if it has a name: only what contains no other room counts.
+
+Every room becomes a rectangle. An L-shaped or diagonal room becomes the rectangle around it. If you need it exact, split it into two rooms with two names.
+
+## If it does not work
+
+### I read "This is a binary DXF"
+
+Export the file again and choose **ASCII DXF**.
+
+### I read "Only page 1 was read"
+
+The PDF has several pages. Save each page as a file.
+
+### I read "Not a DXF drawing", "Not an SVG drawing" or "Not a PDF drawing"
+
+The file is not in the format its name says. Export it again, do not just change the extension.
+
+### Two floors do not line up
+
+In the two drawings the building sits in different places on the sheet. Use the same starting point for every floor.
+
+## Related pages
+
+- [Register a building](register-building.qd)

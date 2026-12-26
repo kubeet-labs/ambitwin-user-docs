@@ -1,0 +1,57 @@
+.docname {Leggere e filtrare la tabella}
+.include {docs}
+
+La tabella ha una riga per stanza, con i valori di adesso. È il modo più rapido per trovare la stanza con un problema.
+
+![La tabella delle stanze con stato, capacità, occupazione, temperatura, aria e CO2](@/images/table.png)
+
+## Lo stato di una stanza
+
+Lo stato confronta le persone presenti con la capacità, cioè i posti.
+
+| Stato | Persone rispetto ai posti | In allerta |
+|---|---|---|
+| **Vuota** | Nessuno | no |
+| **Normale** | Fino al 50% | no |
+| **Affollata** | Più del 50%, fino al 95% | no |
+| **Piena** | Più del 95%, fino al 100% | sì |
+| **Sovraffollata** | Più dei posti | sì |
+
+Esempio: Lab 2 ha 30 posti e 26 persone, quindi è all'87%: **Affollata**.
+
+Un trattino vuol dire che non c'è ancora una lettura.
+
+## Trovare le stanze che cerchi
+
+.steps
+    1. **Per nome** Scrivi in **Filtra stanze…**. Basta una parte del nome, anche in minuscolo.
+    2. **Solo quelle con persone** Premi .press {Solo occupate}.
+    3. **Solo quelle piene** Premi .press {Solo in allerta}.
+    4. **Torna a tutte** Premi di nuovo lo stesso filtro.
+
+I due filtri si escludono: accendendo uno si spegne l'altro. La ricerca per nome si somma al filtro.
+
+## Molte stanze
+
+In fondo alla tabella scegli le **Righe per pagina** (8, 15, 25 o 50) e cambi pagina.
+
+.press {Avvia auto} fa scorrere le pagine da sole, una ogni due secondi, e ricomincia dalla prima. .press {Stop auto} lo ferma.
+
+## Se non funziona
+
+### La tabella è vuota
+
+Un filtro è rimasto acceso, oppure c'è del testo nella ricerca. Spegni il filtro e svuota il campo.
+
+### Manca una misura che mi serve
+
+La colonna non è mostrata. Vedi [Scegliere le colonne](table-columns.qd).
+
+### Una stanza dice Vuota ma c'è gente
+
+La stanza non ha un contapersone, oppure il sensore non manda dati. Controlla in [Vedere i sensori](../digital-twin/sensors-view.qd).
+
+## Pagine collegate
+
+- [Scegliere le colonne](table-columns.qd)
+- [Leggere i grafici](charts.qd)

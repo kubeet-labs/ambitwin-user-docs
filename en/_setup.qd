@@ -1,0 +1,20 @@
+.docauthor {Ambitwin}
+.doclang {English}
+.theme {paperwhite} layout:{minimal}
+
+.pagemargin {topleft}
+    [Ambitwin](#)
+
+.html
+    <script>
+    // .html leaves .pathtoroot unexpanded, and pages sit at different depths.
+    (function () {
+      var root = document.querySelector('meta[name="quarkdown:root-path"]').content;
+      document.write('<link rel="stylesheet" href="' + root + '/guide.css"><script src="' + root + '/guide.js"><\/script>');
+    })();
+    </script>
+
+.include {.pathtoroot/../shared/components.qd}
+
+.footer
+    Ambitwin · User guide

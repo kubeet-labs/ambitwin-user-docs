@@ -1,0 +1,752 @@
+/* Look of the user guide, for every language. Quarkdown's own names appear only here and in guide.js. */
+
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --g-page: #f9f9f7;
+  --g-surface: #ffffff;
+  --g-muted: #f2f3f1;
+  --g-text: #1a1c1b;
+  --g-text-soft: #474c49;
+  --g-line: #c5cac6;
+  --g-brand: #006948;
+  --g-on-brand: #ffffff;
+  --g-brand-wash: #dbe7de;
+  --g-warn: #7c4d00;
+  --g-header: 64px;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --g-page: #101413;
+  --g-surface: #171c1a;
+  --g-muted: #1f2523;
+  --g-text: #e3e6e4;
+  --g-text-soft: #b7beba;
+  --g-line: #3a423e;
+  --g-brand: #68dba9;
+  --g-on-brand: #003824;
+  --g-brand-wash: #17372a;
+  --g-warn: #ffb95f;
+  color-scheme: dark;
+}
+
+:root body.quarkdown {
+  --qd-background-color: var(--g-page);
+  --qd-main-color: var(--g-text);
+  --qd-main-font: "Inter", system-ui, sans-serif;
+  --qd-heading-font: "Inter", system-ui, sans-serif;
+  --qd-box-heading-font: "Inter", system-ui, sans-serif;
+  --qd-heading-color: var(--g-text);
+  --qd-link-color: var(--g-brand);
+  --qd-main-font-size: 16px;
+  --qd-docs-header-height: var(--g-header);
+  --qd-docs-header-vertical-padding: 0px;
+  --qd-docs-header-background-color: var(--g-surface);
+  --qd-docs-separator-border-color: var(--g-line);
+  --qd-nested-navigation-line-color: transparent;
+  --qd-docs-search-border-color: var(--g-line);
+  background-color: var(--g-page);
+  color: var(--g-text);
+  line-height: 26px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.quarkdown :focus-visible {
+  outline: 2px solid var(--g-brand);
+  outline-offset: 2px;
+}
+
+body.quarkdown * {
+  hyphens: manual !important;
+}
+
+/* ---------- header ---------- */
+
+body.quarkdown.quarkdown-docs.quarkdown-docs > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: var(--g-header);
+  padding: 0 24px;
+  box-sizing: border-box;
+  border-bottom: 1px solid var(--g-line);
+  background-color: var(--g-surface);
+}
+
+body.quarkdown.quarkdown-docs.quarkdown-docs > header > aside {
+  --aside-width: auto;
+  --aside-outer-margin: 0px;
+  flex: 1 1 0;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+body.quarkdown.quarkdown-docs.quarkdown-docs > header > aside:last-child {
+  justify-content: flex-end;
+}
+
+body.quarkdown.quarkdown-docs.quarkdown-docs > header > main {
+  flex: 0 1 448px;
+  min-width: 0 !important;
+  max-width: none;
+  width: auto !important;
+  margin: 0;
+  padding: 0;
+}
+
+.quarkdown > header p {
+  margin: 0;
+}
+
+.quarkdown > header .g-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--g-text);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.g-brand-mark {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  background-color: var(--g-brand);
+  color: var(--g-on-brand);
+}
+
+.g-brand small {
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.quarkdown.quarkdown-docs .search-wrapper,
+.quarkdown.quarkdown-docs .search-field,
+.quarkdown.quarkdown-docs .search-field input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.quarkdown.quarkdown-docs .search-field {
+  height: 40px;
+  padding: 0 6px 0 16px;
+  border: 1px solid var(--g-line);
+  border-radius: 4px;
+  background-color: var(--g-muted);
+  color: var(--g-text);
+  font-size: 14px;
+}
+
+.quarkdown.quarkdown-docs .search-field:focus-within {
+  border-color: var(--g-brand);
+  box-shadow: 0 0 0 2px var(--g-brand-wash);
+}
+
+.quarkdown.quarkdown-docs .search-field input {
+  outline: none;
+  color: inherit;
+  font: inherit;
+}
+
+.g-tools {
+  display: flex;
+  gap: 4px;
+}
+
+.g-tools button,
+.g-language,
+.g-menu {
+  box-sizing: border-box;
+  height: 28px;
+  padding: 0 8px;
+  border: 1px solid var(--g-line);
+  border-radius: 4px;
+  background: var(--g-surface);
+  color: var(--g-text-soft);
+  font: 500 12px/1 var(--qd-main-font);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.g-tools button:hover,
+.g-language:hover,
+.g-menu:hover {
+  border-color: var(--g-brand);
+}
+
+.g-tools .g-language {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+}
+
+.g-menu {
+  display: none;
+}
+
+/* ---------- side columns ---------- */
+
+body.quarkdown.quarkdown-docs > .content-wrapper > aside {
+  --aside-outer-margin: 0px;
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  border: 0;
+  scrollbar-width: none;
+}
+
+body.quarkdown.quarkdown-docs > .content-wrapper > aside:first-child {
+  --aside-width: 308px;
+  padding: 32px 24px;
+}
+
+body.quarkdown.quarkdown-docs > .content-wrapper > aside:last-child {
+  --aside-width: 260px;
+  padding: 32px 24px 32px 16px;
+}
+
+body.quarkdown.quarkdown-docs > .content-wrapper > main {
+  flex: 0 1 688px;
+  min-width: 0;
+  width: auto;
+  max-width: 688px;
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+/* the theme's floating minimap repeats the right column. */
+.quarkdown nav.sidebar.sidebar.sidebar.sidebar {
+  display: none;
+}
+
+.quarkdown .content-wrapper > aside :is(h1, h2, h3, h4) {
+  margin: 0 0 8px;
+  padding: 0 8px;
+  color: var(--g-text-soft);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase !important;
+}
+
+.quarkdown .content-wrapper > aside nav :is(ul, ol) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+body.quarkdown.quarkdown-docs > .content-wrapper > aside:first-child nav {
+  margin-left: 0;
+}
+
+.quarkdown .content-wrapper > aside nav > ul {
+  margin-bottom: 28px;
+}
+
+.quarkdown .content-wrapper > aside nav li {
+  margin: 0;
+}
+
+.quarkdown .content-wrapper > aside nav li p {
+  margin: 0;
+}
+
+body.quarkdown.quarkdown-docs > .content-wrapper > aside:first-child nav a {
+  display: flex;
+  transform: none;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 8px;
+  margin: 2px 0;
+  border-radius: 4px;
+  color: var(--g-text-soft);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  text-decoration: none;
+}
+
+.quarkdown .content-wrapper > aside:first-child nav a:hover {
+  background-color: var(--g-muted);
+}
+
+body.quarkdown.quarkdown-docs > .content-wrapper > aside:first-child nav a[aria-current] {
+  background-color: var(--g-brand-wash);
+  color: var(--g-brand);
+  font-weight: 600;
+}
+
+.quarkdown .content-wrapper > aside:first-child h3 .bi {
+  margin-right: 4px;
+  font-size: 14px;
+}
+
+.quarkdown .content-wrapper > aside:last-child nav {
+  border-left: 1px solid var(--g-line);
+}
+
+.quarkdown .content-wrapper > aside:last-child nav a {
+  display: block;
+  padding: 6px 0 6px 16px;
+  color: var(--g-text-soft);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+  text-decoration: none;
+}
+
+.quarkdown .content-wrapper > aside:last-child nav li li a {
+  padding-left: 32px;
+}
+
+.quarkdown .content-wrapper > aside:last-child nav a:is(:hover, [data-active]) {
+  color: var(--g-brand);
+}
+
+.quarkdown .content-wrapper > aside:last-child nav a[data-active] {
+  color: var(--g-brand) !important;
+  font-weight: 600;
+}
+
+/* ---------- text ---------- */
+
+.quarkdown .content-wrapper > main > :is(p, ul, ol) {
+  color: var(--g-text-soft);
+  font-size: 15px;
+  line-height: 24px;
+}
+
+.quarkdown .content-wrapper > main > h1 {
+  margin: 0 0 16px !important;
+  padding: 0;
+  border: 0;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 44px;
+  letter-spacing: -0.02em;
+  text-align: left;
+}
+
+.quarkdown .content-wrapper > main > h1 + p {
+  font-size: 17px;
+  line-height: 27px;
+}
+
+.quarkdown .content-wrapper > main > h2 {
+  margin: 48px 0 12px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+  letter-spacing: -0.01em;
+  scroll-margin-top: 88px;
+}
+
+.quarkdown .content-wrapper > main > h3 {
+  margin: 24px 0 4px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  scroll-margin-top: 88px;
+}
+
+.quarkdown .content-wrapper > main > .g-crumb {
+  margin: 0 0 12px !important;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.quarkdown main strong {
+  color: var(--g-text);
+  font-weight: 600;
+}
+
+.g-press {
+  display: inline-block;
+  padding: 0 7px;
+  border: 1px solid var(--g-line);
+  border-radius: 4px;
+  background-color: var(--g-muted);
+  font-size: 0.92em;
+  line-height: 22px;
+}
+
+.g-press strong {
+  font-weight: 500 !important;
+}
+
+/* ---------- blocks ---------- */
+
+.quarkdown .container.g-who {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border: 1px solid var(--g-warn);
+  border-radius: 4px;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.quarkdown .container.g-who p {
+  margin: 0;
+}
+
+.quarkdown .container.g-who strong {
+  color: var(--g-warn);
+}
+
+.quarkdown .container.g-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
+
+body.quarkdown.quarkdown-docs .g-cards.g-cards > .container.g-card.g-card {
+  position: relative;
+  margin: 0 !important;
+  padding: 16px;
+  border: 1px solid var(--g-line);
+  border-radius: 4px;
+  background-color: var(--g-surface);
+}
+
+body.quarkdown.quarkdown-docs .g-card.g-card.g-card > p {
+  margin: 0 !important;
+  color: var(--g-text-soft);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+body.quarkdown.quarkdown-docs .g-card.g-card.g-card > p:first-child {
+  margin-bottom: 4px !important;
+  font-size: 15px;
+}
+
+/* the whole card is the link's target. */
+.quarkdown .g-card a {
+  color: var(--g-text);
+  text-decoration: none;
+}
+
+.quarkdown .g-card a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.quarkdown .g-card a::after {
+  content: "→";
+  float: right;
+  color: var(--g-brand);
+}
+
+.quarkdown .container.g-card:has(a:hover) {
+  border-color: var(--g-brand);
+}
+
+.quarkdown :is(.g-steps, .g-legend) ol {
+  counter-reset: step;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.quarkdown :is(.g-steps, .g-legend) li {
+  counter-increment: step;
+  position: relative;
+  margin: 0;
+}
+
+.quarkdown :is(.g-steps, .g-legend) li::before {
+  content: counter(step);
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--g-brand);
+  color: var(--g-on-brand);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.quarkdown :is(.g-steps, .g-legend) li {
+  color: var(--g-text-soft);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+/* the bold words that open a step are its title. */
+.quarkdown :is(.g-steps, .g-legend) li > strong:first-child {
+  display: block;
+  font-size: 15px;
+  line-height: 24px;
+}
+
+.quarkdown .container.g-steps {
+  width: 100%;
+  margin: 16px 0;
+}
+
+.quarkdown .g-steps li {
+  margin-bottom: 16px;
+  padding: 24px 24px 24px 64px;
+  border: 1px solid var(--g-line);
+  border-radius: 4px;
+  background-color: var(--g-surface);
+}
+
+.quarkdown .g-steps li::before {
+  left: 24px;
+  top: 24px;
+}
+
+.quarkdown main figure {
+  margin: 16px 0 0;
+}
+
+/* a picture and its numbered legend read as one block. */
+.quarkdown main > figure:has(+ .g-legend) {
+  margin-bottom: 0 !important;
+}
+
+.quarkdown main > figure:has(+ .g-legend) img {
+  box-sizing: border-box;
+  border-radius: 4px 4px 0 0;
+}
+
+.quarkdown main figure img {
+  display: block;
+  max-width: 100%;
+  border: 1px solid var(--g-line);
+  border-radius: 4px;
+  cursor: zoom-in;
+}
+
+.quarkdown .g-steps figure img {
+  max-height: 420px;
+  width: auto;
+}
+
+.quarkdown .container.g-legend {
+  margin: -1px 0 16px !important;
+  padding: 16px;
+  border: 1px solid var(--g-line);
+  border-radius: 0 0 4px 4px;
+  background-color: var(--g-muted);
+}
+
+.quarkdown .g-legend ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.quarkdown .g-legend li {
+  padding-left: 34px;
+}
+
+.quarkdown .g-legend li::before {
+  left: 0;
+  top: 0;
+}
+
+.quarkdown main blockquote {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid var(--g-line) !important;
+  border-radius: 4px;
+  background-color: var(--g-brand-wash) !important;
+  color: var(--g-text-soft);
+  font-size: 14px;
+  font-style: normal;
+  line-height: 22px;
+}
+
+.quarkdown main blockquote.warning {
+  border-color: var(--g-warn) !important;
+  background-color: var(--g-muted) !important;
+}
+
+.quarkdown main blockquote p {
+  margin: 0;
+}
+
+.quarkdown main blockquote p::before {
+  color: var(--g-text) !important;
+}
+
+.quarkdown main table {
+  width: 100%;
+  margin: 16px 0;
+  border: 1px solid var(--g-line);
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 4px;
+  background-color: var(--g-surface);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.quarkdown main table :is(th, td) {
+  padding: 9px 16px !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--g-line) !important;
+  background: none;
+  color: var(--g-text);
+  text-align: left !important;
+}
+
+.quarkdown main table th {
+  background-color: var(--g-muted);
+  color: var(--g-text-soft);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.quarkdown main table tbody tr:last-child td {
+  border-bottom: 0 !important;
+}
+
+.quarkdown.quarkdown-docs main > footer {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--g-line);
+  color: var(--g-text-soft);
+  font-size: 12px;
+}
+
+.quarkdown main > footer * {
+  border: 0 !important;
+}
+
+.quarkdown #sibling-pages-button-area {
+  margin-top: 48px;
+}
+
+.quarkdown #sibling-pages-button-area a {
+  padding: 12px 16px;
+  border: 1px solid var(--g-line);
+  border-radius: 4px;
+  background-color: var(--g-surface);
+  color: var(--g-brand);
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 1;
+}
+
+.g-zoom {
+  max-width: 96vw;
+  max-height: 96vh;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+}
+
+.g-zoom::backdrop {
+  background: rgb(0 0 0 / 0.7);
+}
+
+.g-zoom img {
+  display: block;
+  max-width: 96vw;
+  max-height: 96vh;
+  cursor: zoom-out;
+}
+
+/* ---------- small screens ---------- */
+
+@media screen and (max-width: 1200px) {
+  body.quarkdown.quarkdown-docs > .content-wrapper > aside:last-child {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 860px) {
+  body.quarkdown.quarkdown-docs.quarkdown-docs > header {
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  body.quarkdown.quarkdown-docs.quarkdown-docs > header > aside {
+    flex: 0 0 auto;
+  }
+
+  body.quarkdown.quarkdown-docs.quarkdown-docs > header > main {
+    flex: 1 1 0;
+  }
+
+  .g-menu {
+    display: block;
+    height: 36px;
+    margin-right: 8px;
+  }
+
+  .g-brand small,
+  .g-brand-name,
+  .quarkdown > header kbd {
+    display: none;
+  }
+
+  body.quarkdown.quarkdown-docs > .content-wrapper > aside:first-child {
+    display: none;
+  }
+
+  :root[data-menu="open"] body.quarkdown.quarkdown-docs > .content-wrapper > aside:first-child {
+    display: block;
+    position: fixed;
+    margin: 0;
+    border: 0;
+    inset: var(--g-header) 0 0;
+    z-index: 20;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    overflow-y: auto;
+    background-color: var(--g-page);
+  }
+
+  body.quarkdown.quarkdown-docs > .content-wrapper > main {
+    flex: 1 1 100%;
+    box-sizing: border-box;
+    padding: 24px 16px 48px;
+  }
+
+  .quarkdown .content-wrapper > main > h1 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .quarkdown .container.g-cards,
+  .quarkdown .g-legend ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .quarkdown .g-steps li {
+    padding: 16px 16px 16px 52px;
+  }
+
+  .quarkdown .g-steps li::before {
+    left: 16px;
+    top: 16px;
+  }
+}

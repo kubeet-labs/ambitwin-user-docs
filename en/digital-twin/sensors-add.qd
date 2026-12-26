@@ -1,0 +1,85 @@
+.docname {Add a sensor}
+.include {docs}
+
+Registering a sensor tells Ambitwin that the device exists and where it is. You can assign it to a room, which is the fastest way, or put it at an exact point of the model.
+
+.who
+    **Who can do it:** Org. Staff, Org. Administrator and Admin of the building's domain.
+
+## Which way to choose
+
+| Situation | Way |
+|---|---|
+| You only need to know which room it is in | In a room |
+| You want to see the exact point on the model | At a point |
+| The sensor is outdoors, for example in a yard | At a point |
+| It is a router in the middle of the ceiling | In a room: the point is set for you |
+
+## In a room
+
+.steps
+    1. **Start editing** Press .press {Edit sensors} in the controls at the bottom.
+    2. **Select the room** Click it in the model or click its card. .press {Add sensor to this room} appears under the card: press it.
+    3. **Fill in the form** Type a name and choose the device. **Router** is selected at first. Then press .press {Add}.
+
+       ![The form with the name Lab 2 thermostat B and the Thermostat device selected](@/images/add-in-room.png)
+    4. **Save** The sensor has the **New** label and is not registered yet. Press .press {Save} in the bar at the top.
+
+       ![The bar at the top with the text 1 unsaved change and the Save button circled](@/images/unsaved.png)
+
+**Result:** the bar says **No unsaved changes** again and the **New** label disappears.
+
+## At an exact point
+
+.steps
+    1. **Start editing** Press .press {Edit sensors}, then the .press {Add sensor} button that appears next to it.
+    2. **Fill in the form** Type the name and choose the device, choose **At a point**, then press .press {Place}.
+
+       ![The form with the name Yard router, area covered Yard and the choice At a point](@/images/add-at-point.png)
+    3. **Click where it is** You can choose a wall, a ceiling or the ground around the building. An orange dot marks the position.
+
+       ![The model with the ground grid, the orange dot and the green box with the coordinates](@/images/placing.png)
+    4. **Adjust and confirm** Click again, use the arrow keys or type the coordinates. Then press .press {Place here}.
+    5. **Save** Press .press {Save} in the bar at the top.
+
+| Key | Effect |
+|---|---|
+| Arrows | Move the point by half a metre |
+| Shift with the up or down arrow | Changes the height |
+| Enter | Confirms the position |
+| Esc | Cancels |
+
+**X** and **Z** are the two directions on the floor, **Y** is the height. Values are in metres. The point cannot go below the lowest floor.
+
+> Tip: With .press {Top view} it is easier to hit a point on the ground.
+
+## Area covered: routers only
+
+A router counts the devices connected in an area, so you have to say which one: "Ground floor lobby", "Labs", "Yard". The field is required, and two routers in the same building cannot cover the same area.
+
+## Choose a good name
+
+The name is what you read in the lists and in the model. Put the type and the place in it: "Lab 2 thermostat" is clear at once, "Sensor 14" is not.
+
+## If it does not work
+
+### I cannot see Edit sensors
+
+Your role in that domain is Member, which can only look.
+
+### The Add button stays off
+
+The name is missing, or the area covered if you chose **Router**. If the sensor is not a router, change **Device**.
+
+### I read "Another router already covers this area"
+
+Choose a more precise area name, for example "Labs, north side".
+
+### I read "Save failed, try again"
+
+Your changes are still on the screen. Check your connection and press **Save** again.
+
+## Related pages
+
+- [Move, rename and remove sensors](sensors-edit.qd)
+- [See the sensors](sensors-view.qd)

@@ -1,0 +1,59 @@
+.docname {Talk to the assistant}
+.include {docs}
+
+The assistant answers questions written in your own words about buildings, rooms, occupancy and how Ambitwin works.
+
+## Ask a question
+
+.steps
+    1. **Open the assistant** Press the green button at the bottom left.
+
+       ![The assistant's window with a question and its answer](@/images/assistant.png)
+    2. **Type** Use the field at the bottom. Enter sends the question, Shift with Enter starts a new line.
+    3. **Read the sources** If the answer comes from a document, you find **Sources** under it with the name.
+
+## Questions that work well
+
+| Instead of | Type |
+|---|---|
+| "Temperature?" | "What is the temperature in Lab 2 of Campus Nord right now?" |
+| "Is it full?" | "Which rooms of Campus Nord are full?" |
+| "It does not work" | "How do I add a thermostat to a room?" |
+
+Always type the name of the building and of the room.
+
+> Warning: The assistant can be wrong. Before an important decision check the value in the [Dashboard](../dashboard/dashboard.qd).
+
+## Manage the conversations
+
+| Control | Effect |
+|---|---|
+| List at the top | Reopens a saved conversation |
+| **+** | Starts a new one |
+| Pencil | Renames it |
+| Bin | Deletes it for good, after a confirmation |
+
+Start a new conversation when you change subject: the assistant takes into account what you wrote before.
+
+## What it can see
+
+It uses your permissions: it does not show you buildings of domains you do not belong to.
+
+## If it does not work
+
+### The field is off and I read "Log in to chat with the agent…"
+
+You must sign in first.
+
+### The question goes away and an error appears
+
+The answer did not arrive. Type the question again.
+
+### It answers that it finds no data
+
+Check the room's name and that you belong to the building's domain.
+
+## Related pages
+
+- [Glossary](../help/glossary.qd)
+- [Problems and solutions](../help/problems.qd)

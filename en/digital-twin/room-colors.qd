@@ -1,0 +1,67 @@
+.docname {Understand the colours}
+.include {docs}
+
+Two buttons at the bottom colour the rooms of the model. You use one mode at a time: turning one on turns the other off. To go back to the neutral model, press the same button again.
+
+## Temperature Mode
+
+![The model in Temperature Mode: Lab 2 is red, the other rooms go from teal to orange](@/images/temperature.png)
+
+The colour does not depend on the degrees alone, but on **how far the room is from its own limit**. This is why two rooms at 25 °C can have different colours.
+
+| Colour | Distance from the limit | If the limit is 26 °C |
+|---|---|---|
+| Blue | 12 degrees below, or more | 14 °C or less |
+| Light blue | 7 degrees below | 19 °C |
+| Teal | 5 degrees below: comfort | 21 °C |
+| Light grey | 4 degrees below | 22 °C |
+| Yellow | 3 degrees below | 23 °C |
+| Orange | 1 degree below | 25 °C |
+| Red | Limit reached or passed | 26 °C or more |
+
+Between one step and the next the colour blends. The further a room is from comfort, the stronger its colour.
+
+**Example.** A server room with a 22 °C limit and a classroom with a 28 °C limit are both at 23 °C. The server room is red, because it has passed its limit. The classroom is teal, because it is still 5 degrees below.
+
+## Air Quality Mode
+
+![The model in Air Quality Mode: Lab 2 is the reddest room](@/images/air-quality.png)
+
+Here the scale is the same for every room. The **AQI** is an index: the lower it is, the cleaner the air.
+
+| Colour | AQI | What to do |
+|---|---|---|
+| Teal | 0 to 30 | Nothing, the air is good |
+| Light grey | Around 42 | Nothing |
+| Yellow | 50 | Keep an eye on the room |
+| Orange | 75 | Let fresh air in |
+| Red | 100 or more | Let fresh air in now and reduce the number of people |
+
+## Find the hottest room
+
+.steps
+    1. **Turn the mode on** Press .press {Temperature Mode}.
+    2. **Narrow the view** If the building has several floors, choose one in **Floor Selection**.
+    3. **Look for red** Click the red or orange room.
+    4. **Read the degrees** Its card, on the right, shows the exact value.
+
+> Note: A colour is not an alert. Notifications are sent only when a threshold is passed, and only to people who turned them on.
+
+## If it does not work
+
+### A room gets no colour
+
+No reading has arrived: its card shows a dash. See [Read a room's values](read-room.qd).
+
+### All rooms stay grey or dark
+
+Switch to .press {Air Quality Mode} and then back to .press {Temperature Mode}: the colours correct themselves.
+
+### The colour looks wrong to me
+
+Check that room's limit: it is probably lower or higher than you think. If you can edit, press the pencil on its card to see it.
+
+## Related pages
+
+- [Change a room's threshold](room-threshold.qd)
+- [Read a room's values](read-room.qd)

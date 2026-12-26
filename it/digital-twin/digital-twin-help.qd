@@ -1,0 +1,71 @@
+.docname {Gemello Digitale: problemi e domande}
+.include {docs}
+
+Le risposte brevi, con il rimando alla pagina completa.
+
+## Messaggi che puoi leggere
+
+| Messaggio | Cosa vuol dire | Cosa fare |
+|---|---|---|
+| Nessun edificio trovato | La ricerca non trova nulla, o non hai edifici | [Scegliere edificio e piano](buildings-floors.qd) |
+| Nessuna stanza trovata | Nessuna stanza con quel nome nel piano scelto | [Leggere i valori di una stanza](read-room.qd) |
+| Aggiornamento stanza non riuscito | La soglia non è stata salvata | [Cambiare la soglia di una stanza](room-threshold.qd) |
+| Salvataggio non riuscito, riprova | I sensori non sono stati salvati | [Spostare, rinominare e togliere sensori](sensors-edit.qd) |
+| Un altro router copre già questa area | Due router non possono avere la stessa area | [Aggiungere un sensore](sensors-add.qd) |
+| 1 sensore senza posizione | Un sensore è registrato senza un posto | [Spostare, rinominare e togliere sensori](sensors-edit.qd) |
+
+## Vista e modello
+
+### L'edificio è sparito
+
+Premi .press {Reimposta Vista}. Se è sparito dopo **Focus su Stanza**, premi di nuovo quel pulsante.
+
+### Non riesco a selezionare una stanza
+
+Se la vista gira da sola, spegni la **Modalità Panorama**. Se stai posizionando un sensore, premi Esc.
+
+### Posso cambiare la forma delle stanze?
+
+No. La forma arriva dal modello caricato quando l'edificio è stato registrato.
+
+## Valori e colori
+
+### Ogni quanto si aggiornano i valori?
+
+Da soli, appena arriva una nuova lettura. Non serve ricaricare la pagina.
+
+### Perché c'è un trattino al posto del numero?
+
+Per quella stanza non è ancora arrivata nessuna lettura. Vedi [Leggere i valori di una stanza](read-room.qd).
+
+### Perché due stanze con la stessa temperatura hanno colori diversi?
+
+Il colore dipende da quanto manca al limite, e ogni stanza può avere il suo. Vedi [Capire i colori](room-colors.qd).
+
+### Tutto resta grigio in Modalità Temperatura
+
+Passa a .press {Modalità Qualità Aria} e torna indietro.
+
+## Soglie e avvisi
+
+### Che differenza c'è fra la soglia della stanza e quella dell'edificio?
+
+Quella dell'edificio vale per tutte le stanze che non ne hanno una propria. Quella della stanza vince sempre. Vedi [Cambiare la soglia di una stanza](room-threshold.qd).
+
+### Perché non ricevo avvisi?
+
+Gli avvisi arrivano solo a chi li ha attivati, e solo quando il valore supera la soglia. Vedi [Attivare gli avvisi](../administration/alert-subscriptions.qd).
+
+### Perché ricevo lo stesso avviso più volte?
+
+La stanza è ancora oltre la soglia. Per la stessa stanza passano almeno 5 minuti fra un avviso e il successivo.
+
+## Permessi
+
+### Non vedo la matita o Modifica sensori
+
+Nel dominio di quell'edificio sei Membro, che può solo guardare. Chiedi a chi gestisce il dominio di fare la modifica, o di cambiarti ruolo.
+
+### Vedo la matita in un edificio e non in un altro
+
+È normale: il ruolo vale dominio per dominio.

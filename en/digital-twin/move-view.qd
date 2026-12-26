@@ -1,0 +1,64 @@
+.docname {Move around the 3D model}
+.include {docs}
+
+You turn, move and zoom the model with the mouse. The buttons at the bottom do the same, and add a few ready-made views.
+
+## With the mouse
+
+| I want to | How |
+|---|---|
+| Turn around the building | Hold the left button and drag |
+| Move the view sideways | Hold the right button and drag |
+| Move closer or away | Turn the wheel |
+| Select a room | Click the room |
+| Clear the selection | Click the same room again |
+
+## With the buttons
+
+| Button | When to use it |
+|---|---|
+| .press {Reset View} | You are lost and want to start again from the first view |
+| .press {Zoom In} and .press {Zoom Out} | You have no wheel, for example on a laptop |
+| .press {Top view} | You want to see the building like a floor plan, or place a sensor on the ground |
+| .press {Focus on Room} | You want the selected room in the centre |
+| .press {Panorama Mode} | You want to show the building on a screen without touching anything |
+
+## Find a room and bring it to the centre
+
+.steps
+    1. **Search for the room** In **Rooms List**, on the right, type part of its name in the search field.
+    2. **Select it** Click its card. In the model the room becomes darker than the others.
+    3. **Press Focus on Room** The view moves to the room, which is drawn as an outline only.
+    4. **Go back** Press .press {Focus on Room} again to return to the starting view.
+
+## Let the building turn by itself
+
+Press .press {Panorama Mode}: the view slowly turns around the building. While it is on, you cannot select rooms or use the other view buttons. Press it again to stop.
+
+## Change the look
+
+.press {Render style}, the last button, switches between two styles:
+
+- **Ghost shell**: rooms are transparent and their edges stand out. It is the best style for seeing inside.
+- **Depth fade**: transparency changes with distance. It helps you tell what is in front from what is behind.
+
+Your choice is kept in this browser. The data does not change.
+
+## If it does not work
+
+### I can no longer see the building
+
+You moved the view too far. Press .press {Reset View}.
+
+### The scene is empty after Focus on Room
+
+Press .press {Focus on Room} again and the model comes back. To see the room well, select it and move closer with the wheel.
+
+### The view buttons are grey
+
+**Panorama Mode** is on: turn it off. If only **Focus on Room** is grey, select a room first.
+
+## Related pages
+
+- [Choose a building and a floor](buildings-floors.qd)
+- [How the Digital Twin works](digital-twin.qd)

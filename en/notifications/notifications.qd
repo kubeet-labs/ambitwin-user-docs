@@ -1,0 +1,54 @@
+.docname {Notifications}
+.include {docs}
+
+Alerts arrive in two ways: in the app's bell, and as a browser notification even when you are not looking at Ambitwin.
+
+## The bell
+
+![The open bell with a temperature alert for Lab 2](@/images/notifications.png)
+
+The red number counts the new alerts. Opening the bell sets it back to zero.
+
+Each alert says building, room, measure, value and whether it is **above maximum** or **below minimum**.
+
+| At the top right | It means |
+|---|---|
+| **Live** | Alerts arrive as soon as they happen |
+| **Offline** | The connection dropped. The app tries again by itself |
+
+> Note: The list starts when you open the app and empties when you reload the page. It is not an archive.
+
+## Turn on browser notifications
+
+.steps
+    1. **Accept the request** When **Enable critical alerts?** appears press .press {Enable}.
+    2. **Confirm in the browser** The browser asks for permission: choose **Allow**.
+
+With .press {Later} the request comes back when you reload the page.
+
+## The two things to do to get alerts
+
+1. Choose the measures: [Turn on alerts](../administration/alert-subscriptions.qd).
+2. Give permission to the browser, if you want notifications with the app closed too.
+
+## If it does not work
+
+### The request does not appear
+
+You already answered, or the browser does not support these notifications. If you chose **Block**, open the site's settings, usually the icon to the left of the address, and allow notifications.
+
+### It does not work on an iPhone
+
+Browsers on the iPhone limit these notifications. Use the bell, or turn them on on a computer or an Android phone.
+
+### I get them on the computer and not on the phone
+
+The permission counts for one browser only. Repeat the steps on every device.
+
+### I read "No new notifications" but a room is in alert
+
+Check that you turned on that measure for that domain. Remember that the list empties when you reload the page.
+
+## Related pages
+
+- [Turn on alerts](../administration/alert-subscriptions.qd)

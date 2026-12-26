@@ -1,0 +1,52 @@
+.docname {Choose a building and a floor}
+.include {docs}
+
+The **Buildings** panel, on the left, lists the buildings you can see. When you open the Digital Twin the first one is already selected.
+
+![The Buildings panel: search, domain with its number of buildings, selected building and floor choice](@/images/buildings-panel.png)
+
+## How they are ordered
+
+Buildings are grouped by **domain**, which means by organisation. The number next to the name says how many buildings it holds. Click the domain's name to close or open the group.
+
+A building shared by two domains appears in both groups. It is the same building, not a copy.
+
+## Open a building
+
+.steps
+    1. **Search for it** Type part of the name in the field at the top. The groups open by themselves while you search.
+    2. **Click its name** The model and **Rooms List** switch to the new building.
+
+When you change building, the room you had selected is no longer selected.
+
+## See one floor only
+
+In tall buildings the rooms cover each other. Showing one floor at a time makes everything easier to read.
+
+.steps
+    1. **Open Floor Selection** It is under the name of the selected building.
+    2. **Choose the floor** Each entry shows the floor's number and its height in metres. Floor 0 is the lowest.
+    3. **Go back to the whole building** Choose **All Floors**.
+
+**Result:** the model and **Rooms List** show only the rooms on that floor.
+
+**Example.** You are looking for a hot room on the first floor of Campus Nord. Choose floor 1, then press .press {Temperature Mode}: you see only the colours you need, without the ground floor below.
+
+## If it does not work
+
+### I read "No buildings found"
+
+If you typed something in the search, clear it. If the list is still empty, you are not in a domain that has buildings: ask whoever manages the domain to invite you.
+
+### I cannot find a building that should be there
+
+Your account sees only the buildings of its own domains. Check the list in the **Domains** page.
+
+### I cannot see the floor choice
+
+It appears only on the selected building, and only if it has more than one floor.
+
+## Related pages
+
+- [Read a room's values](read-room.qd)
+- [Change a building's name and threshold](building-settings.qd)

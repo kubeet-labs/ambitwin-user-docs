@@ -1,0 +1,49 @@
+.docname {Change a building's name and threshold}
+.include {docs}
+
+One window lets you rename the building and choose the maximum temperature for every room that does not have its own.
+
+.who
+    **Who can do it:** Org. Staff, Org. Administrator and Admin of the building's domain.
+
+## Steps
+
+.steps
+    1. **Select the building** Click its name in **Buildings**, on the left. The pencil appears only on the selected building.
+    2. **Press the pencil** The **Edit building** window opens.
+
+       ![The Edit building window with name, maximum temperature and the Save button circled](@/images/building-window.png)
+    3. **Change what you need** Type the new name, or the degrees in **Max Temperature**.
+    4. **Press Save** With .press {Cancel} the window closes and nothing changes.
+
+**Result:** the new name appears in **Buildings**. The new maximum temperature applies to the rooms without their own threshold.
+
+## What changes and what does not
+
+| Room | Threshold before | Building from 27 to 25 °C | Threshold after |
+|---|---|---|---|
+| Atrio, no threshold of its own | 27 °C | Follows the building | 25 °C |
+| Lab 2, with its own threshold | 26 °C | Does not change | 26 °C |
+
+Lowering the building's threshold can send many alerts at once, one for every room already above the new limit. Before you save, look at the current temperatures in **Rooms List**.
+
+The code under the window's title, for example "campus-nord", identifies the building and never changes, not even when you change the name.
+
+## If it does not work
+
+### I cannot see the pencil next to the building
+
+Check that the building is selected. If it is, your role in that domain is Member, which can only look.
+
+### I press Save and the window stays open
+
+The change was not saved, even though no message appears. Check your connection and try again.
+
+### A room still has the old threshold
+
+It has its own threshold, which wins over the building's. Change it from [the room's card](room-threshold.qd).
+
+## Related pages
+
+- [Change a room's threshold](room-threshold.qd)
+- [Choose a building and a floor](buildings-floors.qd)

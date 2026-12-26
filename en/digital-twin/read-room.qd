@@ -1,0 +1,54 @@
+.docname {Read a room's values}
+.include {docs}
+
+Every room has a card in **Rooms List**, on the right. The values update by themselves: there is no need to reload the page.
+
+![The card of the room Lab 2: 28.3 degrees in red, AQI 88 in orange, 26 people out of 30](@/images/room-card.png)
+
+## What the numbers say
+
+| Value | Meaning | How to read it |
+|---|---|---|
+| **Temperature** | Degrees in the room | The colour compares the degrees with that room's limit |
+| **AQI** | Indoor air quality index | Lower is better. From 50 up it deserves attention |
+| **Occupancy** | People present and capacity | A full bar means a full room |
+
+A dash **—** means that no reading has arrived for that room yet. It does not mean zero.
+
+## Example: the Lab 2 card
+
+In the picture above:
+
+- **28.3°C in red**: the limit of Lab 2 is 26 °C, so the room is hotter than the accepted maximum.
+- **88 in orange**: the air is poor. The red band starts at 100.
+- **26 / 30**: four places are still free.
+
+The picture is clear: many people in a small room, stale air and heat. Open the windows, or move part of the group.
+
+## Find a room
+
+.steps
+    1. **Type in the search** A few letters of the name are enough.
+    2. **Click the card** The room stands out in the model. The list of its sensors appears under the card.
+
+It works the other way too: click a room in the model and the list scrolls to its card.
+
+## If it does not work
+
+### I see a dash instead of a value
+
+The room does not have the right sensor, or the sensor is not sending data. Select the room and look at the sensors under its card. If the sensor is there and the dash stays, tell whoever looks after the equipment.
+
+### I read "No rooms found"
+
+Clear the search text. Check the floor too: with a single floor selected you see only its rooms.
+
+### The capacity is wrong
+
+A room's name, capacity, colour and shape come from the model uploaded when the building was registered. They cannot be changed from this page.
+
+## Related pages
+
+- [Understand the colours](room-colors.qd)
+- [Change a room's threshold](room-threshold.qd)
+- [See the sensors](sensors-view.qd)

@@ -1,0 +1,49 @@
+.docname {Cambiare nome e soglia dell'edificio}
+.include {docs}
+
+Da una sola finestra puoi rinominare l'edificio e scegliere la temperatura massima valida per tutte le stanze che non ne hanno una propria.
+
+.who
+    **Chi può farlo:** Staff Org., Responsabile Org. e Amministratore del dominio dell'edificio.
+
+## Passaggi
+
+.steps
+    1. **Seleziona l'edificio** Fai clic sul suo nome in **Strutture**, a sinistra. La matita compare solo sull'edificio selezionato.
+    2. **Premi la matita** Si apre la finestra **Modifica edificio**.
+
+       ![La finestra Modifica edificio con nome, temperatura massima e il pulsante Salva cerchiato](@/images/building-window.png)
+    3. **Cambia quello che serve** Scrivi il nuovo nome in **Nome edificio**, o i gradi in **Temperatura Massima**.
+    4. **Premi Salva** Con .press {Annulla} la finestra si chiude e non cambia nulla.
+
+**Risultato:** il nuovo nome compare in **Strutture**. La nuova temperatura massima vale per le stanze senza una soglia propria.
+
+## Cosa cambia e cosa no
+
+| Stanza | Soglia prima | Edificio da 27 a 25 °C | Soglia dopo |
+|---|---|---|---|
+| Atrio, senza soglia propria | 27 °C | Segue l'edificio | 25 °C |
+| Lab 2, con soglia propria | 26 °C | Non cambia | 26 °C |
+
+Abbassare la soglia dell'edificio può far partire molti avvisi insieme, uno per ogni stanza che si trova già sopra il nuovo limite. Prima di salvare, guarda le temperature attuali in **Lista Stanze**.
+
+Il codice sotto il titolo della finestra, per esempio "campus-nord", identifica l'edificio e non cambia mai, nemmeno se cambi il nome.
+
+## Se non funziona
+
+### Non vedo la matita accanto all'edificio
+
+Controlla che l'edificio sia selezionato. Se lo è, il tuo ruolo in quel dominio è Membro, che può solo guardare.
+
+### Premo Salva e la finestra resta aperta
+
+La modifica non è stata salvata, anche se non compare nessun messaggio. Controlla la connessione e riprova.
+
+### Una stanza ha ancora la soglia vecchia
+
+Ha una soglia propria, che vince su quella dell'edificio. Cambiala dalla [scheda della stanza](room-threshold.qd).
+
+## Pagine collegate
+
+- [Cambiare la soglia di una stanza](room-threshold.qd)
+- [Scegliere edificio e piano](buildings-floors.qd)

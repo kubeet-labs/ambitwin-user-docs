@@ -1,0 +1,81 @@
+.docname {Spostare, rinominare e togliere sensori}
+.include {docs}
+
+Tutte le modifiche ai sensori funzionano allo stesso modo: entri in modifica, cambi quello che vuoi e salvi alla fine. Finché non premi **Salva** non cambia nulla per nessuno.
+
+.who
+    **Chi può farlo:** Staff Org., Responsabile Org. e Amministratore del dominio dell'edificio.
+
+## Prima di tutto
+
+Premi .press {Modifica sensori} nei controlli in basso. Le icone compaiono nel modello e in alto si apre la barra delle modifiche.
+
+## Rinominare
+
+.steps
+    1. **Seleziona la stanza** Sotto la scheda trovi l'elenco dei suoi sensori.
+    2. **Premi la matita accanto al sensore** Scrivi il nuovo nome.
+    3. **Conferma con Invio** Con Esc torna il nome di prima.
+
+## Spostare
+
+.steps
+    1. **Fai clic sull'icona del sensore** Nel modello, non nell'elenco.
+    2. **Fai clic nel nuovo punto** Puoi regolarlo con le frecce o con le coordinate.
+    3. **Premi Sposta qui** La stanza del sensore si aggiorna in base al nuovo punto.
+
+Tasti e coordinate sono spiegati in [Aggiungere un sensore](sensors-add.qd).
+
+Un sensore assegnato a una stanza senza un punto preciso non ha un'icona, quindi non si sposta così. Toglilo e aggiungilo di nuovo dove serve.
+
+## Cambiare l'area di un router
+
+Nell'elenco dei sensori della stanza, ogni router ha un campo con la sua area. Scrivi quella nuova. Se la lasci vuota, o se la copre già un altro router, resta quella di prima.
+
+## Togliere
+
+Premi il cestino accanto al sensore: sparisce subito dall'elenco, senza chiedere conferma. Se hai sbagliato, premi .press {Annulla} nella barra in alto prima di salvare. Attenzione: **Annulla** cancella tutte le modifiche non salvate, non solo l'ultima.
+
+> Warning: Dopo **Salva** un sensore tolto non si recupera. Per riaverlo devi registrarlo di nuovo.
+
+## Sistemare i sensori senza posizione
+
+![Il riquadro 1 sensore senza posizione con il menu Sposta nella stanza](@/images/unplaced.png)
+
+Il riquadro rosso in cima a **Lista Stanze** elenca i sensori registrati senza una stanza e senza un punto. Il modello non può mostrarli.
+
+.steps
+    1. **Entra in modifica** Sotto ogni sensore compare il menu **Sposta nella stanza…**
+    2. **Scegli la stanza** Il sensore lascia il riquadro e passa a quella stanza.
+    3. **Salva** Quando non ne resta nessuno, il riquadro scompare.
+
+## Salvare o annullare
+
+![La barra con 1 modifica non salvata, Annulla e Salva](@/images/unsaved.png)
+
+| Voglio | Come |
+|---|---|
+| Registrare tutto | .press {Salva} |
+| Tornare a com'era | .press {Annulla} nella barra |
+| Uscire dalla modifica | .press {Modifica sensori} di nuovo |
+
+I sensori toccati hanno l'etichetta **Nuovo** o **Modificato**. Se esci dalla modifica, cambi edificio o cambi pagina con modifiche non salvate, Ambitwin chiede conferma. Se confermi, le modifiche vanno perse.
+
+## Se non funziona
+
+### Faccio clic sull'icona ma non succede nulla
+
+Le icone si spostano solo in modifica: premi .press {Modifica sensori}. Se la vista gira invece di selezionare, stai trascinando: fai un clic secco.
+
+### Il punto finisce nella stanza sbagliata
+
+Le pareti sono trasparenti ed è facile colpire quella dietro. Gira la vista, scegli un solo piano, oppure correggi le coordinate a mano.
+
+### Leggo "Salvataggio non riuscito, riprova"
+
+Le modifiche non sono perse. Controlla la connessione e premi di nuovo **Salva**.
+
+## Pagine collegate
+
+- [Aggiungere un sensore](sensors-add.qd)
+- [Vedere i sensori](sensors-view.qd)

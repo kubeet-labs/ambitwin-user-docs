@@ -1,0 +1,52 @@
+.docname {Scegliere edificio e piano}
+.include {docs}
+
+Il pannello **Strutture**, a sinistra, elenca gli edifici che puoi vedere. Quando apri il Gemello Digitale il primo è già selezionato.
+
+![Il pannello Strutture: ricerca, dominio con il numero di edifici, edificio selezionato e scelta del piano](@/images/buildings-panel.png)
+
+## Come sono ordinati
+
+Gli edifici sono raggruppati per **dominio**, cioè per organizzazione. Il numero accanto al nome dice quanti edifici contiene. Fai clic sul nome del dominio per chiudere o aprire il gruppo.
+
+Un edificio condiviso da due domini compare in tutti e due i gruppi. È sempre lo stesso edificio, non una copia.
+
+## Aprire un edificio
+
+.steps
+    1. **Cercalo** Scrivi una parte del nome nel campo in alto. Durante la ricerca i gruppi si aprono da soli.
+    2. **Fai clic sul nome** Il modello e **Lista Stanze** passano al nuovo edificio.
+
+Quando cambi edificio, la stanza che avevi selezionato non lo è più.
+
+## Vedere un solo piano
+
+Negli edifici alti le stanze si coprono a vicenda. Mostrare un piano alla volta rende tutto più leggibile.
+
+.steps
+    1. **Apri Selezione Piano** È sotto il nome dell'edificio selezionato.
+    2. **Scegli il piano** Ogni voce riporta il numero del piano e la sua altezza in metri. Il piano 0 è il più basso.
+    3. **Torna a tutto l'edificio** Scegli **Tutti i piani**.
+
+**Risultato:** modello e **Lista Stanze** mostrano solo le stanze di quel piano.
+
+**Esempio.** Cerchi una stanza calda al primo piano di Campus Nord. Scegli il piano 1, poi premi .press {Modalità Temperatura}: vedi solo i colori che ti servono, senza il piano terra sotto.
+
+## Se non funziona
+
+### Leggo "Nessun edificio trovato"
+
+Se hai scritto qualcosa nella ricerca, cancellalo. Se l'elenco resta vuoto, non fai parte di un dominio che contiene edifici: chiedi a chi gestisce il dominio di invitarti.
+
+### Non trovo un edificio che dovrebbe esserci
+
+Il tuo account vede solo gli edifici dei domini di cui fa parte. Controlla l'elenco nella pagina **Domini**.
+
+### Non vedo la scelta del piano
+
+Compare solo sull'edificio selezionato, e solo se ha più di un piano.
+
+## Pagine collegate
+
+- [Leggere i valori di una stanza](read-room.qd)
+- [Cambiare nome e soglia dell'edificio](building-settings.qd)

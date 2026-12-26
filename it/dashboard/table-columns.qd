@@ -1,0 +1,53 @@
+.docname {Scegliere le colonne}
+.include {docs}
+
+Decidi quali misure mostrare nella tabella e in che ordine. Come per le schede, la scelta vale per quell'edificio e **la vedono tutti**.
+
+.who
+    **Chi può farlo:** Staff Org., Responsabile Org. e Amministratore del dominio dell'edificio.
+
+## Cambiare le colonne
+
+.steps
+    1. **Entra in modifica** Nella vista **Tabella** premi .press {Modifica colonne}.
+
+       ![La tabella in modifica con il riquadro Aggiungi colonna aperto](@/images/columns-edit.png)
+    2. **Aggiungi** Premi .press {Aggiungi colonna} e scegli una misura.
+    3. **Togli** Premi la X rossa sulla colonna.
+    4. **Sostituisci** Fai clic sul nome di una colonna e scegli un'altra misura sotto **Sostituisci con**.
+    5. **Riordina** Trascina il nome della colonna dove la vuoi.
+    6. **Salva** Premi .press {Salva}.
+
+## Le misure disponibili
+
+| Colonna | Cosa misura |
+|---|---|
+| **Capacità** | I posti della stanza |
+| **Occupazione** | Persone contate, in numero e percentuale |
+| **Temperatura** | In gradi |
+| **Umidità** | In percentuale |
+| **CO2** | Anidride carbonica, in ppm (parti per milione). Sale quando l'aria è viziata |
+| **Qualità dell'aria interna** | Indice AQI: più è basso, meglio è |
+| **Dispositivi connessi** | Telefoni e computer collegati al router |
+| **Persone stimate** e **Occupazione stimata** | Un calcolo a partire dai dispositivi, utile dove non c'è un contapersone |
+
+> Note: Una stima può sbagliare: una persona con telefono e computer vale due dispositivi. Se hai un contapersone, fidati di quello.
+
+## Se non funziona
+
+### Leggo "Impossibile caricare le colonne disponibili"
+
+Premi .press {Riprova}. Se continua, controlla la connessione.
+
+### Premo Salva e resto in modifica
+
+Il salvataggio non è riuscito, ma l'app non mostra un messaggio. Aspetta un momento e premi di nuovo **Salva**.
+
+### Leggo "Tutte le colonne disponibili sono già mostrate"
+
+Non c'è altro da aggiungere.
+
+## Pagine collegate
+
+- [Leggere e filtrare la tabella](room-table.qd)
+- [Scegliere le schede](dashboard-cards.qd)

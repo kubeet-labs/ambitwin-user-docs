@@ -42,9 +42,13 @@ With **-- None --** instead of the parent domain you create a new, separate doma
 
 The name must have a dot and end with at least two letters. "biblioteca" is not valid, "biblioteca.example" is. Spaces and accents are not allowed.
 
-### I press Create and the window stays open
+### I read "A domain with this name already exists."
 
-It was not created, but the app does not say why. Usually the name is taken: try another. For a subdomain, check that you are Org. Administrator of the parent domain.
+Someone already uses that name, perhaps for a private domain you cannot see. Choose another one.
+
+### I read "The domain could not be created."
+
+Check your connection and try again. For a subdomain, check that you are Org. Administrator of the parent domain.
 
 ### Can I rename or delete a domain?
 

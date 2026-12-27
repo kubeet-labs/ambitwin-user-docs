@@ -42,9 +42,13 @@ Con **-- Nessuno --** al posto del dominio padre crei un dominio nuovo e separat
 
 Il nome deve avere un punto e finire con almeno due lettere. "biblioteca" non va bene, "biblioteca.example" sì. Spazi e accenti non sono ammessi.
 
-### Premo Crea e la finestra resta aperta
+### Leggo "Esiste già un dominio con questo nome."
 
-La creazione non è riuscita, ma l'app non dice perché. Di solito il nome esiste già: provane un altro. Per un sottodominio, controlla di essere Responsabile Org. del dominio padre.
+Qualcuno usa già quel nome, forse per un dominio privato che non puoi vedere. Scegline un altro.
+
+### Leggo "Impossibile creare il dominio."
+
+Controlla la connessione e riprova. Per un sottodominio, controlla di essere Responsabile Org. del dominio padre.
 
 ### Posso rinominare o cancellare un dominio?
 

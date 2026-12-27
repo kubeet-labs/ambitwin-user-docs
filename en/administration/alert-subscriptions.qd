@@ -48,9 +48,9 @@ Check in this order: the switch is on for the **right** domain, the room has a s
 
 The threshold is too tight. See [A room's threshold](../digital-twin/room-threshold.qd).
 
-### I move the switch and it goes back
+### I read "The alert could not be changed."
 
-The save failed. Check your connection and try again.
+The switch stays as it was. Check your connection and try again.
 
 ## Related pages
 

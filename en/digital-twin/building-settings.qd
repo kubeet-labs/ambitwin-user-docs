@@ -35,9 +35,13 @@ The code under the window's title, for example "campus-nord", identifies the bui
 
 Check that the building is selected. If it is, your role in that domain is Member, which can only look.
 
-### I press Save and the window stays open
+### I read "The building could not be saved."
 
-The change was not saved, even though no message appears. Check your connection and try again.
+Nothing changed. Check your connection and press **Save** again.
+
+### I read "The name was saved, but the temperature limit was not."
+
+The new name is already in place, the old temperature still applies. Press **Save** again.
 
 ### A room still has the old threshold
 

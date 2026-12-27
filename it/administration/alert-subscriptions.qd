@@ -48,9 +48,9 @@ Controlla nell'ordine: l'interruttore è acceso per il dominio **giusto**, la st
 
 La soglia è troppo stretta. Vedi [Soglia di una stanza](../digital-twin/room-threshold.qd).
 
-### Sposto l'interruttore e torna indietro
+### Leggo "Impossibile modificare l'avviso."
 
-Il salvataggio non è riuscito. Controlla la connessione e riprova.
+L'interruttore resta com'era. Controlla la connessione e riprova.
 
 ## Pagine collegate
 

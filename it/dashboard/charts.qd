@@ -28,7 +28,7 @@ Vuoi sapere se di pomeriggio fa troppo caldo. Scegli **MAX** e **1W**: se il pun
 
 ## Il pulsante Avvia Simulatore
 
-Manda **valori inventati** dai sensori dell'edificio, per provare l'app senza dispositivi veri. Non usarlo su un edificio reale: i valori finti finiscono insieme a quelli veri. Serve almeno il ruolo Staff Org.; se sei Membro il pulsante non ha effetto.
+Manda **valori inventati** dai sensori dell'edificio, per provare l'app senza dispositivi veri. Non usarlo su un edificio reale: i valori finti finiscono insieme a quelli veri. Serve almeno il ruolo Staff Org.; se sei Membro non vedi il pulsante.
 
 ## Se non funziona
 
@@ -39,6 +39,10 @@ Manda **valori inventati** dai sensori dell'edificio, per provare l'app senza di
 ### Il grafico è vuoto
 
 In quel periodo non ci sono letture. Prova un periodo più lungo.
+
+### Leggo "Impossibile avviare o fermare il simulatore."
+
+Il pulsante dice ancora cosa puoi fare. Aspetta un momento e premilo di nuovo.
 
 ### Voglio il grafico di una sola stanza
 

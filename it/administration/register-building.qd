@@ -76,7 +76,13 @@ Il file è rovinato o non è un JSON. Chiedi a chi l'ha preparato.
 
 ### Leggo "Impossibile registrare l'edificio. Riprova."
 
-Prima di riprovare apri il **Gemello Digitale** e controlla che l'edificio non ci sia già, per non crearlo due volte.
+L'edificio non è stato creato. Controlla le soglie e le stanze, poi premi di nuovo .press {Salva}.
+
+Se la connessione è caduta durante il salvataggio, apri prima il **Gemello Digitale** e controlla che l'edificio non ci sia già.
+
+### Leggo "L'edificio è stato inviato ed è ancora in preparazione"
+
+Non inviarlo di nuovo: viene creato con le sue soglie anche se chiudi la pagina. Ricarica il **Gemello Digitale** dopo qualche minuto.
 
 ### Il pulsante Salva resta spento
 

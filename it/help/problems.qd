@@ -38,6 +38,7 @@ Cerca il messaggio che leggi, oppure la sezione che somiglia al tuo problema.
 | Found no rooms | [Preparare le piante](../administration/floor-plans.qd) |
 | File JSON non valido | [Registrare un edificio](../administration/register-building.qd) |
 | Impossibile registrare l'edificio. Riprova. | [Registrare un edificio](../administration/register-building.qd) |
+| L'edificio è stato inviato ed è ancora in preparazione. | [Registrare un edificio](../administration/register-building.qd) |
 | Salvataggio non riuscito, riprova | [Modificare i sensori](../digital-twin/sensors-edit.qd) |
 
 ## Non vedo un pulsante

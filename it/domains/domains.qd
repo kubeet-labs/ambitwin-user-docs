@@ -13,7 +13,7 @@ Un **dominio** è un'organizzazione dentro Ambitwin, con il suo nome scritto com
 | **Membri** | Quante persone ne fanno parte |
 | **Edifici** | Quanti edifici ha |
 | **Il tuo ruolo** | Cosa puoi fare, oppure **Non iscritto** |
-| **Azione** | Il pulsante per entrare o uscire |
+| **Azione** | Il pulsante per entrare o uscire e, sui tuoi domini, la campana degli avvisi |
 
 L'elenco mostra tutti i domini pubblici e, di quelli privati, solo i tuoi.
 
@@ -51,6 +51,7 @@ Quel numero non è disponibile. Per il resto il dominio funziona.
 
 ## Pagine collegate
 
+- [Attivare gli avvisi](../administration/alert-subscriptions.qd)
 - [Entrare con un codice](join-code.qd)
 - [Creare un dominio](create-domain.qd)
 - [Ruoli e permessi](../getting-started/roles.qd)

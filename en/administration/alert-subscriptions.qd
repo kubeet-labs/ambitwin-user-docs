@@ -4,19 +4,19 @@
 Ambitwin warns you when a room goes over a threshold. Alerts are off at first: you choose which measures and which domains.
 
 .who
-    **Who can do it:** Org. Staff, Org. Administrator and Admin. The bell is only on the domains you manage.
+    **Who can do it:** anyone who belongs to the domain, Members included.
 
 ## Choose the alerts
 
 .steps
-    1. **Open the bell** In **Administrator Panel** press the bell next to the domain.
+    1. **Open the bell** In **Domains** press the bell on the domain's row.
 
-       ![The bell's menu with five measures and two switches on](@/images/alerts-menu.png)
+       ![The alerts window with five measures and two switches on](@/images/alerts-menu.png)
     2. **Turn on the measures** Move the switch of those you care about. It saves by itself.
 
-**Result:** at the top of the menu you read how many are on, for example 2/5.
+**Result:** when you point at the bell you read how many are on, for example 2 of 5.
 
-The choice only counts for you. A subdomain has its own bell: turning on the main domain's is not enough.
+The choice only counts for you. A subdomain has its own row and bell, if you belong to it: turning on the main domain's is not enough.
 
 ## When an alert arrives
 

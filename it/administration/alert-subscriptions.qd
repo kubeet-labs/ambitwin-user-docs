@@ -4,19 +4,19 @@
 Ambitwin ti avvisa quando una stanza supera una soglia. All'inizio gli avvisi sono spenti: scegli tu di quali misure e di quali domini.
 
 .who
-    **Chi può farlo:** Staff Org., Responsabile Org. e Amministratore. La campana si trova solo sui domini che gestisci.
+    **Chi può farlo:** chiunque faccia parte del dominio, anche un Membro.
 
 ## Scegliere gli avvisi
 
 .steps
-    1. **Apri la campana** In **Pannello Amministrazione** premi la campana accanto al dominio.
+    1. **Apri la campana** In **Domini** premi la campana sulla riga del dominio.
 
-       ![Il menu della campana con cinque misure e due interruttori accesi](@/images/alerts-menu.png)
+       ![La finestra degli avvisi con cinque misure e due interruttori accesi](@/images/alerts-menu.png)
     2. **Accendi le misure** Sposta l'interruttore di quelle che ti interessano. Si salva da solo.
 
-**Risultato:** in alto nel menu leggi quante sono attive, per esempio 2/5.
+**Risultato:** passando il mouse sulla campana leggi quante sono attive, per esempio 2 di 5.
 
-La scelta vale solo per te. Un sottodominio ha la sua campana: accendere quella del dominio principale non basta.
+La scelta vale solo per te. Un sottodominio ha la sua riga e la sua campana, se ne fai parte: accendere quella del dominio principale non basta.
 
 ## Quando arriva un avviso
 

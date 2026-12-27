@@ -25,15 +25,15 @@ L'elenco mostra tutti i domini pubblici e, di quelli privati, solo i tuoi.
 
 **Risultato:** il tuo ruolo diventa **Membro** e i suoi edifici compaiono nel Cruscotto e nel Gemello Digitale.
 
-## Uscire da un dominio pubblico
+## Uscire da un dominio
 
-Premi .press {Esci} sulla riga del dominio. Esci subito, senza una domanda di conferma, e non vedi più i suoi edifici.
+.steps
+    1. **Inizia** Premi .press {Esci} sulla riga del dominio.
+    2. **Conferma** Leggi cosa perdi e premi di nuovo .press {Esci}. .press {Annulla} non cambia niente.
 
-> Warning: Se avevi un ruolo più alto di Membro lo perdi. Iscrivendoti di nuovo torni Membro.
+**Risultato:** non vedi più i suoi edifici.
 
-## Uscire da un dominio privato
-
-La pagina non lo permette ancora: al posto del pulsante c'è scritto **Membro**. Chiedi a chi gestisce il dominio.
+> Warning: Perdi il tuo ruolo. Iscrivendoti di nuovo a un dominio pubblico torni Membro; per rientrare in uno privato ti serve un nuovo codice.
 
 ## Se non funziona
 

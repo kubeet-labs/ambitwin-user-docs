@@ -28,7 +28,7 @@ You want to know if it gets too hot in the afternoon. Choose **MAX** and **1W**:
 
 ## The Start Simulator button
 
-It sends **invented values** from the building's sensors, to try the app without real devices. Do not use it on a real building: the invented values end up together with the real ones. You need at least the Org. Staff role; if you are a Member the button has no effect.
+It sends **invented values** from the building's sensors, to try the app without real devices. Do not use it on a real building: the invented values end up together with the real ones. You need at least the Org. Staff role; if you are a Member you do not see the button.
 
 ## If it does not work
 
@@ -39,6 +39,10 @@ It sends **invented values** from the building's sensors, to try the app without
 ### The chart is empty
 
 There are no readings in that range. Try a longer one.
+
+### I read "The simulator could not be started or stopped."
+
+The button still says what you can do. Wait a moment and press it again.
 
 ### I want the chart of one room
 

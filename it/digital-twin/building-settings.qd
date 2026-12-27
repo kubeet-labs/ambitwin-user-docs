@@ -35,9 +35,13 @@ Il codice sotto il titolo della finestra, per esempio "campus-nord", identifica 
 
 Controlla che l'edificio sia selezionato. Se lo è, il tuo ruolo in quel dominio è Membro, che può solo guardare.
 
-### Premo Salva e la finestra resta aperta
+### Leggo "Impossibile salvare l'edificio."
 
-La modifica non è stata salvata, anche se non compare nessun messaggio. Controlla la connessione e riprova.
+Non è cambiato niente. Controlla la connessione e premi di nuovo **Salva**.
+
+### Leggo "Il nome è salvato, il limite di temperatura no."
+
+Il nome nuovo c'è già, vale ancora la temperatura di prima. Premi di nuovo **Salva**.
 
 ### Una stanza ha ancora la soglia vecchia
 

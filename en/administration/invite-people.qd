@@ -1,7 +1,7 @@
 .docname {Invite people}
 .include {docs}
 
-You invite with a code, shown as a QR code. Whoever uses it joins the domain with the role you chose.
+You invite with a code, shown as a QR code and as text. Whoever uses it joins the domain with the role you chose.
 
 .who
     **Who can do it:** only the Org. Administrator or the Admin of the domain.
@@ -11,11 +11,12 @@ You invite with a code, shown as a QR code. Whoever uses it joins the domain wit
 .steps
     1. **Choose the domain** In **Administrator Panel** click the name of the domain or subdomain.
 
-       ![The panel with a domain selected and its QR code](@/images/administration.png)
-    2. **Choose the role** Above the QR code press **Org. Administrator**, **Org. Staff** or **Member**.
-    3. **Let them read it** Show the QR code to the person, or send them a picture of the screen.
+       ![The panel with a domain selected and an invite code just created](@/images/administration.png)
+    2. **Choose the role** Press **Member**, **Org. Staff** or **Org. Administrator**. It starts from Member.
+    3. **Create the code** Press .press {Create code}. The QR code and the same code as text appear.
+    4. **Give it to them** Press .press {Copy} and paste the code in a message, or show the QR code to the person.
 
-The person points the camera at the QR, copies the text and pastes it in **Domains**. Send them the link to [Join with a code](../domains/join-code.qd).
+The person pastes the code in **Domains**. Send them the link to [Join with a code](../domains/join-code.qd).
 
 ## Which role to give
 
@@ -30,24 +31,29 @@ When in doubt start from Member. Another invitation is enough to raise the role.
 ## Rules of the codes
 
 - Each code is for **one person** and expires after **7 days**.
-- To invite another person, select the domain again: the QR code is new every time.
+- To invite another person, press **Create another code**.
+- If you change the role or the domain, the code leaves the screen. Copy it first: it cannot be shown again.
 - The codes you already gave stay valid even if you create others.
 
-> Warning: The Org. Administrator's QR code is the first to appear. Always check the role under the picture before sending it: whoever has the code can use it, no matter who they are.
+> Warning: Always check the role under the picture before sending the code: whoever has it can use it, no matter who they are.
 
 ## If it does not work
 
-### I read "No invite codes for this domain"
+### I read "Only an Org. Administrator of this domain can invite people."
 
 Your role is Org. Staff, which cannot invite. Ask an Org. Administrator.
+
+### I read "The code could not be created."
+
+Check your connection and press **Create code** again.
 
 ### The person says that the code is not valid
 
 It was already used, it expired or it was copied only in part. Create a new one.
 
-### The authenticator app does not read the QR
+### I read "The browser did not allow the copy."
 
-The text under the picture is wrong. Use the camera or a QR code reader.
+Click the code to select all of it, then copy it with the keyboard or the right button of the mouse.
 
 ### How do I remove a person from the domain?
 

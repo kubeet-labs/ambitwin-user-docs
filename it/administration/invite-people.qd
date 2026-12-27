@@ -1,7 +1,7 @@
 .docname {Invitare persone}
 .include {docs}
 
-Si invita con un codice, mostrato come QR code. Chi lo usa entra nel dominio con il ruolo che hai scelto.
+Si invita con un codice, mostrato come QR code e come testo. Chi lo usa entra nel dominio con il ruolo che hai scelto.
 
 .who
     **Chi può farlo:** solo il Responsabile Org. o l'Amministratore del dominio.
@@ -11,11 +11,12 @@ Si invita con un codice, mostrato come QR code. Chi lo usa entra nel dominio con
 .steps
     1. **Scegli il dominio** In **Pannello Amministrazione** fai clic sul nome del dominio o del sottodominio.
 
-       ![Il pannello con un dominio selezionato e il suo QR code](@/images/administration.png)
-    2. **Scegli il ruolo** Sopra il QR code premi **Responsabile Org.**, **Staff Org.** o **Membro**.
-    3. **Fallo leggere** Mostra il QR code alla persona, oppure mandale una foto dello schermo.
+       ![Il pannello con un dominio selezionato e un codice di invito appena creato](@/images/administration.png)
+    2. **Scegli il ruolo** Premi **Membro**, **Staff Org.** o **Responsabile Org.** Si parte da Membro.
+    3. **Crea il codice** Premi .press {Crea codice}. Compaiono il QR code e lo stesso codice come testo.
+    4. **Dallo alla persona** Premi .press {Copia} e incolla il codice in un messaggio, oppure mostrale il QR code.
 
-La persona inquadra il QR con la fotocamera, copia il testo e lo incolla in **Domini**. Mandale il link a [Entrare con un codice](../domains/join-code.qd).
+La persona incolla il codice in **Domini**. Mandale il link a [Entrare con un codice](../domains/join-code.qd).
 
 ## Quale ruolo dare
 
@@ -30,24 +31,29 @@ Nel dubbio parti da Membro. Per alzare il ruolo basta un altro invito.
 ## Regole dei codici
 
 - Ogni codice vale per **una persona** e scade dopo **7 giorni**.
-- Per invitarne un'altra, seleziona di nuovo il dominio: il QR code è nuovo ogni volta.
+- Per invitarne un'altra, premi **Crea un altro codice**.
+- Se cambi ruolo o dominio, il codice sparisce dallo schermo. Copialo prima: non si può rivedere.
 - I codici già dati restano validi anche se ne crei altri.
 
-> Warning: Il QR code del Responsabile Org. è il primo che compare. Controlla sempre il ruolo sotto l'immagine prima di mandarlo: chi ha il codice può usarlo, chiunque sia.
+> Warning: Controlla sempre il ruolo sotto l'immagine prima di mandare il codice: chi lo ha può usarlo, chiunque sia.
 
 ## Se non funziona
 
-### Leggo "Nessun codice invito per questo dominio"
+### Leggo "Solo un Responsabile Org. di questo dominio può invitare persone."
 
 Il tuo ruolo è Staff Org., che non può invitare. Chiedi a un Responsabile Org.
+
+### Leggo "Impossibile creare il codice."
+
+Controlla la connessione e premi di nuovo **Crea codice**.
 
 ### La persona dice che il codice non è valido
 
 È già stato usato, è scaduto o è stato copiato a metà. Creane uno nuovo.
 
-### L'app di autenticazione non legge il QR
+### Leggo "Il browser non ha permesso la copia."
 
-Il testo sotto l'immagine è sbagliato. Va usata la fotocamera o un lettore di QR code.
+Fai clic sul codice per selezionarlo tutto, poi copialo con la tastiera o con il tasto destro del mouse.
 
 ### Come tolgo una persona dal dominio?
 

@@ -1,7 +1,7 @@
 .docname {Entrare con un codice}
 .include {docs}
 
-In un dominio privato si entra solo con un **codice di invito**. Te lo dà un Responsabile Org. del dominio, di solito come QR code.
+In un dominio privato si entra solo con un **codice di invito**. Te lo dà un Responsabile Org. del dominio, come testo o come QR code.
 
 ## Prima di iniziare
 
@@ -12,7 +12,7 @@ In un dominio privato si entra solo con un **codice di invito**. Te lo dà un Re
 ## Usare il codice
 
 .steps
-    1. **Leggi il QR** Inquadralo con la fotocamera del telefono e copia il testo che compare: 32 fra numeri e lettere. Se hai già il codice scritto, salta questo passo.
+    1. **Prendi il codice** Copialo dal messaggio che hai ricevuto: 32 fra numeri e lettere. Se hai un QR code, inquadralo con la fotocamera del telefono e copia il testo che compare.
     2. **Apri la finestra** In **Domini** premi .press {Entra in un dominio privato}.
 
        ![La finestra Entra con un codice con il campo Codice invito](@/images/join-code.png)
@@ -21,15 +21,13 @@ In un dominio privato si entra solo con un **codice di invito**. Te lo dà un Re
 
 **Risultato:** la finestra si chiude e il dominio compare nell'elenco con il tuo ruolo.
 
-> Note: Sotto il QR l'app dice "Scansiona con Google Authenticator o Authy". È un testo sbagliato: quelle app non lo leggono. Usa la fotocamera o un lettore di QR code.
-
 ## Il QR mostra solo un testo e non apre niente
 
 È giusto così. Il QR non è un link: contiene il codice da incollare nell'app.
 
 ## Se faccio già parte del dominio
 
-Il codice cambia il tuo ruolo con quello dell'invito. È anche il modo per passare da Membro a Staff Org.
+Il codice alza il tuo ruolo a quello dell'invito, per esempio da Membro a Staff Org. Non lo abbassa mai.
 
 ## Se non funziona
 

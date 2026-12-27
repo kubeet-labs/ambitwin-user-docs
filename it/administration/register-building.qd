@@ -62,7 +62,7 @@ Il JSON è un file di testo con le stanze già descritte, di solito preparato da
 
 ## Se non funziona
 
-### Leggo "Found no rooms"
+### Leggo "Nessuna stanza trovata"
 
 Nel disegno non c'è nessuna stanza con un nome dentro. Vedi [Preparare le piante](floor-plans.qd).
 

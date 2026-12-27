@@ -1,7 +1,7 @@
 .docname {Join with a code}
 .include {docs}
 
-You can only join a private domain with an **invite code**. An Org. Administrator of the domain gives it to you, usually as a QR code.
+You can only join a private domain with an **invite code**. An Org. Administrator of the domain gives it to you, as text or as a QR code.
 
 ## Before you start
 
@@ -12,7 +12,7 @@ You can only join a private domain with an **invite code**. An Org. Administrato
 ## Use the code
 
 .steps
-    1. **Read the QR** Point your phone's camera at it and copy the text that appears: 32 numbers and letters. If you already have the code in writing, skip this step.
+    1. **Get the code** Copy it from the message you received: 32 numbers and letters. If you have a QR code, point your phone's camera at it and copy the text that appears.
     2. **Open the window** In **Domains** press .press {Enter in a private domain}.
 
        ![The Join with a code window with the Invite code field](@/images/join-code.png)
@@ -21,15 +21,13 @@ You can only join a private domain with an **invite code**. An Org. Administrato
 
 **Result:** the window closes and the domain appears in the list with your role.
 
-> Note: Under the QR the app says "Scan with Google Authenticator or Authy". That text is wrong: those apps cannot read it. Use the camera or a QR code reader.
-
 ## The QR only shows a text and opens nothing
 
 That is right. The QR is not a link: it contains the code to paste in the app.
 
 ## If I already belong to the domain
 
-The code changes your role to the one in the invitation. It is also the way to go from Member to Org. Staff.
+The code raises your role to the one in the invitation, for example from Member to Org. Staff. It never lowers it.
 
 ## If it does not work
 

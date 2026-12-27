@@ -26,7 +26,7 @@ const LABELS = {
     alerts: /Impostazioni avvisi/, register: 'Registra un edificio', svg: /Piante SVG/, useFloors: /^Usa 2/,
     preview: "Anteprima dell'edificio", settings: 'Impostazioni', changePassword: 'Cambia Password',
     editProfile: 'Modifica profilo', bell: 'Notifiche', assistant: 'Apri assistente', chat: 'Agente Ambitwin',
-    unitsPerMetre: 'Unità del disegno per metro', newDomain: 'Aggiungi Nuovo Dominio', cancel: 'Annulla',
+    unitsPerMetre: 'Unità del disegno per metro', newDomain: 'Aggiungi Nuovo Dominio', createCode: 'Crea codice', cancel: 'Annulla',
     question: 'Quali stanze hanno superato la soglia di temperatura?',
     answer: 'Adesso una: **Lab 2**, al primo piano, con 28,3 °C. Il suo limite è 27 °C.',
     planName: 'Palazzina Est', planRooms: [['Ingresso', 'Aula Est 1', 'Segreteria'], ['Aula Est 2', 'Sala riunioni', 'Archivio']],
@@ -46,7 +46,7 @@ const LABELS = {
     alerts: /Alert settings/, register: 'Register a building', svg: /SVG floor plans/, useFloors: /^Use 2/,
     preview: 'Preview building', settings: 'Settings', changePassword: 'Change Password',
     editProfile: 'Edit profile', bell: 'Notifications', assistant: 'Open assistant', chat: 'Ambitwin Agent',
-    unitsPerMetre: 'Drawing units per metre', newDomain: 'Add New Domain', cancel: 'Cancel',
+    unitsPerMetre: 'Drawing units per metre', newDomain: 'Add New Domain', createCode: 'Create code', cancel: 'Cancel',
     question: 'Which rooms are over their temperature threshold?',
     answer: 'One right now: **Lab 2**, on the first floor, at 28.3 °C. Its limit is 27 °C.',
     planName: 'East building', planRooms: [['Entrance', 'East room 1', 'Front office'], ['East room 2', 'Meeting room', 'Archive']],
@@ -475,6 +475,7 @@ async function takeScreens(browser, language) {
 
   await goTo('/admin-panel')
   await button(/ateneo\.example/).first().click()
+  await button(labels.createCode).click()
   await page.waitForTimeout(1500)
   await save('administration', { x: 0, y: 0, width: SIZE.width, height: 720 })
   await button(labels.newDomain).click()

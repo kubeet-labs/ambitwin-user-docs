@@ -49,15 +49,15 @@ Ogni stanza diventa un rettangolo. Una stanza a forma di L, o in diagonale, dive
 
 ## Se non funziona
 
-### Leggo "This is a binary DXF"
+### Leggo "Questo è un DXF binario"
 
-Esporta di nuovo il file scegliendo **ASCII DXF**.
+Esporta di nuovo il file scegliendo **DXF ASCII**.
 
-### Leggo "Only page 1 was read"
+### Leggo "È stata letta solo la pagina 1"
 
 Il PDF ha più pagine. Salva ogni pagina in un file.
 
-### Leggo "Not a DXF drawing", "Not an SVG drawing" o "Not a PDF drawing"
+### Leggo "Il file non è un disegno DXF", "SVG" o "PDF"
 
 Il file non è del formato che dice il nome. Esportalo di nuovo, non cambiare solo l'estensione.
 

@@ -35,7 +35,7 @@ Cerca il messaggio che leggi, oppure la sezione che somiglia al tuo problema.
 | Messaggio | Cosa fare |
 |---|---|
 | Nessun edificio trovato | [Entrare in un dominio](../domains/domains.qd) |
-| Found no rooms | [Preparare le piante](../administration/floor-plans.qd) |
+| Nessuna stanza trovata | [Preparare le piante](../administration/floor-plans.qd) |
 | File JSON non valido | [Registrare un edificio](../administration/register-building.qd) |
 | Impossibile registrare l'edificio. Riprova. | [Registrare un edificio](../administration/register-building.qd) |
 | L'edificio è stato inviato ed è ancora in preparazione. | [Registrare un edificio](../administration/register-building.qd) |

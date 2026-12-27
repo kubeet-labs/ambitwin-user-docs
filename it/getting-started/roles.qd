@@ -18,7 +18,7 @@ Quello che puoi fare dipende dal tuo **ruolo**, e il ruolo vale dominio per domi
 |---|---|---|---|
 | Vedere edifici, valori e grafici | sì | sì | sì |
 | Usare l'assistente | sì | sì | sì |
-| Attivare gli avvisi | no | sì | sì |
+| Attivare gli avvisi | sì | sì | sì |
 | Cambiare soglie e nome dell'edificio | no | sì | sì |
 | Aggiungere e modificare sensori | no | sì | sì |
 | Scegliere schede e colonne del Cruscotto | no | sì | sì |

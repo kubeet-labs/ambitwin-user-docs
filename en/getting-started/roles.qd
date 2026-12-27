@@ -18,7 +18,7 @@ What you can do depends on your **role**, and a role counts domain by domain. Yo
 |---|---|---|---|
 | See buildings, values and charts | yes | yes | yes |
 | Use the assistant | yes | yes | yes |
-| Turn on alerts | no | yes | yes |
+| Turn on alerts | yes | yes | yes |
 | Change thresholds and the building's name | no | yes | yes |
 | Add and edit sensors | no | yes | yes |
 | Choose the Dashboard's cards and columns | no | yes | yes |

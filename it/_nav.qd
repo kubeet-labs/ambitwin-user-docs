@@ -34,10 +34,10 @@
 - [Registrare un edificio](administration/register-building.qd)
 - [Preparare le piante](administration/floor-plans.qd)
 - [Invitare persone](administration/invite-people.qd)
-- [Attivare gli avvisi](administration/alert-subscriptions.qd)
 
 ###! .icon {bell} Notifiche e assistente
 - [Notifiche](notifications/notifications.qd)
+- [Attivare gli avvisi](administration/alert-subscriptions.qd)
 - [Parlare con l'assistente](notifications/assistant.qd)
 
 ###! .icon {person} Account

@@ -1,7 +1,7 @@
 .docname {Administrator Panel: overview}
 .include {docs}
 
-This is where you manage your domains: add buildings, invite people and choose which alerts you get.
+This is where you manage your domains: add buildings and invite people.
 
 .who
     **Who can use it:** Org. Staff, Org. Administrator and Admin. A Member can open the page but finds no domains.
@@ -14,10 +14,9 @@ Only the domains you manage are here. For each one you see:
 
 - **Name and subdomains**: Click to open the list of subdomains.
 - **Role**: Yours in that domain.
-- **Bell**: Which alerts you get.
 - **Arrow pointing up**: Registers a new building in that domain.
 
-Every subdomain has its own bell and its own button for buildings.
+Every subdomain has its own button for buildings.
 
 ## On the right: the invitations
 
@@ -28,7 +27,6 @@ When you select a domain, the QR code to invite someone appears, one for each ro
 - [Register a building](register-building.qd)
 - [Prepare the floor plans](floor-plans.qd)
 - [Invite people](invite-people.qd)
-- [Turn on alerts](alert-subscriptions.qd)
 - [Create a subdomain](../domains/create-domain.qd)
 
 ## Where the other things are
@@ -37,6 +35,7 @@ When you select a domain, the QR code to invite someone appears, one for each ro
 |---|---|
 | A building's name and threshold | [A building's name and threshold](../digital-twin/building-settings.qd) |
 | A room's threshold | [A room's threshold](../digital-twin/room-threshold.qd) |
+| The alerts you get | [Turn on alerts](alert-subscriptions.qd) |
 | The sensors | [Add a sensor](../digital-twin/sensors-add.qd) |
 | The Dashboard's cards and columns | [Choose the cards](../dashboard/dashboard-cards.qd) |
 

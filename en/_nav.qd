@@ -34,10 +34,10 @@
 - [Register a building](administration/register-building.qd)
 - [Prepare the floor plans](administration/floor-plans.qd)
 - [Invite people](administration/invite-people.qd)
-- [Turn on alerts](administration/alert-subscriptions.qd)
 
 ###! .icon {bell} Notifications and assistant
 - [Notifications](notifications/notifications.qd)
+- [Turn on alerts](administration/alert-subscriptions.qd)
 - [Talk to the assistant](notifications/assistant.qd)
 
 ###! .icon {person} Account

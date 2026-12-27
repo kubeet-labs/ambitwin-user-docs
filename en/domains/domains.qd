@@ -13,7 +13,7 @@ A **domain** is an organisation inside Ambitwin, with a name written like a web 
 | **Members** | How many people belong to it |
 | **Buildings** | How many buildings it has |
 | **Your Role** | What you can do, or **Not a member** |
-| **Action** | The button to join or leave |
+| **Action** | The button to join or leave and, on your domains, the alerts bell |
 
 The list shows every public domain and, of the private ones, only yours.
 
@@ -51,6 +51,7 @@ That number is not available. Everything else about the domain works.
 
 ## Related pages
 
+- [Turn on alerts](../administration/alert-subscriptions.qd)
 - [Join with a code](join-code.qd)
 - [Create a domain](create-domain.qd)
 - [Roles and permissions](../getting-started/roles.qd)

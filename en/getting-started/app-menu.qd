@@ -9,8 +9,8 @@ The bar at the top is always the same. The four pages are on the left, your pref
 |---|---|
 | **Dashboard** | A building's numbers: cards, table of rooms, charts |
 | **Digital Twin** | The 3D model with the values on the rooms |
-| **Domains** | The organisations you belong to and those you can join |
-| **Administrator Panel** | Buildings, invitations and alerts of the domains you manage |
+| **Domains** | The organisations you belong to, with their alerts, and those you can join |
+| **Administrator Panel** | Buildings and invitations of the domains you manage |
 
 A padlock next to an entry means that you must sign in first.
 

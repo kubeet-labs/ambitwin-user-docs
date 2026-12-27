@@ -38,6 +38,7 @@ Look for the message you read, or for the section that looks like your problem.
 | Found no rooms | [Prepare the floor plans](../administration/floor-plans.qd) |
 | Invalid JSON file | [Register a building](../administration/register-building.qd) |
 | The building could not be registered. Try again. | [Register a building](../administration/register-building.qd) |
+| The building was sent and is still being prepared. | [Register a building](../administration/register-building.qd) |
 | Save failed, try again | [Edit sensors](../digital-twin/sensors-edit.qd) |
 
 ## I cannot see a button

@@ -76,7 +76,13 @@ The file is damaged or is not JSON. Ask whoever prepared it.
 
 ### I read "The building could not be registered. Try again."
 
-Before trying again open the **Digital Twin** and check that the building is not already there, so you do not create it twice.
+The building was not created. Check the thresholds and the rooms, then press .press {Save} again.
+
+If your connection dropped while saving, first open the **Digital Twin** and check that the building is not already there.
+
+### I read "The building was sent and is still being prepared"
+
+Do not send it again: it is being created with its thresholds, even if you close the page. Reload the **Digital Twin** after a few minutes.
 
 ### The Save button stays off
 

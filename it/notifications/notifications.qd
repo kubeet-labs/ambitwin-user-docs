@@ -7,16 +7,18 @@ Gli avvisi arrivano in due modi: nella campana dell'app, e come notifica del bro
 
 ![La campana aperta con un avviso di temperatura per Lab 2](@/images/notifications.png)
 
-Il numero rosso conta gli avvisi nuovi. Aprendo la campana torna a zero.
+Il numero rosso conta gli avvisi iniziati dopo l'ultima volta che hai aperto la campana. Aprendola torna a zero.
 
 Ogni avviso dice edificio, stanza, misura, valore e se è sopra il massimo (**above maximum**) o sotto il minimo (**below minimum**). Il testo è sempre in inglese.
+
+Finché un problema continua resta una riga sola, con l'ultimo valore, e non conta di nuovo come nuovo. La riga dice quando è iniziato e quando è arrivato l'ultimo avviso: **Inizio 03:00 · ultimo avviso 07:55**. Se non è oggi, c'è anche il giorno.
 
 | In alto a destra | Vuol dire |
 |---|---|
 | **Live** | Gli avvisi arrivano appena succedono |
 | **Offline** | Il collegamento si è interrotto. L'app riprova da sola |
 
-> Note: L'elenco parte da quando apri l'app e si svuota se ricarichi la pagina. Non è un archivio.
+> Note: L'elenco tiene gli avvisi degli ultimi 30 giorni, al massimo 100, anche quelli arrivati ad app chiusa.
 
 ## Attivare le notifiche del browser
 
@@ -47,7 +49,7 @@ Il permesso vale per un solo browser. Ripeti i passi su ogni dispositivo.
 
 ### Leggo "Nessuna nuova notifica" ma una stanza è in allerta
 
-Controlla di aver acceso quella misura per quel dominio. Ricorda che l'elenco si svuota ricaricando la pagina.
+Controlla di aver acceso quella misura per quel dominio.
 
 ## Pagine collegate
 

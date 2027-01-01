@@ -7,16 +7,18 @@ Alerts arrive in two ways: in the app's bell, and as a browser notification even
 
 ![The open bell with a temperature alert for Lab 2](@/images/notifications.png)
 
-The red number counts the new alerts. Opening the bell sets it back to zero.
+The red number counts the alerts that began after you last opened the bell. Opening it sets the number back to zero.
 
 Each alert says building, room, measure, value and whether it is **above maximum** or **below minimum**.
+
+While a problem goes on it stays one row, with the latest value, and does not count as new again. The row says when it began and when the last alert came: **Since 03:00 AM · last alert 07:55 AM**. The day is there too when it is not today.
 
 | At the top right | It means |
 |---|---|
 | **Live** | Alerts arrive as soon as they happen |
 | **Offline** | The connection dropped. The app tries again by itself |
 
-> Note: The list starts when you open the app and empties when you reload the page. It is not an archive.
+> Note: The list keeps the alerts of the last 30 days, at most 100, also those that came while the app was closed.
 
 ## Turn on browser notifications
 
@@ -47,7 +49,7 @@ The permission counts for one browser only. Repeat the steps on every device.
 
 ### I read "No new notifications" but a room is in alert
 
-Check that you turned on that measure for that domain. Remember that the list empties when you reload the page.
+Check that you turned on that measure for that domain.
 
 ## Related pages
 

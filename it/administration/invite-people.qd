@@ -1,7 +1,7 @@
-.docname {Invitare persone}
+.docname {Invitare e rimuovere persone}
 .include {docs}
 
-Si invita con un codice, mostrato come QR code e come testo. Chi lo usa entra nel dominio con il ruolo che hai scelto.
+Si invita con un codice, mostrato come QR code e come testo. Chi lo usa entra nel dominio con il ruolo che hai scelto. Dall'elenco dei membri vedi chi c'è e rimuovi chi se n'è andato.
 
 .who
     **Chi può farlo:** solo il Responsabile Org. o l'Amministratore del dominio.
@@ -37,6 +37,23 @@ Nel dubbio parti da Membro. Per alzare il ruolo basta un altro invito.
 
 > Warning: Controlla sempre il ruolo sotto l'immagine prima di mandare il codice: chi lo ha può usarlo, chiunque sia.
 
+## Vedere e rimuovere i membri
+
+.steps
+    1. **Scegli il dominio** In **Pannello Amministrazione** fai clic sul nome. Sotto l'invito vedi i membri, dal più vecchio: nome, email, ruolo e data di ingresso.
+
+       ![L'elenco dei membri, con il pulsante per rimuovere ogni persona](@/images/members.png)
+    2. **Trova la persona** Scorri l'elenco. Mostra 50 persone alla volta: in fondo premi .press {Mostra altri} per le altre.
+    3. **Rimuovi** Premi l'icona con il meno sulla riga della persona, poi .press {Rimuovi} per confermare.
+
+Su uno schermo piccolo l'elenco non è sotto l'invito: premi l'icona con due persone accanto al dominio.
+
+**Risultato:** la persona sparisce dall'elenco e perde il ruolo. Entro 15 minuti non vede più gli edifici del dominio. Per rientrare in un dominio privato le serve un nuovo codice.
+
+**Account eliminato** è una persona che non ha più un account in Ambitwin. Si rimuove come le altre.
+
+Da qui non puoi rimuovere te stesso: per uscire da un dominio usa la pagina **Domini**.
+
 ## Se non funziona
 
 ### Leggo "Solo un Responsabile Org. di questo dominio può invitare persone."
@@ -55,9 +72,17 @@ Controlla la connessione e premi di nuovo **Crea codice**.
 
 Fai clic sul codice per selezionarlo tutto, poi copialo con la tastiera o con il tasto destro del mouse.
 
-### Come tolgo una persona dal dominio?
+### Non vedo i membri
 
-L'app non ha ancora un pulsante per farlo.
+In quel dominio il tuo ruolo non è Responsabile Org. In un sottodominio conta il ruolo che hai lì, non quello nel dominio principale.
+
+### Leggo "serve un amministratore con un ruolo almeno pari."
+
+La persona ha un ruolo più alto del tuo, oppure non sei più amministratore del dominio. Chiedi a un altro amministratore.
+
+### Leggo "è l'ultimo amministratore"
+
+Un dominio non può restare senza nessuno che lo gestisca. Prima dai il ruolo di Responsabile Org. a un'altra persona con un invito.
 
 ## Pagine collegate
 

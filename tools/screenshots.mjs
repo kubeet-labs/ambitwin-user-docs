@@ -26,7 +26,7 @@ const LABELS = {
     alerts: /Impostazioni avvisi/, register: 'Registra un edificio', svg: /Piante SVG/, useFloors: /^Usa 2/,
     preview: "Anteprima dell'edificio", settings: 'Impostazioni', changePassword: 'Cambia Password',
     editProfile: 'Modifica profilo', bell: 'Notifiche', assistant: 'Apri assistente', chat: 'Agente Ambitwin',
-    unitsPerMetre: 'Unità del disegno per metro', newDomain: 'Aggiungi Nuovo Dominio', createCode: 'Crea codice', cancel: 'Annulla',
+    unitsPerMetre: 'Unità del disegno per metro', newDomain: 'Aggiungi Nuovo Dominio', members: /^Membri di/, createCode: 'Crea codice', cancel: 'Annulla',
     question: 'Quali stanze hanno superato la soglia di temperatura?',
     answer: 'Adesso una: **Lab 2**, al primo piano, con 28,3 °C. Il suo limite è 27 °C.',
     planName: 'Palazzina Est', planRooms: [['Ingresso', 'Aula Est 1', 'Segreteria'], ['Aula Est 2', 'Sala riunioni', 'Archivio']],
@@ -46,7 +46,7 @@ const LABELS = {
     alerts: /Alert settings/, register: 'Register a building', svg: /SVG floor plans/, useFloors: /^Use 2/,
     preview: 'Preview building', settings: 'Settings', changePassword: 'Change Password',
     editProfile: 'Edit profile', bell: 'Notifications', assistant: 'Open assistant', chat: 'Ambitwin Agent',
-    unitsPerMetre: 'Drawing units per metre', newDomain: 'Add New Domain', createCode: 'Create code', cancel: 'Cancel',
+    unitsPerMetre: 'Drawing units per metre', newDomain: 'Add New Domain', members: /^Members of/, createCode: 'Create code', cancel: 'Cancel',
     question: 'Which rooms are over their temperature threshold?',
     answer: 'One right now: **Lab 2**, on the first floor, at 28.3 °C. Its limit is 27 °C.',
     planName: 'East building', planRooms: [['Entrance', 'East room 1', 'Front office'], ['East room 2', 'Meeting room', 'Archive']],
@@ -329,6 +329,12 @@ const contracts = JSON.parse(readFileSync(`${frontend}/contracts/metric-contract
 const DOMAINS = [
   ['ateneo.example', 214], ['biblioteca-civica.example', 58], ['comune.example', 31], ['museo.example', 12],
 ].map(([name, memberCount]) => ({ id: name, name, displayName: name, joinPolicy: 'open-via-idp', isPublic: true, memberCount }))
+const MEMBERS = [
+  ['u1', 'Sam Rossi', 'sam.rossi', 'business_admin', '2026-09-14'],
+  ['u2', 'Ada Conti', 'ada.conti', 'business_staff', '2026-09-21'],
+  ['u3', 'Leo Bianchi', 'leo.bianchi', 'standard_customer', '2026-10-05'],
+  ['u4', 'Marta Galli', 'marta.galli', 'standard_customer', '2026-10-19'],
+].map(([accountId, name, user, role, day]) => ({ accountId, name, email: `${user}@ateneo.example`, role, joinedAt: `${day}T10:00:00Z` }))
 const CHAT_ID = '65f0000000000000000000aa'
 const NOW = new Date().toISOString()
 
@@ -372,6 +378,7 @@ async function takeScreens(browser, language) {
     '**/tenancy/domains': DOMAINS,
     '**/tenancy/domains/*/subdomains': [{ name: 'ingegneria.ateneo.example' }, { name: 'medicina.ateneo.example' }],
     '**/tenancy/domains/*/invite-codes': { code: '0123456789abcdef0123456789abcdef' },
+    '**/gateway/domains/*/members*': { members: MEMBERS, hasMore: false },
     '**/twin/buildings/counts': { counts: { 'ateneo.example': 1, 'biblioteca-civica.example': 2, 'comune.example': 4, 'museo.example': 1 } },
     '**/notification/preferences**': { success: true, accountPreferences: [{ domainName: 'ateneo.example', preferences: [
       { notificationType: 'temperature', isSubscribed: true }, { notificationType: 'co2', isSubscribed: true },
@@ -475,6 +482,8 @@ async function takeScreens(browser, language) {
 
   await goTo('/admin-panel')
   await button(/ateneo\.example/).first().click()
+  await settle()
+  await save('members', around(await page.getByRole('region', { name: labels.members }).boundingBox(), 14))
   await button(labels.createCode).click()
   await page.waitForTimeout(1500)
   await save('administration', { x: 0, y: 0, width: SIZE.width, height: 720 })

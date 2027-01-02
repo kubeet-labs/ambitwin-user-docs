@@ -1,7 +1,7 @@
 .docname {Pannello Amministrazione: panoramica}
 .include {docs}
 
-Da qui gestisci i tuoi domini: aggiungi edifici e inviti persone.
+Da qui gestisci i tuoi domini: aggiungi edifici, inviti e rimuovi persone.
 
 .who
     **Chi può usarlo:** Staff Org., Responsabile Org. e Amministratore. Un Membro apre la pagina ma non trova domini.
@@ -14,19 +14,20 @@ Ci sono solo i domini che gestisci. Per ognuno vedi:
 
 - **Nome e sottodomini**: Fai clic per aprire l'elenco dei sottodomini.
 - **Ruolo**: Il tuo in quel dominio.
+- **Due persone**: Apre l'elenco dei membri, solo su schermo piccolo e solo per un Responsabile Org.
 - **Freccia verso l'alto**: Registra un nuovo edificio in quel dominio.
 
 Ogni sottodominio ha il suo pulsante per gli edifici.
 
-## A destra: gli inviti
+## A destra: gli inviti e i membri
 
-Quando selezioni un dominio puoi scegliere un ruolo e creare un codice per invitare qualcuno.
+Quando selezioni un dominio puoi scegliere un ruolo e creare un codice per invitare qualcuno. Sotto, un Responsabile Org. vede chi c'è nel dominio e può rimuoverlo.
 
 ## Cosa puoi fare da qui
 
 - [Registrare un edificio](register-building.qd)
 - [Preparare le piante](floor-plans.qd)
-- [Invitare persone](invite-people.qd)
+- [Invitare e rimuovere persone](invite-people.qd)
 - [Creare un sottodominio](../domains/create-domain.qd)
 
 ## Dove si cambiano le altre cose

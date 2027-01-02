@@ -1,7 +1,7 @@
-.docname {Invite people}
+.docname {Invite and remove people}
 .include {docs}
 
-You invite with a code, shown as a QR code and as text. Whoever uses it joins the domain with the role you chose.
+You invite with a code, shown as a QR code and as text. Whoever uses it joins the domain with the role you chose. From the list of members you see who is inside, and remove who has left.
 
 .who
     **Who can do it:** only the Org. Administrator or the Admin of the domain.
@@ -37,6 +37,23 @@ When in doubt start from Member. Another invitation is enough to raise the role.
 
 > Warning: Always check the role under the picture before sending the code: whoever has it can use it, no matter who they are.
 
+## See and remove the members
+
+.steps
+    1. **Choose the domain** In **Administrator Panel** click its name. Under the invitation you see the members, the oldest first: name, email, role and date of joining.
+
+       ![The list of members, with the button to remove each person](@/images/members.png)
+    2. **Find the person** Scroll the list. It shows 50 people at a time: at the end press .press {Show more} for the others.
+    3. **Remove** Press the icon with the minus on the person's row, then .press {Remove} to confirm.
+
+On a small screen the list is not under the invitation: press the icon with two people next to the domain.
+
+**Result:** the person leaves the list and loses their role. Within 15 minutes they can no longer see the domain's buildings. To come back to a private domain they need a new code.
+
+**Deleted account** is a person who no longer has an account in Ambitwin. You can remove them like the others.
+
+You cannot remove yourself from here: to leave a domain use the **Domains** page.
+
 ## If it does not work
 
 ### I read "Only an Org. Administrator of this domain can invite people."
@@ -55,9 +72,17 @@ It was already used, it expired or it was copied only in part. Create a new one.
 
 Click the code to select all of it, then copy it with the keyboard or the right button of the mouse.
 
-### How do I remove a person from the domain?
+### I do not see the members
 
-The app has no button for it yet.
+Your role in that domain is not Org. Administrator. In a subdomain your role there counts, not the one in the main domain.
+
+### I read "only an administrator of at least the same role can."
+
+The person has a higher role than yours, or you are no longer an administrator of the domain. Ask another administrator.
+
+### I read "is the last administrator"
+
+A domain cannot stay without anyone to run it. First give the Org. Administrator role to someone else with an invitation.
 
 ## Related pages
 

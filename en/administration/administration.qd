@@ -1,7 +1,7 @@
 .docname {Administrator Panel: overview}
 .include {docs}
 
-This is where you manage your domains: add buildings and invite people.
+This is where you manage your domains: add buildings, invite and remove people.
 
 .who
     **Who can use it:** Org. Staff, Org. Administrator and Admin. A Member can open the page but finds no domains.
@@ -14,19 +14,20 @@ Only the domains you manage are here. For each one you see:
 
 - **Name and subdomains**: Click to open the list of subdomains.
 - **Role**: Yours in that domain.
+- **Two people**: Opens the list of members, only on a small screen and only for an Org. Administrator.
 - **Arrow pointing up**: Registers a new building in that domain.
 
 Every subdomain has its own button for buildings.
 
-## On the right: the invitations
+## On the right: the invitations and the members
 
-When you select a domain, you can choose a role and create a code to invite someone.
+When you select a domain, you can choose a role and create a code to invite someone. Below, an Org. Administrator sees who is in the domain and can remove them.
 
 ## What you can do from here
 
 - [Register a building](register-building.qd)
 - [Prepare the floor plans](floor-plans.qd)
-- [Invite people](invite-people.qd)
+- [Invite and remove people](invite-people.qd)
 - [Create a subdomain](../domains/create-domain.qd)
 
 ## Where the other things are

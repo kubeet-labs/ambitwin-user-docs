@@ -9,7 +9,7 @@ What you can do depends on your **role**, and a role counts domain by domain. Yo
 |---|---|
 | **Member** | Looks at everything, changes nothing |
 | **Org. Staff** | Looks at and changes buildings, thresholds and sensors |
-| **Org. Administrator** | Like Staff, and also invites people and creates subdomains |
+| **Org. Administrator** | Like Staff, and also invites and removes people and creates subdomains |
 | **Admin** | Runs the platform. This role is assigned outside the app |
 
 ## Who can do what
@@ -24,6 +24,7 @@ What you can do depends on your **role**, and a role counts domain by domain. Yo
 | Choose the Dashboard's cards and columns | no | yes | yes |
 | Register a building | no | yes | yes |
 | Create invitations | no | no | yes |
+| See and remove the members | no | no | yes |
 | Create a subdomain | no | no | yes |
 
 Anyone can create a new domain: whoever creates it becomes its Org. Administrator.
@@ -41,4 +42,4 @@ You cannot do it yourself. Ask an Org. Administrator for an invite code with the
 ## Related pages
 
 - [Join with a code](../domains/join-code.qd)
-- [Invite people](../administration/invite-people.qd)
+- [Invite and remove people](../administration/invite-people.qd)

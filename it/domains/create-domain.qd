@@ -34,6 +34,8 @@ Crea un dominio quando la tua organizzazione non è ancora su Ambitwin. Un **sot
     2. **Scrivi solo la prima parte** Per esempio "lettere". Accanto scegli il dominio che lo contiene.
     3. **Controlla e crea** Leggi il nome completo sotto il campo, poi premi .press {Crea}.
 
+**Risultato:** sei **Responsabile Org.** del sottodominio. Gli altri responsabili del dominio padre non ne fanno parte: [invitali](../administration/invite-people.qd).
+
 Con **-- Nessuno --** al posto del dominio padre crei un dominio nuovo e separato.
 
 ## Se non funziona

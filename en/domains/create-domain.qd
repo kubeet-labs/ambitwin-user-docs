@@ -34,6 +34,8 @@ Create a domain when your organisation is not on Ambitwin yet. A **subdomain** s
     2. **Type only the first part** For example "lettere". Next to it choose the domain that contains it.
     3. **Check and create** Read the full name under the field, then press .press {Create}.
 
+**Result:** you are the **Org. Administrator** of the subdomain. The other administrators of the parent domain are not in it: [invite them](../administration/invite-people.qd).
+
 With **-- None --** instead of the parent domain you create a new, separate domain.
 
 ## If it does not work
